@@ -1,2 +1,2 @@
 # MSDE-Vol
-Complementary Expert Fusion for Multi-Horizon Realized Volatility Forecasting
+Official implementation of MSDE-Vol, a framework for multi-horizon realized volatility forecasting that combines complementary expert fusion with market-specific conditional refinement to address cross-market heterogeneity.
