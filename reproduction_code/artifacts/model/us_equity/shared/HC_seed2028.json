@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "model": "hc_no_center_fullsplit",
+  "seed": 2028,
+  "gates": {
+    "H1": 0.05930926978882423,
+    "H5_POINT": 0.0962411185696992,
+    "H22_POINT": 0.14714208495308126
+  },
+  "router": {
+    "a": -0.954626499568924,
+    "b": -2.7638488107868615,
+    "J_final": 0.9984278628641406,
+    "gates": {
+      "H1": 0.05930926978882423,
+      "H5_POINT": 0.0962411185696992,
+      "H22_POINT": 0.14714208495308126
+    },
+    "J_initial": 1.0597604364276507,
+    "numerical_boundary_recovered": false,
+    "coefficients": {
+      "H1": [
+        0.2434527910825841,
+        -0.005463838133564067,
+        0.03372955288503108
+      ],
+      "H5_POINT": [
+        0.33758146489214375,
+        -0.0014825212135035487,
+        0.0821817237718739
+      ],
+      "H22_POINT": [
+        0.5423135265809855,
+        -0.010836597113978545,
+        0.04832536086985294
+      ]
+    }
+  },
+  "shifts": {
+    "H1/us_equity_volare": {
+      "selected": {
+        "epoch": 20,
+        "parameter": 1.1346698442861314,
+        "standardized_shift": 0.004819539255517812,
+        "metrics": {
+          "log_mse": 0.2145744210027006,
+          "qlike": 0.15862733120843092,
+          "log_mae": 0.3447580834595084,
+          "log_rmse": 0.4632217838171048
+        }
+      },
+      "baseline": {
+        "log_mse": 0.21416919028039666,
+        "qlike": 0.15909250004712097,
+        "log_mae": 0.34391782579085695,
+        "log_rmse": 0.4627841724609828
+      },
+      "train_rows": 75840,
+      "select_rows": 11440
+    },
+    "H5_POINT/us_equity_volare": {
+      "selected": {
+        "epoch": 20,
+        "parameter": 1.132638191530944,
+        "standardized_shift": 0.007814011279648982,
+        "metrics": {
+          "log_mse": 0.2927463526468318,
+          "qlike": 0.19954067093586925,
+          "log_mae": 0.4075878952560636,
+          "log_rmse": 0.5410603964871499
+        }
+      },
+      "baseline": {
+        "log_mse": 0.2915873778217596,
+        "qlike": 0.20031774213184056,
+        "log_mae": 0.4060295563064586,
+        "log_rmse": 0.53998831267145
+      },
+      "train_rows": 75680,
+      "select_rows": 11280
+    },
+    "H22_POINT/us_equity_volare": {
+      "selected": {
+        "epoch": 20,
+        "parameter": 1.1315855871264535,
+        "standardized_shift": 0.011941481120580692,
+        "metrics": {
+          "log_mse": 0.3215231034097642,
+          "qlike": 0.18619503533670828,
+          "log_mae": 0.4422466113368424,
+          "log_rmse": 0.567030072756079
+        }
+      },
+      "baseline": {
+        "log_mse": 0.3188451861560327,
+        "qlike": 0.18679848858326548,
+        "log_mae": 0.43939752602873555,
+        "log_rmse": 0.5646637815160741
+      },
+      "train_rows": 75000,
+      "select_rows": 10600
+    }
+  },
+  "router_fit_role": "TRAIN",
+  "shift_fit_role": "TRAIN",
+  "shift_selection_role": "VAL",
+  "center": false,
+  "refit_after_selection": false
+}
