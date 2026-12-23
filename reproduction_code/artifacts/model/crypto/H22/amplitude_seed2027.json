@@ -1,0 +1,40 @@
+{
+  "schema": "hc_state_frozen_ray_amplitude_v1",
+  "arm": "HC_BO_STATE",
+  "fit_role": "TRAIN",
+  "amplitude": 0.03862040804209879,
+  "physical_pair_coefficients": [
+    0.26991023508402584,
+    -0.1825718978985516
+  ],
+  "ridge_physical": 0.0007119106665221244,
+  "scales": [
+    1.475085086031508,
+    1.2521715111264808
+  ],
+  "original_GUARD": 1e-08,
+  "objective": -0.0009869938337231652,
+  "guards": [
+    -0.001331538946803356,
+    -0.0008172277718451046
+  ],
+  "certificate": {
+    "gap_upper": 8.60500378840093e-08,
+    "lower": -0.0009870798837610492,
+    "outer": 0.0651789004286925,
+    "tau_g": 7.239577826112509e-10,
+    "tau_f": 7.239577826112509e-10,
+    "gradient": -3.212036723786395e-06,
+    "scope": "FP64 convex finite-interval FW bound; not interval proof"
+  },
+  "TRAIN_bounds": {
+    "MSE_root": 0.0651789004286925,
+    "domain_root": 2.7415635743754594,
+    "outer_initial": 0.06517890115265028,
+    "inner_feasible": 0.06517890042869248,
+    "outer_cover": 0.0651789004286925
+  },
+  "target_calls_inclusive": 66,
+  "feasibility_bisections": 52,
+  "gradient_bisections": 12
+}
