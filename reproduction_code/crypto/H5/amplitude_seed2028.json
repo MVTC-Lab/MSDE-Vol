@@ -1,0 +1,48 @@
+{
+  "schema": "hc_state_frozen_ray_amplitude_v1",
+  "arm": "HC_BO_STATE",
+  "fit_role": "TRAIN",
+  "amplitude": 0.03544726715090046,
+  "physical_pair_coefficients": [
+    0.14360495874522053,
+    -0.16293081813162605
+  ],
+  "ridge_physical": 0.00037539599888018434,
+  "scales": [
+    1.1435026745610115,
+    1.283257425068593
+  ],
+  "original_GUARD": 1e-08,
+  "objective": -0.000885337068238941,
+  "guards": [
+    -0.0006477210276628776,
+    -0.0001399522754849985
+  ],
+  "certificate": {
+    "gap_upper": 2.963337402750108e-08,
+    "lower": -0.0008853667016129685,
+    "outer": 0.03924108277029414,
+    "tau_g": 7.336211638175882e-10,
+    "tau_f": 7.336211638175882e-10,
+    "gradient": 8.145549803708526e-07,
+    "scope": "FP64 convex finite-interval FW bound; not interval proof"
+  },
+  "TRAIN_bounds": {
+    "MSE_root": 0.04710141796731829,
+    "domain_root": 3.106823392864875,
+    "outer_initial": 0.04710141870093945,
+    "inner_feasible": 0.03924108277029413,
+    "outer_cover": 0.03924108277029414
+  },
+  "target_calls_inclusive": 65,
+  "feasibility_bisections": 53,
+  "gradient_bisections": 10,
+  "source_direction": {
+    "path": "final_index/final_main_65asset_test/analysis/msde_crypto_hc_state_interaction_screen_20261107/seed2028/HC_BO_STATE/direction.json",
+    "sha256": "aad0cd5f5452c0c006a34052e801d53e91f667ef69189beb1476beb683230fab"
+  },
+  "source_preprocessor": {
+    "path": "final_index/final_main_65asset_test/analysis/msde_crypto_hc_state_interaction_screen_20261107/seed2028/preprocessor.json",
+    "sha256": "53f97180cbaac293ea6d55cd56882d535a8b575ccb9a387bb9005327156516e7"
+  }
+}
