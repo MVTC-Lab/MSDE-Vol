@@ -1,0 +1,1286 @@
+{
+  "datasets_included": false,
+  "files": [
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/AAPL_H1.csv",
+      "sha256": "fd7e313e4b0d368c8ef1f1b1af22b06ed50863aee906bdcaef7f5cb3bab5680e",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/AAPL_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/ADBE_H1.csv",
+      "sha256": "8b2d946495d76cc17e0226e893f58c84c3236f28b6da9139dd620a7636c52172",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/ADBE_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/AMD_H1.csv",
+      "sha256": "b686221a534c54fa6245ba1798385d5e9d02f4b45c934870db5f029944fe8c5a",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/AMD_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/AMGN_H1.csv",
+      "sha256": "36e86938f248e285a5221ff4afa6cd24e3b87d1ca701613039c12b80f1b3e38c",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/AMGN_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/AMZN_H1.csv",
+      "sha256": "bf140e1223e6d542396baad9cbd591e3b7e4e53f49c467954c1d3a76ea0ce5cd",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/AMZN_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/AXP_H1.csv",
+      "sha256": "8f738bfacdd1ac7cdd97d407c20483a8ef8234b9c02040a26a939bf68b9ae815",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/AXP_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/BA_H1.csv",
+      "sha256": "9dedcdec965b57a2e36bb922ea0e053123d0d51d7e955fe679dcafb6189eb986",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/BA_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/binance/BNBUSDT_H1.csv",
+      "sha256": "cc9d6ad8c74d2cd3d84fea6181b90fce78c602d9ac704ef502ac1aa3cba62368",
+      "source": "finance/09_repaired_v1_20261031/H1/binance/BNBUSDT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/binance/BTCUSDT_H1.csv",
+      "sha256": "de0b396691e14954eb220a54d05a9781dd229b104a5700c83ed08aab70b612fe",
+      "source": "finance/09_repaired_v1_20261031/H1/binance/BTCUSDT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/CAT_H1.csv",
+      "sha256": "7b3868e1a09c24afc6a22d6db952c4701f784cc59ca1445843e7c5b353cd7b72",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/CAT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/CHINEXT_H1.csv",
+      "sha256": "b6d51cca23b6232a8bb481ad70c889387ed7a00dd3a353b5dc41e93021f01a09",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/CHINEXT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/CRM_H1.csv",
+      "sha256": "4c1c30c620eadafee3b13536828aaa7bf87016128fe74933ee4301dd1896f497",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/CRM_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/CSCO_H1.csv",
+      "sha256": "a4da9dda65a6f14985abc62a2394e1e533a05c0d5f0cc3697a3e16fc9de2dd6a",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/CSCO_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/CSI100_H1.csv",
+      "sha256": "527a89944caefcbe169130389a5452499e868898dc0e536df31ea7cbbfd42cd1",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/CSI100_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/CSI1000_H1.csv",
+      "sha256": "13bcfd8961c22338a668e61af6d4ad2caa1578b859b6a207f4ad6017106d3a54",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/CSI1000_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/CSI300_H1.csv",
+      "sha256": "868926b6d5d48448858d9788e46217543b5402c3aba21f9a906f9c5fbcbe36e5",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/CSI300_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/CSI500_H1.csv",
+      "sha256": "15ccfaba4cf2f32751b9bb35fe957e2c44f0aea018b5d9aa2ea6e96d6e8ee5ca",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/CSI500_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/CSI800_H1.csv",
+      "sha256": "6489b5dcc40a903ef11f3b157ef82621a8b8795dc2951a477a1bc5b6fa7c814c",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/CSI800_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/CVX_H1.csv",
+      "sha256": "9837d5937b0fd557e6587017eec66bfc93227aec50b76cee3c78104e898244ef",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/CVX_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/DIS_H1.csv",
+      "sha256": "872eb1eb4bf6f7c66e75d01fd8090a61afb200127ab5814670d646f62c2b31e6",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/DIS_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/binance/ETCUSDT_H1.csv",
+      "sha256": "4559bd710ec1a760eb178d626a717900ce451ee0ae428092ac23204c5ccfd735",
+      "source": "finance/09_repaired_v1_20261031/H1/binance/ETCUSDT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/GE_H1.csv",
+      "sha256": "19703fac9f3f4fa7a513461ef4ae274d129c709cb88ab82bb827a650f6bb5329",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/GE_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/GOOGL_H1.csv",
+      "sha256": "3d508a44e43bb35ec95a74c9ccfbc5606e09cb787f3d0d348d02e5eeaa938063",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/GOOGL_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/GS_H1.csv",
+      "sha256": "2b91030029838560c1d8c9f6312b65b710a9987907259d2f5f6ba330f10fe787",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/GS_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/HD_H1.csv",
+      "sha256": "832b0b901f37b17e91b518791cc81ad12e065daf047d07b02340045773b7f9ba",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/HD_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/HON_H1.csv",
+      "sha256": "9ba5262bf14749fa438d51241458c718b9f746d4b3f35dddf712545400dba8a0",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/HON_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/IBM_H1.csv",
+      "sha256": "fea7a8aea8b9d5c1ee0cef1b9db9062b6c9d25102a06d65e70ba84197853c889",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/IBM_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/JNJ_H1.csv",
+      "sha256": "f489293a153d81947124f31af0ececa31f64d2644b8fe39713ebf4a0648919ed",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/JNJ_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/JPM_H1.csv",
+      "sha256": "39102c0619f1f2db504b0c1d62f936f9172bbe3f7831ff2b4b80da5f29c60fbb",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/JPM_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/KO_H1.csv",
+      "sha256": "43d3a6599f6063811c1138e6f835c3e5bd7780cb4798bfc1ea0c6ce8d28ade98",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/KO_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/MCD_H1.csv",
+      "sha256": "7cf2407f13686729aa4675ee8f475d765b5711cce32f1e8d84bd26b60612eea9",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/MCD_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/META_H1.csv",
+      "sha256": "b0499b57b591c2b9b1bc5cef281fc5ff3553d67838b453a0959c07af1f56a1f5",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/META_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/MMM_H1.csv",
+      "sha256": "a868bae1d12eb01dc04afc8ce1cabc2b464ac1d86cfa4e3f28a6eb3d0b2a4296",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/MMM_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/MRK_H1.csv",
+      "sha256": "40c5d53167fadb5a15d9412f5a759bed044026adf556a7db97c32723d14ed0b3",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/MRK_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/MSFT_H1.csv",
+      "sha256": "dabcd378bd5744719cfa98ea2fcbf87404903027ca89d4cfda7465e66c4b0d9b",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/MSFT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/NFLX_H1.csv",
+      "sha256": "43f8ec2317889bd1d8282429e3f03a5c722841831c5804ac64513a0ab99d0668",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/NFLX_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/NKE_H1.csv",
+      "sha256": "093efb181829598ca9be3b890ab39cc9cf612731c94cc3835fb8d18ba43700d5",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/NKE_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/NVDA_H1.csv",
+      "sha256": "9e7b0d33b6d9383f137038e8261359b6318fb195c379deeffd123325edfde191",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/NVDA_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/ORCL_H1.csv",
+      "sha256": "f41c281d2c2466ed473579abd77e5b312ca2f896720edcf599261ecd6d917fdf",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/ORCL_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/PG_H1.csv",
+      "sha256": "cd4b226f5a3f094c8df4449e31f9813f103bb4e6d50bc615ed8f2af3a0cb0354",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/PG_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/PM_H1.csv",
+      "sha256": "a3708a35cc9731c3ad6d3b6e778dfae340127471aab1852ee79cd501451471e6",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/PM_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/SHW_H1.csv",
+      "sha256": "5f366027f03b573137d2fe40f25d269144fd629f952ea29f1acf23f03ae3ff7c",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/SHW_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SME100_H1.csv",
+      "sha256": "20368c87b460c5e7b1506ad04924c765aa166657a51f6268db6bb570d52445c1",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SME100_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/binance/SOLUSDT_H1.csv",
+      "sha256": "454660d04ace71d65373b5f589d2019238a6f94a2b8840895cc15456017d5fc7",
+      "source": "finance/09_repaired_v1_20261031/H1/binance/SOLUSDT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE180_H1.csv",
+      "sha256": "458bbd70ac357569a8edd4e6385781c1e1400367b7d8f844ad0c22f536084fc2",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE180_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE380_H1.csv",
+      "sha256": "29eb2494af04872a97142eff1fcb12eb89e9695af3ed01154dbfbbe98e7c70bb",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE380_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE50_H1.csv",
+      "sha256": "985053da21396b850eba31012068c1bd4995ef7374995ddef1fb8e97a0bfbb32",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE50_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_ALL_SHARE_H1.csv",
+      "sha256": "5f872c8761fe5c230f3235d934f478fbc214b6fb74a2bc37bb272a55c97e2718",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_ALL_SHARE_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_COMPOSITE_H1.csv",
+      "sha256": "dc9a25e720fe3a7ca00696fbd2248e6799f5040b9b2d5adb6cf189a461f12bae",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_COMPOSITE_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_MEGA_CAP_H1.csv",
+      "sha256": "e1f4735efb8060be3ede0540a42f7ad2e966362659d4156aff1471a4b0071420",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_MEGA_CAP_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_MIDCAP_COMPOSITE_H1.csv",
+      "sha256": "aabf42c7200cfcacd4a3208dd2fb8addf050d768a9b7e4782a93885a08363183",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_MIDCAP_COMPOSITE_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_MID_CAP_H1.csv",
+      "sha256": "205c4a9579db0ae405303ed483e0f60c16c052b9e92bd2b8f3695dd5ba3d2d5e",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_MID_CAP_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_MID_SMALL_H1.csv",
+      "sha256": "828c78420b6bb30db8b5d39d988eea5f8ac7b4f460287b2cf3b94773094a3581",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_MID_SMALL_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SSE_SMALL_CAP_H1.csv",
+      "sha256": "1103b76e41e756b2589ddf1b118795052101349941a6d0a0a9b641b6f67efaf8",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SSE_SMALL_CAP_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SZSE1000_H1.csv",
+      "sha256": "47a6d859bcc10e791db59b0977519396a485ed1297a49eac6f660978177c4f2f",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SZSE1000_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SZSE300_H1.csv",
+      "sha256": "1e7e3ed1ff6fcab9575a64863bb3468f4df7904c0c09d0f41f19488670329b7f",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SZSE300_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/csi_indices/SZSE_COMPONENT_H1.csv",
+      "sha256": "6063f1e4ee2ebd58bee35c806d41d42b7c38a110874dbdacb4c1ff824a032924",
+      "source": "finance/09_repaired_v1_20261031/H1/csi_indices/SZSE_COMPONENT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/TRV_H1.csv",
+      "sha256": "66b143c27717cc5b058add36b301ae055310a475b35ff6dc11dba5c482f1239e",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/TRV_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/TSLA_H1.csv",
+      "sha256": "139cf227d5f3ea98248405d428ef2a1f0a4f5a89735310711d1f9a7caef3456b",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/TSLA_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/UNH_H1.csv",
+      "sha256": "a9f668bed7580585faaaa74c664238339194069594be7637c379143484752cb8",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/UNH_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/V_H1.csv",
+      "sha256": "ea01208a12094f166a1597c9c417c6ba94b7ab3312313ca680fe266ad157fed7",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/V_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/VZ_H1.csv",
+      "sha256": "9c7acc2d7c983b85e5ce07ff120d8bd162c29a8c844695ab69446cd37a52d576",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/VZ_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/WMT_H1.csv",
+      "sha256": "3e6c1b3abda5047d1bcd21ddbd86c2ffea74dcc8b4ad6753582e454694f44238",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/WMT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/volare_stocks/XOM_H1.csv",
+      "sha256": "0579ac973ec0782f1fd80998f5bd4b0e4e2c886c025f73e1a6eed9cf1f7b3567",
+      "source": "finance/09_repaired_v1_20261031/H1/volare_stocks/XOM_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H1/binance/XRPUSDT_H1.csv",
+      "sha256": "22b83bcbd3e53191763de601bea446f8318aad7dabab4d40b8a7b7cb30e39c5c",
+      "source": "finance/09_repaired_v1_20261031/H1/binance/XRPUSDT_H1.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/AAPL_H5_POINT.csv",
+      "sha256": "07d978b16fea23aecf392962414cc26b93a56913747b6515047e2b42b18df6e0",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/AAPL_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/ADBE_H5_POINT.csv",
+      "sha256": "0a5c82b66a990cfc987efcdc7330cdfc4cfd9b693ca4031d6ab0788677b1cbf8",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/ADBE_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/AMD_H5_POINT.csv",
+      "sha256": "06383fd2af7a5f0fd11ea2840ee3b77a70d6a22d47f0e36b28aea39922154182",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/AMD_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/AMGN_H5_POINT.csv",
+      "sha256": "7435acfde16e1502c12d1105b9a9ff54719564b16c94fc8143d84ae5c7b590e5",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/AMGN_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/AMZN_H5_POINT.csv",
+      "sha256": "2f05444d5060ca28b07c183fc5b72a79091e32e9fb07de0585cff775cdb4e2b6",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/AMZN_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/AXP_H5_POINT.csv",
+      "sha256": "89110f81ec661eb1d2a34e3407b00822a4a7915a2a6c74117eea4247a62f2ee2",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/AXP_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/BA_H5_POINT.csv",
+      "sha256": "0586b72c47feba7031b092838f424ad13f4abe1d0454d14b1ddfebe286f86cbf",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/BA_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/binance/BNBUSDT_H5_POINT.csv",
+      "sha256": "4fcddf298daf2b76fef1e00c103b174193cfa0854b1713c5fe19133271308c3b",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/binance/BNBUSDT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/binance/BTCUSDT_H5_POINT.csv",
+      "sha256": "d55f2d0d68090ff54f8f097e28869fd69f0fc7f546f07066d7082980d4123595",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/binance/BTCUSDT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/CAT_H5_POINT.csv",
+      "sha256": "40ea87186b6c51b147cb8b2844e0875311130e2bb04716e520d4d234e46aa610",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/CAT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/CHINEXT_H5_POINT.csv",
+      "sha256": "95c0b602754ea802740207669a085ae17fc6183587924b057e4a5bab353dbb20",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/CHINEXT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/CRM_H5_POINT.csv",
+      "sha256": "2ddf01bd7343b778535c99a6c05c0fb3cffad917de3d39ba26a26bdef6bb14d6",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/CRM_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/CSCO_H5_POINT.csv",
+      "sha256": "da128e693b84f3414fa826f3083546283b5fb8dfb162145fe8c436efbb19bfbb",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/CSCO_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI100_H5_POINT.csv",
+      "sha256": "a8a2a1501214b90dea364ca247049aa466e0d2e4520f94a937823e0e3c188d12",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI100_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI1000_H5_POINT.csv",
+      "sha256": "2c98dae3019113e5b9c39f4b084d2eb0f2be21007bcd208cf5b79f054ef31e63",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI1000_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI300_H5_POINT.csv",
+      "sha256": "3243f7f3041600f908268e0562a8f36eec4eb52fcc1ea1820b18318df26b8b56",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI300_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI500_H5_POINT.csv",
+      "sha256": "88f4c3e2434e65e3607006827326d0a85d51734553042fb4e0fbf681dbdc7cba",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI500_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI800_H5_POINT.csv",
+      "sha256": "d4811f61b3a1ec5aa7a608093e1a3ec9c6249482bcde4f6622ded20693b2e902",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/CSI800_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/CVX_H5_POINT.csv",
+      "sha256": "84f2d12423235dc0588043702086544e3c11e147f220221630838eccc41b70a2",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/CVX_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/DIS_H5_POINT.csv",
+      "sha256": "ced13d2e6fde4648708901fd76dd9886fee155783f950853386d7886b32e3d2b",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/DIS_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/binance/ETCUSDT_H5_POINT.csv",
+      "sha256": "5a1029f53f5301857286ca2c4c7884d13f2595cac2d4ca324885a50c872ca92d",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/binance/ETCUSDT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/GE_H5_POINT.csv",
+      "sha256": "09b754ae9b9c1740f1f2100d7028a4da4b78c244a36f73bd2b96488db363e4f5",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/GE_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/GOOGL_H5_POINT.csv",
+      "sha256": "629d4135326760eaa30a7a33c17db538f183f9eefbdf19408eb107384a7b4632",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/GOOGL_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/GS_H5_POINT.csv",
+      "sha256": "5e5365120b3a89d822a3098f52873b3c20599b2c0f11346357d673cb7cfaab75",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/GS_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/HD_H5_POINT.csv",
+      "sha256": "8a43885412cd9034d75bfbef18aab6168f6f757c00236429f8c5a697ef407aeb",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/HD_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/HON_H5_POINT.csv",
+      "sha256": "5ba17a5974886f7a78809eb8fe4ccc5e95f62e75ce784f396eceefa7a394314c",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/HON_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/IBM_H5_POINT.csv",
+      "sha256": "dcb81e8f3ff012f5d7e13390fc2f76466855f37ef6619c3e7679d29bb4f68f22",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/IBM_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/JNJ_H5_POINT.csv",
+      "sha256": "10403a8d5a135816b61ae9e8744f5bd5ea8902d9853c782c27b1660aa3aa2d23",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/JNJ_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/JPM_H5_POINT.csv",
+      "sha256": "a617ccd625bedc8be2bdd197cc6c26ba77d6d6db6ad000c00548cafad20f982e",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/JPM_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/KO_H5_POINT.csv",
+      "sha256": "755011dbd44190e25e491e6a73b36d232b51d07d02b71f2779a28a441a3ec048",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/KO_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/MCD_H5_POINT.csv",
+      "sha256": "156a96bed55363a1154a9169e0601a0a24f953ee3efbcd691c81d667f42acb71",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/MCD_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/META_H5_POINT.csv",
+      "sha256": "fc605638bb1110f03c3454a38a8be78d9b76d7cc439b01e71bfcb59cf8046318",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/META_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/MMM_H5_POINT.csv",
+      "sha256": "7ecc143d8d87093b0904b338093f344aca8f9b3054416ea143e2e08a82481d68",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/MMM_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/MRK_H5_POINT.csv",
+      "sha256": "dea02d1fae6e1e3c70275d41a57968a80f94e7b103cdd8300b7edb3cc9fb9053",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/MRK_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/MSFT_H5_POINT.csv",
+      "sha256": "b4faae5b38a0b7dcb457d64f29b14d3d97c9c8feda2c81f835a1d95ada7f1cee",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/MSFT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/NFLX_H5_POINT.csv",
+      "sha256": "5c8b543d640dae2cf1f7b0a3d850cf26eddb44d9e51c3cc960c9778dea2aafed",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/NFLX_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/NKE_H5_POINT.csv",
+      "sha256": "d2fe3d69b009fe0125c030dce226a969070bab58479d13a2f1a3a0080944748d",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/NKE_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/NVDA_H5_POINT.csv",
+      "sha256": "8bc94066ea263dcf3b4b013fccf4400c5d7e0c84da4f30cb83cd3e97e2b84d91",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/NVDA_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/ORCL_H5_POINT.csv",
+      "sha256": "69f71209f570f8712f2fc1ce2087b7d36318d3cc4ac09399ae13193acde9c879",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/ORCL_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/PG_H5_POINT.csv",
+      "sha256": "520be6ed2377187abee91b45030cd2d5c490c200de458942851c7bd6d041641e",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/PG_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/PM_H5_POINT.csv",
+      "sha256": "dd5272b5ca94449ee2b11ebd6e5f98e0f965f30da504119408a336880f17e55d",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/PM_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/SHW_H5_POINT.csv",
+      "sha256": "1f3133dd43f96237d849534d38332aab5631d880b07ad1ae3a59a83a1dd07b36",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/SHW_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SME100_H5_POINT.csv",
+      "sha256": "6026ec8397f4be247173fbf6fc9424bdbc4764acb4661fd191c065125eb8c731",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SME100_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/binance/SOLUSDT_H5_POINT.csv",
+      "sha256": "b3906bf672e00e83011afc20c7b211880b98ddb22209861b646bb96b5131516d",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/binance/SOLUSDT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE180_H5_POINT.csv",
+      "sha256": "ca86f9e15d49fed2677a9e56a241c3a9bdf23f2261515c228be20f01e96067a2",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE180_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE380_H5_POINT.csv",
+      "sha256": "047dd43615cc79b4cb1510e67bcc91033443ae9e9bfd0099eccc8f44c290da70",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE380_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE50_H5_POINT.csv",
+      "sha256": "93c69deb8eb7a056916c4ac480167c05f9f212c6ce774bd3e0cd1267b0584ea6",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE50_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_ALL_SHARE_H5_POINT.csv",
+      "sha256": "dfa93b451a005850c2e46c8646a7eadfbb80f02d6b0d560597cd38e615c886b6",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_ALL_SHARE_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_COMPOSITE_H5_POINT.csv",
+      "sha256": "3b5b64081b6863f45ad56db2fd343fa9a3d6263a52e0ab58499cc90a826ce29c",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_COMPOSITE_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MEGA_CAP_H5_POINT.csv",
+      "sha256": "e50f08568a8c1999aa2bef6cb3507f70b94709a9bca9974380b1bdfdf0901c8d",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MEGA_CAP_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MIDCAP_COMPOSITE_H5_POINT.csv",
+      "sha256": "e8c2e354e4c2c45b2fd1d1366aa74bf525b562f79e30ebb4753811775d78ff72",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MIDCAP_COMPOSITE_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MID_CAP_H5_POINT.csv",
+      "sha256": "0eb0b0740cc4c462ca10bcc895223c9430cfc7a24d14f9fafaca8bdad36a1c40",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MID_CAP_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MID_SMALL_H5_POINT.csv",
+      "sha256": "079e55f6e82fcac4d74812637c2be27e3e7ea7d56948c335c08b6ab1f39e9123",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_MID_SMALL_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_SMALL_CAP_H5_POINT.csv",
+      "sha256": "5499eaab8b76f07fbdaf10bd1ee1c5902e2f0241e783f5ba79168c008835557a",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SSE_SMALL_CAP_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SZSE1000_H5_POINT.csv",
+      "sha256": "fbd22357cd16020aed2c87a09badb32a52dca31ce9df4a06139d856bc8212a0f",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SZSE1000_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SZSE300_H5_POINT.csv",
+      "sha256": "42143fe49a423c9a199f2dca8756f7273a8f75e56e511977d07a86acdc77bb92",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SZSE300_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/csi_indices/SZSE_COMPONENT_H5_POINT.csv",
+      "sha256": "101233c1982b5b403316b018eaee74c35e249155107947f4c0637d962261071e",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/csi_indices/SZSE_COMPONENT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/TRV_H5_POINT.csv",
+      "sha256": "d657921342d2f6f4095da741120bc6edf7d07f4c9302e3622175d725e9e25f33",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/TRV_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/TSLA_H5_POINT.csv",
+      "sha256": "583ca0d38f09648e37d378a1ee45b914c13127edcc75a6e15f2dab2ec305952b",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/TSLA_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/UNH_H5_POINT.csv",
+      "sha256": "a8e4fa9a2c2adf5110814a93ed88df689ac5844ac634c94772e2f61628de2524",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/UNH_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/V_H5_POINT.csv",
+      "sha256": "07480899f82f8f1b178b48ef7c920d018f8c41b135bc3eed86819ec304cc0d13",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/V_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/VZ_H5_POINT.csv",
+      "sha256": "29cd6db9c67258edd0aacea7a2f7bc7ae4969ddda36af0b6e3f5532090e9ffee",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/VZ_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/WMT_H5_POINT.csv",
+      "sha256": "4f7bd09e6afc6916f455ea7dd6d2c556c45e27ae0df01e855beaa5119cabb1b1",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/WMT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/volare_stocks/XOM_H5_POINT.csv",
+      "sha256": "7ba410194f3a012a715034f910f2239755199832d98200559134aabfb06071cb",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/volare_stocks/XOM_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H5_POINT/binance/XRPUSDT_H5_POINT.csv",
+      "sha256": "4314d899870f44f9a4fa00590e92dd58025b8d3c545e35f2e099c89b936f15f7",
+      "source": "finance/09_repaired_v1_20261031/H5_POINT/binance/XRPUSDT_H5_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/AAPL_H22_POINT.csv",
+      "sha256": "140434ece1776548f4f8fecd0cb21d34d8f12a1b5d1e7316111575a6d697eb52",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/AAPL_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/ADBE_H22_POINT.csv",
+      "sha256": "16f72f99e160986441ba203b23e44b334c9e85a8a7e0bbcca4fdd1916fc7a828",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/ADBE_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/AMD_H22_POINT.csv",
+      "sha256": "f074d239989d79f6fdd18dcb2b968bd33471242b90d65f85b83fbbdeb9085d92",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/AMD_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/AMGN_H22_POINT.csv",
+      "sha256": "89f5ace36bfea0e02460913bba153a5761f7d7adce88c748f119fb792a5f139b",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/AMGN_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/AMZN_H22_POINT.csv",
+      "sha256": "ca87810e8f02ddbfc97691dc3dc6f5d12c57b2bd029bc67d243bc2cf1fb413d0",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/AMZN_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/AXP_H22_POINT.csv",
+      "sha256": "5e501968ae3e93a94dcdbecc2f58f4f709f79a137220862152252ba851ebda8e",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/AXP_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/BA_H22_POINT.csv",
+      "sha256": "ff1386e09fba4caf1d28505990441a245f278909ff7ee9628aff093a60da2ce5",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/BA_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/binance/BNBUSDT_H22_POINT.csv",
+      "sha256": "2632046068fa360a46d48297937963c76c993addc51f7c63a7b659162c01c8c5",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/binance/BNBUSDT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/binance/BTCUSDT_H22_POINT.csv",
+      "sha256": "f94896d9fe40cf52b536b05be401e8735f2f65f988a6430a5a0af6be7f50a2de",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/binance/BTCUSDT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/CAT_H22_POINT.csv",
+      "sha256": "11bc9b0756d17c4e527b438a9d66b999c1aa3a6ac410288dabbce808bd1b982c",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/CAT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/CHINEXT_H22_POINT.csv",
+      "sha256": "0247f3236b18611e368bc19fdc394c29d0b15975438778ba2e9f5b48eac1d181",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/CHINEXT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/CRM_H22_POINT.csv",
+      "sha256": "a4abde4b8c0400a4df5c74b21849810048447803972a27794c986c6335e1c9d1",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/CRM_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/CSCO_H22_POINT.csv",
+      "sha256": "fb33ac473db8418d9e0b9a67e3b89c07d176cf8cbd03949f461fd9ac9cc84107",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/CSCO_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI100_H22_POINT.csv",
+      "sha256": "14f4cdc8da0a7cf54e824a5f93f289aa65230f90febaa8ccd04dce0fc04b3aa8",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI100_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI1000_H22_POINT.csv",
+      "sha256": "7caafd48c3d3490375d45f4eb952b4ffc9c2749734675515eed6f0584f05a015",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI1000_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI300_H22_POINT.csv",
+      "sha256": "faba99978c18008fa4ffd8e71d8131901701bdca5d66a4dd4df6364de0b642bc",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI300_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI500_H22_POINT.csv",
+      "sha256": "159d66798641999e5272270fa50f84d54faa00d50acfcc9a391706d47e4e7f10",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI500_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI800_H22_POINT.csv",
+      "sha256": "18a60b27cbe0db26477990f408c7a732544ff5edb77e28567368b110bc8c4197",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/CSI800_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/CVX_H22_POINT.csv",
+      "sha256": "e43a7ffdaa6a3af49fbe20df1b00c9d25b98791a6b8c408268fa9d116e80ede6",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/CVX_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/DIS_H22_POINT.csv",
+      "sha256": "7b85682b71260fb49edefa6d9fd8745a4a73db237862d52299f5d179c1086343",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/DIS_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/binance/ETCUSDT_H22_POINT.csv",
+      "sha256": "fd8a31398128c6d8545fa8c55c108fd2d9274d1f36dcdeeccee879b49459eb1f",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/binance/ETCUSDT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/GE_H22_POINT.csv",
+      "sha256": "30ed7b561c03b300023d09664a33d8ac2c1bd372c31715f3db19dab16b4d209e",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/GE_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/GOOGL_H22_POINT.csv",
+      "sha256": "baa8897604b6b395a400fc20818b13678c4d56e695d643a5c05b48015cd6d1fc",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/GOOGL_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/GS_H22_POINT.csv",
+      "sha256": "fe3af4e751955c4c1220ed5e5a928fc5cbb190ef6070c938d56ff13c7df82325",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/GS_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/HD_H22_POINT.csv",
+      "sha256": "807fa0da4fc575583020f6a335297272f5cac186c0d25bf58dcf390cf2a98022",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/HD_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/HON_H22_POINT.csv",
+      "sha256": "040e1d41212ecf092a454f10ebad90828faf40d945cac96382acc04057054c54",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/HON_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/IBM_H22_POINT.csv",
+      "sha256": "70faeed9651ceda19a9ea0385a9a65bcd3a4edc4810130ad611e93ccda95fb9e",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/IBM_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/JNJ_H22_POINT.csv",
+      "sha256": "4dbb62249b4ab601c16c35baacae372feb71903db77e0b61cc7955367f294c2c",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/JNJ_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/JPM_H22_POINT.csv",
+      "sha256": "65a32b999a4e2029bb273557ff54b29615c8ff8314ba3e2d56170bac080187bb",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/JPM_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/KO_H22_POINT.csv",
+      "sha256": "a013505e0e66b2d026ad5628bd5e24e93fffdb4f6e63329d57f5d54ee3c9131e",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/KO_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/MCD_H22_POINT.csv",
+      "sha256": "afee3acce7a1fe068fdbafad5f235c927fc6c6293b37c94d26dadec67542cacd",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/MCD_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/META_H22_POINT.csv",
+      "sha256": "4488dc2827be8e58af8826ebb5db79079863d5c195426f9137dae163850151bc",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/META_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/MMM_H22_POINT.csv",
+      "sha256": "dc5a59255984065b3abcf376db9797c022ecb6f199c4b4295b62cb84fb872888",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/MMM_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/MRK_H22_POINT.csv",
+      "sha256": "774d6537b987adf74d233ee34e6719e694b8e6af71042f3aba5ffe55c8467272",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/MRK_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/MSFT_H22_POINT.csv",
+      "sha256": "a05d19a5cddfc2f67793bb0ac0fd1f6b686174a4129ed221f5f0552c69c69c24",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/MSFT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/NFLX_H22_POINT.csv",
+      "sha256": "16e469e9c5403348f0d8eb7d90ae4152e878303b27075884a5d8c3cf4897cc31",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/NFLX_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/NKE_H22_POINT.csv",
+      "sha256": "2fafffe45bcb4149a4048b29ffcd44ed4afc3eb9a761218e44ebfa77a902051a",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/NKE_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/NVDA_H22_POINT.csv",
+      "sha256": "c37023192defbf6c58a800a6139a25ba8f612370caf99f32fddd78de88a832e7",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/NVDA_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/ORCL_H22_POINT.csv",
+      "sha256": "d0b4c83e584c3d97190fe8afbe22115144666ed01c2d832c5f668ad16c4a4059",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/ORCL_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/PG_H22_POINT.csv",
+      "sha256": "715b038418a2cb63539d0615e356883e925a43de6c6af3462e5780357a2423df",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/PG_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/PM_H22_POINT.csv",
+      "sha256": "dcf462783c5adad68650645c54efbaa3ceb23c372ea10558fd18a9d10c2e011a",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/PM_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/SHW_H22_POINT.csv",
+      "sha256": "ed8f4a542503a74ceca61acff179e0501aea24e43d8429725d1165f9dbef659c",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/SHW_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SME100_H22_POINT.csv",
+      "sha256": "695bcdb50e09734e39b5847259a8121816e8703df5d14e3395471eff2bf7629a",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SME100_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/binance/SOLUSDT_H22_POINT.csv",
+      "sha256": "42b28e55c302d0be01580297ea0e175cf255b3fb79a177ca8c0dd11d4feebd36",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/binance/SOLUSDT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE180_H22_POINT.csv",
+      "sha256": "f67db6e2219992d2b2701fbd8e4226543d01461ee32c2d7fe1445f71652a14ab",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE180_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE380_H22_POINT.csv",
+      "sha256": "122c10b03e7106deeb85e919f44501ca4e12e428282de6589bc30a637b59b043",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE380_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE50_H22_POINT.csv",
+      "sha256": "3ffbbcfa472eae0d701da304acf4f2346ce1c809d5d00aa73b27692138d74562",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE50_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_ALL_SHARE_H22_POINT.csv",
+      "sha256": "635244400d59ab2ce63f0638e52c4faa4a1898a7d8c63ee4cf61dafb67628f1f",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_ALL_SHARE_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_COMPOSITE_H22_POINT.csv",
+      "sha256": "7fee9604bf6c52b69b998fa1be11be3173922a560074df80ef6177bce9fd59bc",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_COMPOSITE_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MEGA_CAP_H22_POINT.csv",
+      "sha256": "5a0ed1b0572169ac985a75ffa2c4641d8f823caf188f285990b0f76641e8833d",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MEGA_CAP_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MIDCAP_COMPOSITE_H22_POINT.csv",
+      "sha256": "0d71539cfa270deb9c5cf159d3aaf2aa599344074975b25eda17b2263eaf109c",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MIDCAP_COMPOSITE_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MID_CAP_H22_POINT.csv",
+      "sha256": "d3eba9af07445a7c78f5ac9ea70fef02780ac6edcf0bf843f0c96b99d74a1e59",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MID_CAP_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MID_SMALL_H22_POINT.csv",
+      "sha256": "a1c5f2ffbf83aa8a5e9948eb74526d396981a24c8429dbdc7775ba8cf13e8b96",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_MID_SMALL_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_SMALL_CAP_H22_POINT.csv",
+      "sha256": "29c7242d7bffdfce85c3d64f5e3932c5868a1ef7b5e44c6e54b23b4ac0d49207",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SSE_SMALL_CAP_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SZSE1000_H22_POINT.csv",
+      "sha256": "bfd50e2252959077756c40a225ae30e159da09503ae66584916ffe49feb7fcce",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SZSE1000_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SZSE300_H22_POINT.csv",
+      "sha256": "0e9bd226feceb74f244061e52fc4a5cb18dd53ce9883b5e14cc251ee6b0b3fb2",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SZSE300_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/csi_indices/SZSE_COMPONENT_H22_POINT.csv",
+      "sha256": "f82a85514e85e432d2f7aae0b5f3efc2d1557e247300ee360d918481b17d8e22",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/csi_indices/SZSE_COMPONENT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/TRV_H22_POINT.csv",
+      "sha256": "ba1980ea7b800157f1a80cd7d3234f4531f98a51c9bca55a37306de9ccea551c",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/TRV_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/TSLA_H22_POINT.csv",
+      "sha256": "9d399cab1170f90b8763ecc4cf7d9a9253f302df8bc40bbb2bc9504a79946fea",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/TSLA_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/UNH_H22_POINT.csv",
+      "sha256": "951cc4bfa83c7dc258a4fd3db8067646f58363873b1b4c38c92ed4bbca799827",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/UNH_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/V_H22_POINT.csv",
+      "sha256": "9cdc8a2d0489bcec33b21ade4412627edcba5dd9fbf3106d3485e8b683619bf8",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/V_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/VZ_H22_POINT.csv",
+      "sha256": "0ceed00e0a83593f550b287017701186afc17d47f2fef7ec47c08eb91bc37102",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/VZ_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/WMT_H22_POINT.csv",
+      "sha256": "d16802cc88f68cdbada547cb9256e74b204df96fdd47ab5488353e663571aa56",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/WMT_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/volare_stocks/XOM_H22_POINT.csv",
+      "sha256": "096a1118294d4db2d3bffd80b6fb402eb53250275b78b28fb5046b4d3282b4d3",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/volare_stocks/XOM_H22_POINT.csv"
+    },
+    {
+      "path": "data/09_repaired_v1_20261031/H22_POINT/binance/XRPUSDT_H22_POINT.csv",
+      "sha256": "e4d0215369d38846d28777e35d2f03b4dcdd9741278905a9094c87700bb14718",
+      "source": "finance/09_repaired_v1_20261031/H22_POINT/binance/XRPUSDT_H22_POINT.csv"
+    },
+    {
+      "path": "artifacts/clock_features/7f720252157ff9840c1b_CHINEXT.npz",
+      "sha256": "7f720252157ff9840c1bfef4514ac17a54611c14773809a11922c2ccc2e98a4a",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/CHINEXT.npz"
+    },
+    {
+      "path": "artifacts/clock_features/7383f7160f2fb9d540ce_CSI100.npz",
+      "sha256": "7383f7160f2fb9d540ce4688efdc96dddda4e5fba7fe6fcf2269a84aa31de057",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/CSI100.npz"
+    },
+    {
+      "path": "artifacts/clock_features/9b16ec3bca402d9d5474_CSI1000.npz",
+      "sha256": "9b16ec3bca402d9d5474a51bde15ce0d2eab7f1f34bf6df40ed5018d6111be74",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/CSI1000.npz"
+    },
+    {
+      "path": "artifacts/clock_features/ed50a981e77797fa9c96_CSI300.npz",
+      "sha256": "ed50a981e77797fa9c967b3aac238f0b873b832e68def4cb0ec172e88eed1df6",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/CSI300.npz"
+    },
+    {
+      "path": "artifacts/clock_features/931d1696c81d50ecef04_CSI500.npz",
+      "sha256": "931d1696c81d50ecef04f70e1c080979cbd7c528c64111df2ee268c05196a023",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/CSI500.npz"
+    },
+    {
+      "path": "artifacts/clock_features/bb82a693cab1483f1ce6_CSI800.npz",
+      "sha256": "bb82a693cab1483f1ce68a6227137bc0cadf149aec72bdf63cdb9df7e3102598",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/CSI800.npz"
+    },
+    {
+      "path": "artifacts/clock_features/a8479d158362444216e5_SME100.npz",
+      "sha256": "a8479d158362444216e55fdf0a561180a5ed413f715cc0ebe4e8f4b5c2ce5d77",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SME100.npz"
+    },
+    {
+      "path": "artifacts/clock_features/dcded39bf6060feead3a_SSE180.npz",
+      "sha256": "dcded39bf6060feead3a342df5b7952a740cefd5e87ba297e08c35d1a84bbb50",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE180.npz"
+    },
+    {
+      "path": "artifacts/clock_features/d4ab18e0de218683f91c_SSE380.npz",
+      "sha256": "d4ab18e0de218683f91c35910a1d0fd11ac2f2064119b17fc7d979f53a5d633a",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE380.npz"
+    },
+    {
+      "path": "artifacts/clock_features/e8709dc2a3b3093f28d6_SSE50.npz",
+      "sha256": "e8709dc2a3b3093f28d69ad5a424cd57c370967b1eb2bcaa0f548b94b16d1620",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE50.npz"
+    },
+    {
+      "path": "artifacts/clock_features/1b3dab6206d7f5455e96_SSE_ALL_SHARE.npz",
+      "sha256": "1b3dab6206d7f5455e968a4b053eeb8b9405f1b34d775a36d215a5cbcfe6d2f0",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_ALL_SHARE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/551a975bad20c537cb44_SSE_COMPOSITE.npz",
+      "sha256": "551a975bad20c537cb44566d77645ccf695adc1813c4b2eccdbf2f23b3c173da",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_COMPOSITE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/fb14017a0f09be5372e7_SSE_MEGA_CAP.npz",
+      "sha256": "fb14017a0f09be5372e747c8901ca3f437d5f0c5a97698fb10506555f5d13417",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_MEGA_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/1a2b1912a7eb8f69b879_SSE_MIDCAP_COMPOSITE.npz",
+      "sha256": "1a2b1912a7eb8f69b8798f36a1fb62ccb055a33716df47ae6164baaa9a653963",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_MIDCAP_COMPOSITE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/975ad766be59203a0b49_SSE_MID_CAP.npz",
+      "sha256": "975ad766be59203a0b49dd89281a166376b69913e0a2a574a23ac893dbb3eec0",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_MID_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/649960fe83c21c672eb6_SSE_MID_SMALL.npz",
+      "sha256": "649960fe83c21c672eb653374d7dffaa80b8ad3355f8c055f0a839f0b3c0a6c9",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_MID_SMALL.npz"
+    },
+    {
+      "path": "artifacts/clock_features/de33d4dde3d4c63a96b0_SSE_SMALL_CAP.npz",
+      "sha256": "de33d4dde3d4c63a96b0dbb4eb2d377501af547b2fa51308c428782b8ec44291",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SSE_SMALL_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/15228c493cc5fcbbc36c_SZSE1000.npz",
+      "sha256": "15228c493cc5fcbbc36cebc23916fbefae35b7a9cd0503fbcac3a2ae519da20c",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SZSE1000.npz"
+    },
+    {
+      "path": "artifacts/clock_features/abd8209e73c63531c3bb_SZSE300.npz",
+      "sha256": "abd8209e73c63531c3bbf09e5a6eaf95898e7cdfeb0ef9478e275017dce8228f",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SZSE300.npz"
+    },
+    {
+      "path": "artifacts/clock_features/47827f714700431a0a92_SZSE_COMPONENT.npz",
+      "sha256": "47827f714700431a0a92194519014ce84de612f3b1ead0142cf683fd2b5ec77c",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H1/SZSE_COMPONENT.npz"
+    },
+    {
+      "path": "artifacts/clock_features/3b7fe22cd005825d18b8_CHINEXT.npz",
+      "sha256": "3b7fe22cd005825d18b830cb5d1b2869c49a975a4ddfa9a601909a8dad4f9346",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/CHINEXT.npz"
+    },
+    {
+      "path": "artifacts/clock_features/31574d9ada7d53c63a5b_CSI100.npz",
+      "sha256": "31574d9ada7d53c63a5be5d451ef495ee4929d7d3015e2faa0f16ae8206202cd",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/CSI100.npz"
+    },
+    {
+      "path": "artifacts/clock_features/4bfb51f7901a47a64467_CSI1000.npz",
+      "sha256": "4bfb51f7901a47a64467aa1bea35912251911a238eeeac80fa1d75fe18b62efa",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/CSI1000.npz"
+    },
+    {
+      "path": "artifacts/clock_features/5051d38fda9d51e3395d_CSI300.npz",
+      "sha256": "5051d38fda9d51e3395df2ff0a525996d5e2966104a60dd464df9bff5ad78bc3",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/CSI300.npz"
+    },
+    {
+      "path": "artifacts/clock_features/55bbc402d77e4041ca19_CSI500.npz",
+      "sha256": "55bbc402d77e4041ca19ddf064dad9d8dbf9306ad52e962610ca2cef99034989",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/CSI500.npz"
+    },
+    {
+      "path": "artifacts/clock_features/1c04f5e825e01acf408c_CSI800.npz",
+      "sha256": "1c04f5e825e01acf408c95bbb5708a88008e428fe1b788d0675e73dc8d45a74c",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/CSI800.npz"
+    },
+    {
+      "path": "artifacts/clock_features/2f459faef81e927b2c55_SME100.npz",
+      "sha256": "2f459faef81e927b2c55ed5191601d790e4d72a1c526ee16893da3ee183ebd66",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SME100.npz"
+    },
+    {
+      "path": "artifacts/clock_features/5ed0c056cb0b4f840d07_SSE180.npz",
+      "sha256": "5ed0c056cb0b4f840d0791c323cdb3e18d05fa73a75dc031e1a8e7c39a598b57",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE180.npz"
+    },
+    {
+      "path": "artifacts/clock_features/3451f0ca4647638ecb26_SSE380.npz",
+      "sha256": "3451f0ca4647638ecb26da3583d83c2af31935d3f6e8cc5755274fde62283802",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE380.npz"
+    },
+    {
+      "path": "artifacts/clock_features/8bcfa56a47ae42a331df_SSE50.npz",
+      "sha256": "8bcfa56a47ae42a331df591c0609054eab5fb374f6c0b15f9045bf9d83bcb126",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE50.npz"
+    },
+    {
+      "path": "artifacts/clock_features/4a047b6c27dffd035f42_SSE_ALL_SHARE.npz",
+      "sha256": "4a047b6c27dffd035f4246b98cf4c4045d01f9b1aeb978dfb8fc5448f294ccf5",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_ALL_SHARE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/4ae47b88d8bfee3a4052_SSE_COMPOSITE.npz",
+      "sha256": "4ae47b88d8bfee3a40522ea4f4f2c6982433e94cd0da1e0891fa2c3ce338ce00",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_COMPOSITE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/0858278a384a4037e90a_SSE_MEGA_CAP.npz",
+      "sha256": "0858278a384a4037e90a3f04085b424deb13c4dfffcb9a4c6e6ff0a746f71a1d",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_MEGA_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/c8eed012ea8d8d7318dc_SSE_MIDCAP_COMPOSITE.npz",
+      "sha256": "c8eed012ea8d8d7318dc04bd8d606bdc93730a99e842736465ae734eca1fa555",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_MIDCAP_COMPOSITE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/442e1e56aad547f4c16c_SSE_MID_CAP.npz",
+      "sha256": "442e1e56aad547f4c16c10268fb5d279f018e70b245f5b159fefdceeef04b9da",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_MID_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/0836924dc85322e6d0b4_SSE_MID_SMALL.npz",
+      "sha256": "0836924dc85322e6d0b42c8db15d47e1f187e7effe99305f64e7e7f02039cab0",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_MID_SMALL.npz"
+    },
+    {
+      "path": "artifacts/clock_features/797ec2210cbce25fc2fa_SSE_SMALL_CAP.npz",
+      "sha256": "797ec2210cbce25fc2fa9cfc6818e4fa6d440bf5719683a0d63eae58fde13db6",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SSE_SMALL_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/69db678cd66f127254a6_SZSE1000.npz",
+      "sha256": "69db678cd66f127254a6d30510fdb489ea67765afc0e0ad0052786d10b679eaa",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SZSE1000.npz"
+    },
+    {
+      "path": "artifacts/clock_features/17dba671c66eeccce19e_SZSE300.npz",
+      "sha256": "17dba671c66eeccce19e613f088005d5ffa1e87c1ef1a887c0189bd6dfe3eb14",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SZSE300.npz"
+    },
+    {
+      "path": "artifacts/clock_features/dc318b79378189a9e762_SZSE_COMPONENT.npz",
+      "sha256": "dc318b79378189a9e7629876b215abb1be871c52e6e97e552ec431c1c030b0c8",
+      "source": "research_context/formal65_fullsplit_completion_20261026/china_features0/H5_POINT/SZSE_COMPONENT.npz"
+    },
+    {
+      "path": "artifacts/clock_features/a9f26f0814606d6bb1f2_CHINEXT.npz",
+      "sha256": "a9f26f0814606d6bb1f2a35b788081ec8d713e114b71fea81b5c55b76ec5f365",
+      "source": "research_state/paper_c/h22_china_intraday_qualification_20261025/observed_features/CHINEXT.npz"
+    },
+    {
+      "path": "artifacts/clock_features/f052b252ac76ccd5e950_CSI100.npz",
+      "sha256": "f052b252ac76ccd5e95003bd3614cdb0a9de47714a4142b66fbae44febda70c8",
+      "source": "research_state/paper_c/h22_china_intraday_qualification_20261025/observed_features/CSI100.npz"
+    },
+    {
+      "path": "artifacts/clock_features/a1c8e511d88a545c0b8e_CSI1000.npz",
+      "sha256": "a1c8e511d88a545c0b8eeff529fc9ecb0471cc80bfbbe2a556ccfd115a0175a3",
+      "source": "research_state/paper_c/h22_china_intraday_qualification_20261025/observed_features/CSI1000.npz"
+    },
+    {
+      "path": "artifacts/clock_features/820336e013d11e517787_CSI300.npz",
+      "sha256": "820336e013d11e517787967be332d0876b511bb5fceb0d63a5a82f8fae209233",
+      "source": "research_state/paper_c/h22_china_intraday_mapping_alignment_20261025/observed_features/CSI300.npz"
+    },
+    {
+      "path": "artifacts/clock_features/f63af07aab611e68dc8c_CSI500.npz",
+      "sha256": "f63af07aab611e68dc8cbdb439558391c701d3f142d0888bd7409258774aef65",
+      "source": "research_state/paper_c/h22_china_intraday_mapping_alignment_20261025/observed_features/CSI500.npz"
+    },
+    {
+      "path": "artifacts/clock_features/1b6bebceb9cac8f03734_CSI800.npz",
+      "sha256": "1b6bebceb9cac8f0373498573a17024bc8dd2663d3a9cc3320f0dde94cb83502",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/CSI800.npz"
+    },
+    {
+      "path": "artifacts/clock_features/c2713d0e57d6fe091b78_SME100.npz",
+      "sha256": "c2713d0e57d6fe091b78a7f4d459aa52a2b910cca4e3a26fa3af4258887ecc41",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SME100.npz"
+    },
+    {
+      "path": "artifacts/clock_features/8e3c72870e83c46be08b_SSE180.npz",
+      "sha256": "8e3c72870e83c46be08be37a3e4020ab36062d5e8f1e2f42056a55f8c128e6ec",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE180.npz"
+    },
+    {
+      "path": "artifacts/clock_features/202b92a44beb7ebbb8b5_SSE380.npz",
+      "sha256": "202b92a44beb7ebbb8b597f4e5187ac70cdfb607e2264bc1efbdc7287e0cafa2",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE380.npz"
+    },
+    {
+      "path": "artifacts/clock_features/044b70bb2fe3a09b3afa_SSE50.npz",
+      "sha256": "044b70bb2fe3a09b3afa65469f3e75cd0c44b7b37fc018dfeffe671ea92b6ce8",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE50.npz"
+    },
+    {
+      "path": "artifacts/clock_features/f188b9990732188f09b5_SSE_ALL_SHARE.npz",
+      "sha256": "f188b9990732188f09b540ffbde2b4812e28f11175cade796ca0aa1ab326c2a2",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_ALL_SHARE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/0e8d8726ea613e8ba62d_SSE_COMPOSITE.npz",
+      "sha256": "0e8d8726ea613e8ba62d69864c7cfd3152010ccbb3c53b88fbc25dbc4722ad74",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_COMPOSITE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/fab3fb452b5fc28a73e1_SSE_MEGA_CAP.npz",
+      "sha256": "fab3fb452b5fc28a73e1efc499ef9fd2e6c812b88423cbde7647d41f2994eb65",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_MEGA_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/fe9bdd13e10dac8f497a_SSE_MIDCAP_COMPOSITE.npz",
+      "sha256": "fe9bdd13e10dac8f497abc888e35aa08f898fc8dfdc429336e82034b8f1cf67e",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_MIDCAP_COMPOSITE.npz"
+    },
+    {
+      "path": "artifacts/clock_features/2e053e80e804ecc3af3a_SSE_MID_CAP.npz",
+      "sha256": "2e053e80e804ecc3af3a601db50feb6e6cee8a13935e61373facd4ca5c48ae00",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_MID_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/57585f7c1907332ecd39_SSE_MID_SMALL.npz",
+      "sha256": "57585f7c1907332ecd39850f83b213ec6e5b708a0c21d153133a5a066e301300",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_MID_SMALL.npz"
+    },
+    {
+      "path": "artifacts/clock_features/7e4b3bbe41840fe8866c_SSE_SMALL_CAP.npz",
+      "sha256": "7e4b3bbe41840fe8866c2711a93706ae92a14237015f5c888bc2d06057dcad50",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SSE_SMALL_CAP.npz"
+    },
+    {
+      "path": "artifacts/clock_features/e4d186164a9ed6ef90e9_SZSE1000.npz",
+      "sha256": "e4d186164a9ed6ef90e9e2ccf51f67a2e998d44ae52b235bfb57068f0eb5f8e8",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SZSE1000.npz"
+    },
+    {
+      "path": "artifacts/clock_features/adb023433d062bac23ed_SZSE300.npz",
+      "sha256": "adb023433d062bac23edf0ac023939dbb2d0d4a69f9936a40c0a9064cbc0bdeb",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SZSE300.npz"
+    },
+    {
+      "path": "artifacts/clock_features/9f319589a7f774be060d_SZSE_COMPONENT.npz",
+      "sha256": "9f319589a7f774be060d9264f53c15f7b3cb3dab6949b64ddb42531134036c0e",
+      "source": "research_state/paper_c/h22_china_intraday_source_completion_20261025/observed_features/SZSE_COMPONENT.npz"
+    }
+  ],
+  "support": {
+    "path": "configs/support_plan.json.gz",
+    "sha256": "57c754386a787fe1128d48799f8a0fb833219d52cc0d676d1b07a7ffdcb2071d",
+    "uncompressed_sha256": "4318baf5238c43970212ca052ffb0360188771aadf4ab42677c6585b6f929f6f"
+  },
+  "description": "Registered observations and CLOCK7 feature packs for the retained 65-asset version. The compressed support plan contains the original split indices."
+}

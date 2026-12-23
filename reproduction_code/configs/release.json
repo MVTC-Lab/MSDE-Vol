@@ -1,0 +1,5393 @@
+{
+  "model": "MSDE-Vol",
+  "support": {
+    "path": "configs/support_plan.json.gz",
+    "sha256": "57c754386a787fe1128d48799f8a0fb833219d52cc0d676d1b07a7ffdcb2071d",
+    "uncompressed_sha256": "4318baf5238c43970212ca052ffb0360188771aadf4ab42677c6585b6f929f6f"
+  },
+  "horizons": [
+    "H1",
+    "H5_POINT",
+    "H22_POINT"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "qualified_hc_pairs_B": {
+    "path": "artifacts/model/normalization.json",
+    "sha256": "02b950cd0aa183e93ea6cd70a3c5d4e6fdd342aa2c89e26db6874e7678779f9c"
+  },
+  "crypto_all_h": {
+    "H1/seed2026": {
+      "source_task": {
+        "horizon": "H1",
+        "seed": 2026,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2026.json",
+          "sha256": "1bc7c7ae495f1351aad750af709cb73bd3532aca220a7f7758582d551e3ab8e2",
+          "bytes": 1007
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H1/NE_seed2026.pth",
+            "sha256": "149ff850087996328a500ae35e242fbced3f41a5bea3c53fe73a7c8683de614c",
+            "bytes": 80109
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H1/DLE_seed2026.pth",
+            "sha256": "d990d0e2b629b6462e16a6a8ad9ec79f99289ac45b0e04d16acec6fe9fd894aa",
+            "bytes": 47149
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2026.json",
+          "sha256": "c749e5b60f0c3af417aa3c5e82eaa18a83133215c024e4ced845cd0654db9ee2",
+          "bytes": 1249
+        },
+        "hc_gate": 0.138816580086895,
+        "bounded": {
+          "path": "artifacts/model/crypto/H1/BO.json",
+          "sha256": "cb4aa988974987047b4b669f0d34dc0678c289c303d526cbd948513cc719acf0",
+          "bytes": 48082
+        },
+        "bounded_epoch": 30,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H1/M2_seed2026.json",
+          "sha256": "53b0e7af1f746d469e476dfbd1c2999a0d374579d3723ebc0d6fb158f1336327",
+          "bytes": 61897
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.9999998449871924,
+          1.5501280755870412e-07
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H1/private_DLinear_seed2026.pth",
+          "sha256": "7b1b90bcab6cff27c35bec48422c350624daabca7eac883f931af115d8682c98",
+          "bytes": 54029
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H1/context_head_seed2026.json",
+          "sha256": "365b15690dfd161a28996a878d5b61c00fcaf6a1bade9d18f8d494752c4286f7",
+          "bytes": 32282
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H1/preprocessor_seed2026.json",
+        "sha256": "323842c5728c20ff5a8eb7e418b908b62064b186fd9be459793a12c080ac0d16"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H1/direction_seed2026.json",
+        "sha256": "eceb88f145babd0ab254dd4e8efc1571cb4ba48085e5623a65dc567856de2cbe"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H1/amplitude_seed2026.json",
+        "sha256": "f6718cf2eae51cba43da86d54f2ea08f29e767a28b9a39836035ec6537f418f2"
+      },
+      "asset_scales": [
+        1.0527286414410504,
+        1.0526569055019548,
+        1.0610613290200932,
+        0.9524654427843996,
+        1.0547251884140025
+      ]
+    },
+    "H1/seed2027": {
+      "source_task": {
+        "horizon": "H1",
+        "seed": 2027,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2027.json",
+          "sha256": "1fc0d6efef0796f389a26e453d1a391afe15aaa4d4291b1dbf465ddf8547ff44",
+          "bytes": 1007
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H1/NE_seed2027.pth",
+            "sha256": "a14000eb591d90e6941c1621aa320aa0ecc17548f7b3d770b7d938b6ce6782c3",
+            "bytes": 80237
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H1/DLE_seed2027.pth",
+            "sha256": "31d12b9687271ebcc83398430732831436d7df2aced1cbec32cb44341fe494e4",
+            "bytes": 47149
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2027.json",
+          "sha256": "ec50608ed4188c737fb6243c8705d8ad5a7082942b94d72c96ff54a410116ef8",
+          "bytes": 1252
+        },
+        "hc_gate": 0.10095350719098876,
+        "bounded": {
+          "path": "artifacts/model/crypto/H1/BO.json",
+          "sha256": "cb4aa988974987047b4b669f0d34dc0678c289c303d526cbd948513cc719acf0",
+          "bytes": 48082
+        },
+        "bounded_epoch": 30,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H1/M2_seed2027.json",
+          "sha256": "63a5525b8c12026d2578ea21e9988507837b83548f0facc2f155e07edca2fb84",
+          "bytes": 28575
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.9999992298569735,
+          7.701430264521785e-07
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H1/private_DLinear_seed2027.pth",
+          "sha256": "d55dd005f16ec510cb28dd2d6938d81e64161515bdd8718b4713eb54b5fa26ca",
+          "bytes": 53965
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H1/context_head_seed2027.json",
+          "sha256": "50d7112b53b62bfd51bfe6564c7f8b63a19c223c6996f0d46b313960bde5e9f7",
+          "bytes": 32245
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H1/preprocessor_seed2027.json",
+        "sha256": "cc07796aa775c34766778468a740700903f9b57c91dc731786f9d586ca581cf9"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H1/direction_seed2027.json",
+        "sha256": "b7acb0ea814a2e1e71a2e608fb52295c5435cab5e6c6548de51122418128e648"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H1/amplitude_seed2027.json",
+        "sha256": "48c0b462728a5b18b2463cb10cca26f9656740631a278fa76ba715e3c43def13"
+      },
+      "asset_scales": [
+        1.0527286414410504,
+        1.0526569055019548,
+        1.0610613290200932,
+        0.9524654427843996,
+        1.0547251884140025
+      ]
+    },
+    "H1/seed2028": {
+      "source_task": {
+        "horizon": "H1",
+        "seed": 2028,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2028.json",
+          "sha256": "316a0ba2e2c3a5e8f3c4463606afb2be56be21b2212bbee06a04a78b000882cf",
+          "bytes": 1007
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H1/NE_seed2028.pth",
+            "sha256": "ae9d0e7f67138f6dc03f99fc28ccbe97e2b4b5031be256a9cda78435209ce964",
+            "bytes": 79981
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H1/DLE_seed2028.pth",
+            "sha256": "a1f30db10a994eeb8e4fabf224af3b21e0e3fca4898053d6dc8d53616aea36bb",
+            "bytes": 47149
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2028.json",
+          "sha256": "fea7090fb567c763d9aa53c512c9e0f5b89e5a1775e31675773270f1d61e97ca",
+          "bytes": 1253
+        },
+        "hc_gate": 0.19738650426016358,
+        "bounded": {
+          "path": "artifacts/model/crypto/H1/BO.json",
+          "sha256": "cb4aa988974987047b4b669f0d34dc0678c289c303d526cbd948513cc719acf0",
+          "bytes": 48082
+        },
+        "bounded_epoch": 30,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H1/M2_seed2028.json",
+          "sha256": "9784d9f15712a260f7ed713dc66220cb9add6cd89a09c60072033602e0f97a3c",
+          "bytes": 28605
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.9999978191380556,
+          2.180861944389232e-06
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H1/private_DLinear_seed2028.pth",
+          "sha256": "0920fac17f9c859457dd641b7948a86d302f59166b8a6276feebfd6e90c33e3a",
+          "bytes": 53901
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H1/context_head_seed2028.json",
+          "sha256": "0410a2621e200d150e39cd91618f705d77b555e0df4442e80ffef204cee7fbd7",
+          "bytes": 32268
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H1/preprocessor_seed2028.json",
+        "sha256": "5b5798e94685a6b0dc61b9c29c5daa1e9a3b8fc1b5b28481084d5c88b7bee9e7"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H1/direction_seed2028.json",
+        "sha256": "67794851e30f62d5fad8307449ddf83dfb309be6dc7c591119ad2def119dcf83"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H1/amplitude_seed2028.json",
+        "sha256": "f9a94d5399c67ca928dcdb3288cc6f34908352fb9a6c329b6e39714c7e3f933a"
+      },
+      "asset_scales": [
+        1.0527286414410504,
+        1.0526569055019548,
+        1.0610613290200932,
+        0.9524654427843996,
+        1.0547251884140025
+      ]
+    },
+    "H5_POINT/seed2026": {
+      "source_task": {
+        "horizon": "H5_POINT",
+        "seed": 2026,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2026.json",
+          "sha256": "1bc7c7ae495f1351aad750af709cb73bd3532aca220a7f7758582d551e3ab8e2"
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H5/NE_seed2026.pth",
+            "sha256": "e4685f10206ba47e77d5b23a659a9724db95d4779ac5a062d408dbad63881249"
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H5/DLE_seed2026.pth",
+            "sha256": "81a06c0419cbd6a8cab80f3d4fcd4ae1e087801af42c8b9957f71fb78d188a9b"
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2026.json",
+          "sha256": "c749e5b60f0c3af417aa3c5e82eaa18a83133215c024e4ced845cd0654db9ee2"
+        },
+        "hc_gate": 0.27475901417081805,
+        "bounded": {
+          "path": "artifacts/model/crypto/H5/BO.json",
+          "sha256": "0e1ece6ab506c10cfd86738b87315a43e0abbd76405d13e7c599fe5c87c24eaa"
+        },
+        "bounded_epoch": 1,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H5/M2_seed2026.json",
+          "sha256": "0f051915e6f46fb5ee8c1e3cf94c1266b6ac2da656e8b852c2e0753c040af2f9"
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.9999996156302711,
+          3.843697288797648e-07
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H5/private_DLinear_seed2026.pth",
+          "sha256": "e46e960d097a85809da7e8e1af5e6281bdcc2feb364b3fabb647133c463e9ca8"
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H5/context_head_seed2026.json",
+          "sha256": "909221180a63321ebec51768d721856d580370f7f010864c8cf6c2809d277a91"
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H5/preprocessor_seed2026.json",
+        "sha256": "ad5517b2cf498e37783f35fed34be3d7b223172309e2bd7db59a48a9d0c88f1d"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H5/direction_seed2026.json",
+        "sha256": "5119226c7fcb5bc061fd4656373688503c7696169bd19465a5f90fff0ec7d2b5"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H5/amplitude_seed2026.json",
+        "sha256": "554d950f4f352c87fd0bad9835b5c4c81bf82b3407f6cacd8d84967ecb847197"
+      },
+      "asset_scales": [
+        1.0540734924259707,
+        1.0532623984532195,
+        1.0622338296606417,
+        0.9533226090632791,
+        1.0554073064856533
+      ]
+    },
+    "H5_POINT/seed2027": {
+      "source_task": {
+        "horizon": "H5_POINT",
+        "seed": 2027,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2027.json",
+          "sha256": "1fc0d6efef0796f389a26e453d1a391afe15aaa4d4291b1dbf465ddf8547ff44"
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H5/NE_seed2027.pth",
+            "sha256": "81a93869af470a9b9b6a6ce138559da709fe96a0be49689cdcecd6be7505fccb"
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H5/DLE_seed2027.pth",
+            "sha256": "6c93388231915c2ccb03f79df10f1fa842c8d83d0fb1a9735e2e15db1035a362"
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2027.json",
+          "sha256": "ec50608ed4188c737fb6243c8705d8ad5a7082942b94d72c96ff54a410116ef8"
+        },
+        "hc_gate": 0.1638680407618088,
+        "bounded": {
+          "path": "artifacts/model/crypto/H5/BO.json",
+          "sha256": "0e1ece6ab506c10cfd86738b87315a43e0abbd76405d13e7c599fe5c87c24eaa"
+        },
+        "bounded_epoch": 1,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H5/M2_seed2027.json",
+          "sha256": "f4d7af26c1c2ddd131e486a5420089d47f19360a4f93bf1b03b38ad7b0cd9cf2"
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.12264982383847045,
+          0.8773501761615295
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H5/private_DLinear_seed2027.pth",
+          "sha256": "5238dc302bf62a37a6212dbc27296573119da69a729413f42c3a3534da78cf1c"
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H5/context_head_seed2027.json",
+          "sha256": "ca1257c0e1a6bbc7fe0c9ee35cfb8d5547414e19c0da99d12d5df7318a5915e8"
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H5/preprocessor_seed2027.json",
+        "sha256": "69703cbdbb511912dd784a53cdcd6235b6a7a58618717255647e55e8cdc3f001"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H5/direction_seed2027.json",
+        "sha256": "345090e1be96fdb8ba47d54d263e890e9ab5fbf64d1399974297747cca75ef6a"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H5/amplitude_seed2027.json",
+        "sha256": "348244832ca928521299a57f04b70d806fbb25660cf636e9c7fd526a03a89d04"
+      },
+      "asset_scales": [
+        1.0540734924259707,
+        1.0532623984532195,
+        1.0622338296606417,
+        0.9533226090632791,
+        1.0554073064856533
+      ]
+    },
+    "H5_POINT/seed2028": {
+      "source_task": {
+        "horizon": "H5_POINT",
+        "seed": 2028,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2028.json",
+          "sha256": "316a0ba2e2c3a5e8f3c4463606afb2be56be21b2212bbee06a04a78b000882cf"
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H5/NE_seed2028.pth",
+            "sha256": "8b742ab0a3d38a35d6399102e1e53cef5a67ff99e698fabe242f01eed63d5a1c"
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H5/DLE_seed2028.pth",
+            "sha256": "db9752bcf724808d408caf32df9c90db87123cf19253062e4363ae8d3630efbe"
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2028.json",
+          "sha256": "fea7090fb567c763d9aa53c512c9e0f5b89e5a1775e31675773270f1d61e97ca"
+        },
+        "hc_gate": 0.2844461623197893,
+        "bounded": {
+          "path": "artifacts/model/crypto/H5/BO.json",
+          "sha256": "0e1ece6ab506c10cfd86738b87315a43e0abbd76405d13e7c599fe5c87c24eaa"
+        },
+        "bounded_epoch": 1,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H5/M2_seed2028.json",
+          "sha256": "9cc5b629f0f83e827c2e18300fc89af0c6b4e44bdedf4178d4833b8303d11469"
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.10860930451697459,
+          0.8913906954830254
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H5/private_DLinear_seed2028.pth",
+          "sha256": "ba1161842e2efcce18cc5655235bab339211cf58056f308a051ed5b6117bcf6c"
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H5/context_head_seed2028.json",
+          "sha256": "967cff299a906e11f60b817b797190a85b116dd7923b90476ce93888d1e842e1"
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H5/preprocessor_seed2028.json",
+        "sha256": "53f97180cbaac293ea6d55cd56882d535a8b575ccb9a387bb9005327156516e7"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H5/direction_seed2028.json",
+        "sha256": "aad0cd5f5452c0c006a34052e801d53e91f667ef69189beb1476beb683230fab"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H5/amplitude_seed2028.json",
+        "sha256": "e3fa667d5a2be61f256cff41f54f8bc357b5067fb1cb3d17c09e26261831ce75"
+      },
+      "asset_scales": [
+        1.0540734924259707,
+        1.0532623984532195,
+        1.0622338296606417,
+        0.9533226090632791,
+        1.0554073064856533
+      ]
+    },
+    "H22_POINT/seed2026": {
+      "source_task": {
+        "horizon": "H22_POINT",
+        "seed": 2026,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2026.json",
+          "sha256": "1bc7c7ae495f1351aad750af709cb73bd3532aca220a7f7758582d551e3ab8e2"
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H22/NE_seed2026.pth",
+            "sha256": "d62af8a4fb8b3a0b03f08c72b4b4ecf410809df5e9ccfa2a370471574c5daf3d"
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H22/DLE_seed2026.pth",
+            "sha256": "c2545af681fcce026001378e32b651d3147fc6aafbff687d709545ea379dca42"
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2026.json",
+          "sha256": "c749e5b60f0c3af417aa3c5e82eaa18a83133215c024e4ced845cd0654db9ee2"
+        },
+        "hc_gate": 0.4541443768090407,
+        "bounded": {
+          "path": "artifacts/model/crypto/H22/BO.json",
+          "sha256": "18d25af672281664f4c71801d587357ecf19bdf8ed3eb4323ee473c47da6cadd"
+        },
+        "bounded_epoch": 20,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H22/M2_seed2026.json",
+          "sha256": "14865431fa4b5627858895340fbf540089645be95630349e25da640bb06c691b"
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.1453073104692726,
+          0.8546926895307274
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H22/private_DLinear_seed2026.pth",
+          "sha256": "6b37f858e5abd92b191b01e972fd12010995313a4192b91a65892fac27fc3807"
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H22/context_head_seed2026.json",
+          "sha256": "63e1081e4d7e6afbeafc51e2fb85c74cd22644b5ebfa22809c31a062d904e1ac"
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H22/preprocessor_seed2026.json",
+        "sha256": "727f5c54aa763bb9ffae059e3c0f4689075dd66073007519817bdbfe5a296a09"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H22/direction_seed2026.json",
+        "sha256": "4f92efb0416d902f36d17b2cc3936f698c9f4c2fac14587645af12bf11760cd0"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H22/amplitude_seed2026.json",
+        "sha256": "c4ab4baec71b697573541e4fcc11ffc416e12cd8ce0c81bdb185fc01333b47cc"
+      },
+      "asset_scales": [
+        1.0558528033844155,
+        1.0566323060161102,
+        1.0645737485184708,
+        0.9552933254900371,
+        1.0544648808474033
+      ]
+    },
+    "H22_POINT/seed2027": {
+      "source_task": {
+        "horizon": "H22_POINT",
+        "seed": 2027,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2027.json",
+          "sha256": "1fc0d6efef0796f389a26e453d1a391afe15aaa4d4291b1dbf465ddf8547ff44"
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H22/NE_seed2027.pth",
+            "sha256": "dbcab776f9d4391d23434d60996623ba14ec69620a5f6f2af2e1334847696bb1"
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H22/DLE_seed2027.pth",
+            "sha256": "e003b6622a233d065293387ae1d2c1f200a6516ae6e7c01fbc5aa2f35aca29cc"
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2027.json",
+          "sha256": "ec50608ed4188c737fb6243c8705d8ad5a7082942b94d72c96ff54a410116ef8"
+        },
+        "hc_gate": 0.2465658892000649,
+        "bounded": {
+          "path": "artifacts/model/crypto/H22/BO.json",
+          "sha256": "18d25af672281664f4c71801d587357ecf19bdf8ed3eb4323ee473c47da6cadd"
+        },
+        "bounded_epoch": 20,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H22/M2_seed2027.json",
+          "sha256": "da4e195e17a481f7bf5a5b818031cda917b12c1780f28debba61f35751e1ef32"
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.15199593924401067,
+          0.8480040607559893
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H22/private_DLinear_seed2027.pth",
+          "sha256": "ea714cbfa57ceb3141f5ff628b740945012ec4fe8d36df01884332710c08ada3"
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H22/context_head_seed2027.json",
+          "sha256": "fd0798b8cd88bf8730ee199192caf6fabfe262604a8365453b39e370026c2153"
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H22/preprocessor_seed2027.json",
+        "sha256": "5f46d17bece262dfceb0a82a5d66405779c1639b8bf14fb009eff0bb1e4ac079"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H22/direction_seed2027.json",
+        "sha256": "b975589a0d6f4a62c23583100b652775d910aafaedea8488eb06d7f5170a734e"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H22/amplitude_seed2027.json",
+        "sha256": "a37c92be179d643ff33a883c697bc3820bf1e880c25d714b2bbcaac1719a160a"
+      },
+      "asset_scales": [
+        1.0558528033844155,
+        1.0566323060161102,
+        1.0645737485184708,
+        0.9552933254900371,
+        1.0544648808474033
+      ]
+    },
+    "H22_POINT/seed2028": {
+      "source_task": {
+        "horizon": "H22_POINT",
+        "seed": 2028,
+        "crypto_owner": "a9057de6a94a",
+        "core_job": {
+          "path": "artifacts/model/crypto/shared/core_bindings_seed2028.json",
+          "sha256": "316a0ba2e2c3a5e8f3c4463606afb2be56be21b2212bbee06a04a78b000882cf"
+        },
+        "cores": {
+          "c0": {
+            "path": "artifacts/model/crypto/H22/NE_seed2028.pth",
+            "sha256": "3073397cdf6b516f0d57563cce7f10dcf24f8c0cfe077e4a4ccd7fa418d5a41e"
+          },
+          "dle": {
+            "path": "artifacts/model/crypto/H22/DLE_seed2028.pth",
+            "sha256": "f8114799a92d61b21c844890f1bf94bd3894a54d95b67d826a8871404c1f9c04"
+          }
+        },
+        "calibration": {
+          "path": "artifacts/model/crypto/shared/HC_seed2028.json",
+          "sha256": "fea7090fb567c763d9aa53c512c9e0f5b89e5a1775e31675773270f1d61e97ca"
+        },
+        "hc_gate": 0.3821442379949513,
+        "bounded": {
+          "path": "artifacts/model/crypto/H22/BO.json",
+          "sha256": "18d25af672281664f4c71801d587357ecf19bdf8ed3eb4323ee473c47da6cadd"
+        },
+        "bounded_epoch": 20,
+        "bounded_asset_count": 65,
+        "bounded_coin_coverage": [
+          "BNBUSDT",
+          "BTCUSDT",
+          "ETCUSDT",
+          "SOLUSDT",
+          "XRPUSDT"
+        ],
+        "M2": {
+          "path": "artifacts/model/crypto/H22/M2_seed2028.json",
+          "sha256": "974acc7068d1356695c32f4839684cd6cdcee754ddfc80c2a61b9bc7cecc2127"
+        },
+        "weights_order": [
+          "BOUNDED",
+          "HC"
+        ],
+        "crypto_M2_weights": [
+          0.15731380422419228,
+          0.8426861957758077
+        ],
+        "private": {
+          "path": "artifacts/model/crypto/H22/private_DLinear_seed2028.pth",
+          "sha256": "1799e38e3d7e884cecf2bce1fa7b6285e9427763aa188abcb24697660926af92"
+        },
+        "context_head": {
+          "path": "artifacts/model/crypto/H22/context_head_seed2028.json",
+          "sha256": "5102b3346acdd1895bd10e168e9f0397d3a599e38995900af51bb9315da2f89d"
+        },
+        "same_c0_for_HC_and_context": true,
+        "normalization_pair_already_source_qualified": true,
+        "numeric_full_path_replayed_now": false
+      },
+      "preprocessor": {
+        "path": "artifacts/model/crypto/H22/preprocessor_seed2028.json",
+        "sha256": "36738000e2dcee0167f54c359ffbf59d3a7a3a557a69d2510d9907528d2444af"
+      },
+      "direction": {
+        "path": "artifacts/model/crypto/H22/direction_seed2028.json",
+        "sha256": "51ed101ebb6f5e82fba88905686ea0445564085f83d82ff55d2b40dc867f891e"
+      },
+      "amplitude": {
+        "path": "artifacts/model/crypto/H22/amplitude_seed2028.json",
+        "sha256": "0f559a5ccfdafce16f21a233033d453b01cc5ff14a493441f04a622286bc3797"
+      },
+      "asset_scales": [
+        1.0558528033844155,
+        1.0566323060161102,
+        1.0645737485184708,
+        0.9552933254900371,
+        1.0544648808474033
+      ]
+    }
+  },
+  "schema": "msde_release_v10",
+  "scientific_version": "msde_vol_v10",
+  "asset_markets": {
+    "AAPL": "us_equity_volare",
+    "ADBE": "us_equity_volare",
+    "AMD": "us_equity_volare",
+    "AMGN": "us_equity_volare",
+    "AMZN": "us_equity_volare",
+    "AXP": "us_equity_volare",
+    "BA": "us_equity_volare",
+    "BNBUSDT": "binance_spot",
+    "BTCUSDT": "binance_spot",
+    "CAT": "us_equity_volare",
+    "CHINEXT": "china_index",
+    "CRM": "us_equity_volare",
+    "CSCO": "us_equity_volare",
+    "CSI100": "china_index",
+    "CSI1000": "china_index",
+    "CSI300": "china_index",
+    "CSI500": "china_index",
+    "CSI800": "china_index",
+    "CVX": "us_equity_volare",
+    "DIS": "us_equity_volare",
+    "ETCUSDT": "binance_spot",
+    "GE": "us_equity_volare",
+    "GOOGL": "us_equity_volare",
+    "GS": "us_equity_volare",
+    "HD": "us_equity_volare",
+    "HON": "us_equity_volare",
+    "IBM": "us_equity_volare",
+    "JNJ": "us_equity_volare",
+    "JPM": "us_equity_volare",
+    "KO": "us_equity_volare",
+    "MCD": "us_equity_volare",
+    "META": "us_equity_volare",
+    "MMM": "us_equity_volare",
+    "MRK": "us_equity_volare",
+    "MSFT": "us_equity_volare",
+    "NFLX": "us_equity_volare",
+    "NKE": "us_equity_volare",
+    "NVDA": "us_equity_volare",
+    "ORCL": "us_equity_volare",
+    "PG": "us_equity_volare",
+    "PM": "us_equity_volare",
+    "SHW": "us_equity_volare",
+    "SME100": "china_index",
+    "SOLUSDT": "binance_spot",
+    "SSE180": "china_index",
+    "SSE380": "china_index",
+    "SSE50": "china_index",
+    "SSE_ALL_SHARE": "china_index",
+    "SSE_COMPOSITE": "china_index",
+    "SSE_MEGA_CAP": "china_index",
+    "SSE_MIDCAP_COMPOSITE": "china_index",
+    "SSE_MID_CAP": "china_index",
+    "SSE_MID_SMALL": "china_index",
+    "SSE_SMALL_CAP": "china_index",
+    "SZSE1000": "china_index",
+    "SZSE300": "china_index",
+    "SZSE_COMPONENT": "china_index",
+    "TRV": "us_equity_volare",
+    "TSLA": "us_equity_volare",
+    "UNH": "us_equity_volare",
+    "V": "us_equity_volare",
+    "VZ": "us_equity_volare",
+    "WMT": "us_equity_volare",
+    "XOM": "us_equity_volare",
+    "XRPUSDT": "binance_spot"
+  },
+  "heads": {
+    "H1/seed2026": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H1/NE_seed2026.pth",
+          "sha256": "18ceb7667d7553237cdac8d337e909c839e287fea059df8c4b3371fc682dd720"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H1/DLE_seed2026.pth",
+          "sha256": "5cebcce67fb2d80d28eb3320b1a339e7da208dbf4f576b775183fa3f361123b2"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2026.json",
+          "sha256": "29e01782bf37a8151b3569caf44aa9b2d0ec3e59fe3abcc4d186e696a4542222"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H1/BO.json",
+          "sha256": "2f98306786271f98867781709ad46b1a17771d51e1587b6b242f4dbe881dbc3d"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          0.3098464470837323,
+          0.6901535529162677
+        ],
+        "readout": {
+          "beta": [
+            0.08251404433131246,
+            -0.01423443503296478,
+            0.05325152063572269,
+            1.0370409943843512e-17,
+            -3.3300175489121975e-18,
+            -5.780714120549757e-18
+          ],
+          "alpha": 0.9999997989132885
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H1/NE_seed2026.pth",
+          "sha256": "12084d71795f11b0239e5e6f15fdfbccf37d8738654a2187e3b04f8aba55a2cb"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H1/DLE_seed2026.pth",
+          "sha256": "98f563ce9f2986192a9b872c3750dc88802dd7d979531cc99360a0b4798457ad"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2026.json",
+          "sha256": "0901a3d7bde39cb389e7145572f38e155199b5ddd44dee2e3ed3d0c4cd2d3892"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H1/BO.json",
+          "sha256": "e8a6c9ea35d8d6dd6f2f7eceadad0557cef0a4fe7f59050c5dd0b07e72508f4d"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.44366968002371,
+          0.55633031997629
+        ],
+        "readout": {
+          "moments": {
+            "fit_role": "TRAIN",
+            "full_support_rows": 75840,
+            "eligible_rows": 75840,
+            "u_mean": [
+              -0.08335856150078401,
+              0.07569123936846958,
+              -0.006561532282068275
+            ],
+            "u_std": [
+              0.027603308851050435,
+              0.018766005724089804,
+              0.04977335453263045
+            ],
+            "v_mean": [
+              -0.08335856150078343,
+              0.07569123936847089,
+              -0.006561532282068332
+            ],
+            "v_std": [
+              0.012388163354090853,
+              0.008796638518636333,
+              0.02151628874811811
+            ],
+            "phi_mean": [
+              0.037005599872781424,
+              -0.025960507744048116,
+              0.004959495573808703,
+              -8.038626138857406e-05,
+              -0.0001341567112900809,
+              0.0013485419308779494,
+              0.16076841705687855,
+              -0.1626837625342749,
+              0.020125455918508284,
+              -0.16657321801719302,
+              0.16928897871317192,
+              -0.020101476000253315,
+              0.022532040339345322,
+              -0.021113825348757737,
+              0.1476369986359898
+            ]
+          },
+          "beta": [
+            0.030708681999402795,
+            0.013576934852860278,
+            0.008968005415459746,
+            1.7122189471459445e-17,
+            -7.263961466532678e-18,
+            6.155234022292988e-18,
+            -2.4699784632905366e-18,
+            -3.189074965318468e-17,
+            2.2823065690328496e-17,
+            0.01901717275541677,
+            9.792486793604942e-18,
+            -5.812035794996465e-18,
+            -1.3877787807814397e-17,
+            -7.949809818002548e-18,
+            0.002729204976860216
+          ],
+          "reversion": 0.052792779607826405
+        }
+      }
+    },
+    "H1/seed2027": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H1/NE_seed2027.pth",
+          "sha256": "e278ef6f76099dc75c6b018f25e68ec89200ec87e4b58440adfdcbdfbc4d7b31"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H1/DLE_seed2027.pth",
+          "sha256": "9f86f7b28a304c108fd532965183cc2f065fb63c454acf8b0e78c6727f2c6804"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2027.json",
+          "sha256": "3cc8f598d5adfa1dfff15c88935a0f4bf473595ef55266cf91dabc4c1422941a"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H1/BO.json",
+          "sha256": "2f98306786271f98867781709ad46b1a17771d51e1587b6b242f4dbe881dbc3d"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          5.664288593720812e-09,
+          0.9999999943357114
+        ],
+        "readout": {
+          "beta": [
+            0.06834889993482701,
+            9.803575706694599e-18,
+            0.06065414473892356,
+            3.4247930088866706e-18,
+            9.366106382589926e-18,
+            0.020996955326249345
+          ],
+          "alpha": 0.2255872530724795
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H1/NE_seed2027.pth",
+          "sha256": "5630ce981d49126ff6d96ba38d4b27b49bb398dd286e8c7ba29cc1a49400c569"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H1/DLE_seed2027.pth",
+          "sha256": "4ba84d58ca076ef024f7ddf9f5b1eede633adaacc319729403310b452036d536"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2027.json",
+          "sha256": "0a90746c49597b04c990c3decd7cc15597d1d985e22d01157c2a7ca5117c2ed8"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H1/BO.json",
+          "sha256": "e8a6c9ea35d8d6dd6f2f7eceadad0557cef0a4fe7f59050c5dd0b07e72508f4d"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.31896732406772343,
+          0.6810326759322766
+        ],
+        "readout": {
+          "moments": {
+            "fit_role": "TRAIN",
+            "full_support_rows": 75840,
+            "eligible_rows": 75840,
+            "u_mean": [
+              -0.08335856150078401,
+              0.07569123936846958,
+              -0.006561532282068275
+            ],
+            "u_std": [
+              0.027603308851050435,
+              0.018766005724089804,
+              0.04977335453263045
+            ],
+            "v_mean": [
+              -0.08335856150078343,
+              0.07569123936847089,
+              -0.006561532282068332
+            ],
+            "v_std": [
+              0.012388163354090853,
+              0.008796638518636333,
+              0.02151628874811811
+            ],
+            "phi_mean": [
+              0.037005599872781424,
+              -0.025960507744048116,
+              0.004959495573808703,
+              -8.038626138857406e-05,
+              -0.0001341567112900809,
+              0.0013485419308779494,
+              0.16076841705687855,
+              -0.1626837625342749,
+              0.020125455918508284,
+              -0.16657321801719302,
+              0.16928897871317192,
+              -0.020101476000253315,
+              0.022532040339345322,
+              -0.021113825348757737,
+              0.1476369986359898
+            ]
+          },
+          "beta": [
+            0.02839751336141478,
+            0.008095477768055564,
+            0.016199236715554132,
+            1.3130600914926348e-17,
+            0.0,
+            0.0,
+            0.0,
+            1.064561117044597e-17,
+            0.0,
+            0.022285191220460916,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.2580934514192942e-05
+          ],
+          "reversion": 0.053617645216644874
+        }
+      }
+    },
+    "H1/seed2028": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H1/NE_seed2028.pth",
+          "sha256": "62e8ded2877837211849007ca77d224eaab06188e92b37026fa4ecac518ac178"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H1/DLE_seed2028.pth",
+          "sha256": "7a1a39eeb98aaa620d7e2be9cf542d276c0ca853833e5e845c11ce8ae2fbc252"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2028.json",
+          "sha256": "e2e4138d8db1629c9485b1a007807a331f2d73fb7a6fd20b34e9da7e63ebce56"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H1/BO.json",
+          "sha256": "2f98306786271f98867781709ad46b1a17771d51e1587b6b242f4dbe881dbc3d"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          1.4709213402852583e-08,
+          0.9999999852907866
+        ],
+        "readout": {
+          "beta": [
+            0.08184616959217483,
+            3.6207658307549646e-18,
+            0.06815383040782508,
+            7.225483825303444e-18,
+            -1.2827504517751788e-17,
+            -1.0804665198771052e-17
+          ],
+          "alpha": 0.9999995298955272
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H1/NE_seed2028.pth",
+          "sha256": "26916a4b5ce8827a3bc6ace2f7a8b5763dcf947bdc825a4973d841bdb877dafa"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H1/DLE_seed2028.pth",
+          "sha256": "c8c04505dff9dd1d2079852d80568c6ed80a0318794076d8627d5d9dc884735f"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2028.json",
+          "sha256": "2795df36ce8f57752cf2ac0ac4b2acbca9b9003a58a5604802ee1926e5241aa3"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H1/BO.json",
+          "sha256": "e8a6c9ea35d8d6dd6f2f7eceadad0557cef0a4fe7f59050c5dd0b07e72508f4d"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.23976118975799177,
+          0.7602388102420082
+        ],
+        "readout": {
+          "moments": {
+            "fit_role": "TRAIN",
+            "full_support_rows": 75840,
+            "eligible_rows": 75840,
+            "u_mean": [
+              -0.08335856150078401,
+              0.07569123936846958,
+              -0.006561532282068275
+            ],
+            "u_std": [
+              0.027603308851050435,
+              0.018766005724089804,
+              0.04977335453263045
+            ],
+            "v_mean": [
+              -0.08335856150078343,
+              0.07569123936847089,
+              -0.006561532282068332
+            ],
+            "v_std": [
+              0.012388163354090853,
+              0.008796638518636333,
+              0.02151628874811811
+            ],
+            "phi_mean": [
+              0.037005599872781424,
+              -0.025960507744048116,
+              0.004959495573808703,
+              -8.038626138857406e-05,
+              -0.0001341567112900809,
+              0.0013485419308779494,
+              0.16076841705687855,
+              -0.1626837625342749,
+              0.020125455918508284,
+              -0.16657321801719302,
+              0.16928897871317192,
+              -0.020101476000253315,
+              0.022532040339345322,
+              -0.021113825348757737,
+              0.1476369986359898
+            ]
+          },
+          "beta": [
+            0.027076049930569432,
+            0.017929585225914656,
+            0.012631861708333537,
+            1.1321527064967133e-17,
+            0.0,
+            4.303698454986361e-19,
+            0.0,
+            1.0240818842344116e-17,
+            -1.1245703916342731e-18,
+            0.01736250313518222,
+            0.0,
+            0.0,
+            -7.084371424405535e-18,
+            2.0922601572908705e-17,
+            -2.7105054312137546e-17
+          ],
+          "reversion": 0.04473670778925972
+        }
+      }
+    },
+    "H5_POINT/seed2026": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H5/NE_seed2026.pth",
+          "sha256": "52d8b8d636db7485c756e0b4ad29d00559031818cba43fbf275964a8f5e578a1"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H5/DLE_seed2026.pth",
+          "sha256": "f317adb962ac66d5696036e247b1242c92e418e5225ef0e2208397373552e3bd"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2026.json",
+          "sha256": "29e01782bf37a8151b3569caf44aa9b2d0ec3e59fe3abcc4d186e696a4542222"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H5/BO.json",
+          "sha256": "db97b2ec215eb4d80bdc862fcd559d47acd444d0348332a216c0b7f44ad17c06"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          1.0,
+          0.0
+        ],
+        "readout": {
+          "beta": [
+            0.0944124098140463,
+            0.022328914437196624,
+            3.0819907034605185e-17,
+            1.2838207235889318e-17,
+            0.03325867574875692,
+            -3.177241203964299e-17,
+            -1.015665904944175e-17
+          ],
+          "names": [
+            "CHINEXT",
+            "CSI100",
+            "CSI1000",
+            "CSI300",
+            "CSI500",
+            "CSI800",
+            "SME100",
+            "SSE180",
+            "SSE380",
+            "SSE50",
+            "SSE_ALL_SHARE",
+            "SSE_COMPOSITE",
+            "SSE_MEGA_CAP",
+            "SSE_MIDCAP_COMPOSITE",
+            "SSE_MID_CAP",
+            "SSE_MID_SMALL",
+            "SSE_SMALL_CAP",
+            "SZSE1000",
+            "SZSE300",
+            "SZSE_COMPONENT"
+          ],
+          "observed_readout": {
+            "schema": "msde_china_h5_us_level_v1",
+            "horizon": "H5_POINT",
+            "seed": 2026,
+            "arm": "MAIN4",
+            "fit_role": "TRAIN",
+            "level_coordinates": {
+              "old_coordinates": {
+                "names": [
+                  "CHINEXT",
+                  "CSI100",
+                  "CSI1000",
+                  "CSI300",
+                  "CSI500",
+                  "CSI800",
+                  "SME100",
+                  "SSE180",
+                  "SSE380",
+                  "SSE50",
+                  "SSE_ALL_SHARE",
+                  "SSE_COMPOSITE",
+                  "SSE_MEGA_CAP",
+                  "SSE_MIDCAP_COMPOSITE",
+                  "SSE_MID_CAP",
+                  "SSE_MID_SMALL",
+                  "SSE_SMALL_CAP",
+                  "SZSE1000",
+                  "SZSE300",
+                  "SZSE_COMPONENT"
+                ],
+                "local_mean": [
+                  [
+                    -8.850804757461106,
+                    -8.848853424391498,
+                    -8.843235262745203
+                  ],
+                  [
+                    -9.532838083692319,
+                    -9.530863355844431,
+                    -9.526365389272781
+                  ],
+                  [
+                    -9.40605492460588,
+                    -9.404526971970258,
+                    -9.399420959039837
+                  ],
+                  [
+                    -9.560041275325574,
+                    -9.557896958855329,
+                    -9.552307070067808
+                  ],
+                  [
+                    -9.485328151760424,
+                    -9.483092279254802,
+                    -9.476365951800028
+                  ],
+                  [
+                    -9.597602135606355,
+                    -9.595401043547504,
+                    -9.58952996758971
+                  ],
+                  [
+                    -9.163852406035703,
+                    -9.162085889084295,
+                    -9.157147901273259
+                  ],
+                  [
+                    -9.62772046924231,
+                    -9.62553946541317,
+                    -9.619761835046228
+                  ],
+                  [
+                    -9.662532098006697,
+                    -9.660107988972728,
+                    -9.65199927647374
+                  ],
+                  [
+                    -9.519976458047218,
+                    -9.517880977103676,
+                    -9.512482246706472
+                  ],
+                  [
+                    -9.68294570990163,
+                    -9.680704117143822,
+                    -9.67453930204731
+                  ],
+                  [
+                    -9.85362072247439,
+                    -9.851559607238437,
+                    -9.845446484963578
+                  ],
+                  [
+                    -9.515701741827822,
+                    -9.513986864886654,
+                    -9.510258362075229
+                  ],
+                  [
+                    -9.516753960761426,
+                    -9.515631350370413,
+                    -9.512304574495442
+                  ],
+                  [
+                    -9.596573409918138,
+                    -9.59433303757985,
+                    -9.587773542482063
+                  ],
+                  [
+                    -9.64914908479414,
+                    -9.646851341283686,
+                    -9.639868565598517
+                  ],
+                  [
+                    -9.601181276347958,
+                    -9.598895626953025,
+                    -9.5915793829594
+                  ],
+                  [
+                    -9.359386266536541,
+                    -9.357561327727332,
+                    -9.35250369715045
+                  ],
+                  [
+                    -9.284968430472901,
+                    -9.282988932475938,
+                    -9.27789020734128
+                  ],
+                  [
+                    -9.321816618746071,
+                    -9.31986403494137,
+                    -9.314667994316844
+                  ]
+                ],
+                "local_scale": [
+                  [
+                    0.6838292468069488,
+                    0.5823882844601593,
+                    0.5075951174694635
+                  ],
+                  [
+                    0.6804816840111818,
+                    0.5551553266391642,
+                    0.45842845141754435
+                  ],
+                  [
+                    0.8074675391107246,
+                    0.6719128182548026,
+                    0.5645387520674635
+                  ],
+                  [
+                    0.7030638414215541,
+                    0.5828895853942776,
+                    0.489476439794099
+                  ],
+                  [
+                    0.7731897065751856,
+                    0.6549118828139132,
+                    0.5554077159225965
+                  ],
+                  [
+                    0.7217084710121742,
+                    0.605635589409132,
+                    0.5130485510388528
+                  ],
+                  [
+                    0.7040706223094297,
+                    0.593625170182028,
+                    0.5044274838509782
+                  ],
+                  [
+                    0.6901223537947355,
+                    0.5691844664023724,
+                    0.470446249511093
+                  ],
+                  [
+                    0.7830027176086306,
+                    0.6694642189989394,
+                    0.5701795908909099
+                  ],
+                  [
+                    0.6706285849855549,
+                    0.5415468685079057,
+                    0.44082426964410804
+                  ],
+                  [
+                    0.7108839785067189,
+                    0.5947796639075981,
+                    0.4974714768440028
+                  ],
+                  [
+                    0.725601998129964,
+                    0.6077816587355084,
+                    0.5058974510729546
+                  ],
+                  [
+                    0.6599871444209462,
+                    0.5329900917716675,
+                    0.4362341348973836
+                  ],
+                  [
+                    0.7615826739703415,
+                    0.6295199771223818,
+                    0.5260989561152422
+                  ],
+                  [
+                    0.7277584257037938,
+                    0.6128598505779923,
+                    0.5152691911904754
+                  ],
+                  [
+                    0.7564360829745744,
+                    0.6420390861467415,
+                    0.5429478656161449
+                  ],
+                  [
+                    0.7727553333560058,
+                    0.658094838728085,
+                    0.5569129028117321
+                  ],
+                  [
+                    0.7428966003838127,
+                    0.627730608844577,
+                    0.5337256995480953
+                  ],
+                  [
+                    0.7187131545021125,
+                    0.6087908454889552,
+                    0.5204580241842924
+                  ],
+                  [
+                    0.7299779695471648,
+                    0.6184342490505599,
+                    0.5282355359683213
+                  ]
+                ],
+                "extra_mean": {
+                  "us": [
+                    -0.010296478327041201,
+                    -0.006896951033699106,
+                    0.07208351252463886
+                  ],
+                  "china": [
+                    -0.007670000405968887,
+                    -0.004811000786376616,
+                    0.2856863930360898
+                  ],
+                  "old5": [
+                    -0.001769399218661164,
+                    -0.006968254212298796,
+                    0.02212568300715789
+                  ]
+                },
+                "extra_scale": {
+                  "us": [
+                    0.44801653455155366,
+                    0.00892962274867276,
+                    0.31850404985143715
+                  ],
+                  "china": [
+                    0.5344413570541305,
+                    0.007891466172303716,
+                    0.533099263857845
+                  ],
+                  "old5": [
+                    0.4393898732901541,
+                    0.008925352695660365,
+                    0.2797699070478964
+                  ]
+                }
+              },
+              "level_mean": -8.728086837314725,
+              "level_std": 0.5529208047431866,
+              "fitted_role": "TRAIN",
+              "source_rule": "exact old current-US eligible set"
+            },
+            "readout": {
+              "schema": "msde_china_us_level_v1",
+              "arm": "LEVEL_INNOVATION",
+              "coordinates": {
+                "old_coordinates": {
+                  "names": [
+                    "CHINEXT",
+                    "CSI100",
+                    "CSI1000",
+                    "CSI300",
+                    "CSI500",
+                    "CSI800",
+                    "SME100",
+                    "SSE180",
+                    "SSE380",
+                    "SSE50",
+                    "SSE_ALL_SHARE",
+                    "SSE_COMPOSITE",
+                    "SSE_MEGA_CAP",
+                    "SSE_MIDCAP_COMPOSITE",
+                    "SSE_MID_CAP",
+                    "SSE_MID_SMALL",
+                    "SSE_SMALL_CAP",
+                    "SZSE1000",
+                    "SZSE300",
+                    "SZSE_COMPONENT"
+                  ],
+                  "local_mean": [
+                    [
+                      -8.850804757461106,
+                      -8.848853424391498,
+                      -8.843235262745203
+                    ],
+                    [
+                      -9.532838083692319,
+                      -9.530863355844431,
+                      -9.526365389272781
+                    ],
+                    [
+                      -9.40605492460588,
+                      -9.404526971970258,
+                      -9.399420959039837
+                    ],
+                    [
+                      -9.560041275325574,
+                      -9.557896958855329,
+                      -9.552307070067808
+                    ],
+                    [
+                      -9.485328151760424,
+                      -9.483092279254802,
+                      -9.476365951800028
+                    ],
+                    [
+                      -9.597602135606355,
+                      -9.595401043547504,
+                      -9.58952996758971
+                    ],
+                    [
+                      -9.163852406035703,
+                      -9.162085889084295,
+                      -9.157147901273259
+                    ],
+                    [
+                      -9.62772046924231,
+                      -9.62553946541317,
+                      -9.619761835046228
+                    ],
+                    [
+                      -9.662532098006697,
+                      -9.660107988972728,
+                      -9.65199927647374
+                    ],
+                    [
+                      -9.519976458047218,
+                      -9.517880977103676,
+                      -9.512482246706472
+                    ],
+                    [
+                      -9.68294570990163,
+                      -9.680704117143822,
+                      -9.67453930204731
+                    ],
+                    [
+                      -9.85362072247439,
+                      -9.851559607238437,
+                      -9.845446484963578
+                    ],
+                    [
+                      -9.515701741827822,
+                      -9.513986864886654,
+                      -9.510258362075229
+                    ],
+                    [
+                      -9.516753960761426,
+                      -9.515631350370413,
+                      -9.512304574495442
+                    ],
+                    [
+                      -9.596573409918138,
+                      -9.59433303757985,
+                      -9.587773542482063
+                    ],
+                    [
+                      -9.64914908479414,
+                      -9.646851341283686,
+                      -9.639868565598517
+                    ],
+                    [
+                      -9.601181276347958,
+                      -9.598895626953025,
+                      -9.5915793829594
+                    ],
+                    [
+                      -9.359386266536541,
+                      -9.357561327727332,
+                      -9.35250369715045
+                    ],
+                    [
+                      -9.284968430472901,
+                      -9.282988932475938,
+                      -9.27789020734128
+                    ],
+                    [
+                      -9.321816618746071,
+                      -9.31986403494137,
+                      -9.314667994316844
+                    ]
+                  ],
+                  "local_scale": [
+                    [
+                      0.6838292468069488,
+                      0.5823882844601593,
+                      0.5075951174694635
+                    ],
+                    [
+                      0.6804816840111818,
+                      0.5551553266391642,
+                      0.45842845141754435
+                    ],
+                    [
+                      0.8074675391107246,
+                      0.6719128182548026,
+                      0.5645387520674635
+                    ],
+                    [
+                      0.7030638414215541,
+                      0.5828895853942776,
+                      0.489476439794099
+                    ],
+                    [
+                      0.7731897065751856,
+                      0.6549118828139132,
+                      0.5554077159225965
+                    ],
+                    [
+                      0.7217084710121742,
+                      0.605635589409132,
+                      0.5130485510388528
+                    ],
+                    [
+                      0.7040706223094297,
+                      0.593625170182028,
+                      0.5044274838509782
+                    ],
+                    [
+                      0.6901223537947355,
+                      0.5691844664023724,
+                      0.470446249511093
+                    ],
+                    [
+                      0.7830027176086306,
+                      0.6694642189989394,
+                      0.5701795908909099
+                    ],
+                    [
+                      0.6706285849855549,
+                      0.5415468685079057,
+                      0.44082426964410804
+                    ],
+                    [
+                      0.7108839785067189,
+                      0.5947796639075981,
+                      0.4974714768440028
+                    ],
+                    [
+                      0.725601998129964,
+                      0.6077816587355084,
+                      0.5058974510729546
+                    ],
+                    [
+                      0.6599871444209462,
+                      0.5329900917716675,
+                      0.4362341348973836
+                    ],
+                    [
+                      0.7615826739703415,
+                      0.6295199771223818,
+                      0.5260989561152422
+                    ],
+                    [
+                      0.7277584257037938,
+                      0.6128598505779923,
+                      0.5152691911904754
+                    ],
+                    [
+                      0.7564360829745744,
+                      0.6420390861467415,
+                      0.5429478656161449
+                    ],
+                    [
+                      0.7727553333560058,
+                      0.658094838728085,
+                      0.5569129028117321
+                    ],
+                    [
+                      0.7428966003838127,
+                      0.627730608844577,
+                      0.5337256995480953
+                    ],
+                    [
+                      0.7187131545021125,
+                      0.6087908454889552,
+                      0.5204580241842924
+                    ],
+                    [
+                      0.7299779695471648,
+                      0.6184342490505599,
+                      0.5282355359683213
+                    ]
+                  ],
+                  "extra_mean": {
+                    "us": [
+                      -0.010296478327041201,
+                      -0.006896951033699106,
+                      0.07208351252463886
+                    ],
+                    "china": [
+                      -0.007670000405968887,
+                      -0.004811000786376616,
+                      0.2856863930360898
+                    ],
+                    "old5": [
+                      -0.001769399218661164,
+                      -0.006968254212298796,
+                      0.02212568300715789
+                    ]
+                  },
+                  "extra_scale": {
+                    "us": [
+                      0.44801653455155366,
+                      0.00892962274867276,
+                      0.31850404985143715
+                    ],
+                    "china": [
+                      0.5344413570541305,
+                      0.007891466172303716,
+                      0.533099263857845
+                    ],
+                    "old5": [
+                      0.4393898732901541,
+                      0.008925352695660365,
+                      0.2797699070478964
+                    ]
+                  }
+                },
+                "level_mean": -8.728086837314725,
+                "level_std": 0.5529208047431866,
+                "fitted_role": "TRAIN",
+                "source_rule": "exact old current-US eligible set"
+              },
+              "theta": [
+                0.014218597326711838,
+                -0.04067591278856437,
+                -0.029349083368515945,
+                -0.046908900833778695
+              ],
+              "diagnostics": {
+                "objective": 0.6837723679835309,
+                "initial_objective": 0.6911964303488751,
+                "initial_theta": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "gradient": [
+                  -2.052726080433174e-12,
+                  3.660312571504658e-12,
+                  -5.224993750909845e-12,
+                  -9.997108182677903e-13
+                ],
+                "gap_bound": 2.2955776949807086e-18,
+                "numeric_lower_bound": 0.6837723679835309,
+                "scales": [
+                  0.517729338039707,
+                  0.33176830353345027
+                ],
+                "TRAIN_prediction_min": -10.725556610289638,
+                "TRAIN_prediction_max": -7.375603176980211,
+                "joint_evaluations": 5,
+                "Newton_iterations": 3,
+                "rejected_trials": 0,
+                "history": [
+                  {
+                    "iteration": 0,
+                    "objective": 0.6911964303488751,
+                    "gradient_norm": 0.22450334652521556,
+                    "gap_bound": 2520.087630051051,
+                    "evaluations": 1,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 1,
+                    "objective": 0.6837749830007586,
+                    "gradient_norm": 0.005202793801786434,
+                    "gap_bound": 1.3534531671953665,
+                    "evaluations": 2,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 2,
+                    "objective": 0.6837723679853971,
+                    "gradient_norm": 4.6750035171181044e-06,
+                    "gap_bound": 1.0927828942533325e-06,
+                    "evaluations": 3,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 3,
+                    "objective": 0.6837723679835309,
+                    "gradient_norm": 6.775806512852487e-12,
+                    "gap_bound": 2.2955776949807086e-18,
+                    "evaluations": 4,
+                    "rejected_trials": 0
+                  }
+                ],
+                "parameter_count": 4,
+                "fixed_base_coefficient": 1.0,
+                "original_parameters_updated": false,
+                "schema": "msde_china_us_level_v1",
+                "arm": "LEVEL_INNOVATION"
+              }
+            }
+          },
+          "alpha": 0.7457879548319397
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H5/NE_seed2026.pth",
+          "sha256": "1e719944c60e67d6236a9c0158cc12531a17c5903e3defd9a917f5ea8189e69d"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H5/DLE_seed2026.pth",
+          "sha256": "e426adc1bff871311a4d50526b91392350badae4e92985ebcf7b60af23ee09ac"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2026.json",
+          "sha256": "0901a3d7bde39cb389e7145572f38e155199b5ddd44dee2e3ed3d0c4cd2d3892"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H5/BO.json",
+          "sha256": "6a172452eb2d2024d3446e6ae2563d19193f99f99bc1a5168f35943a494f6038"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.22342951900652464,
+          0.7765704809934754
+        ],
+        "readout": {
+          "moments": {
+            "fit_role": "TRAIN",
+            "full_support_rows": 75680,
+            "eligible_rows": 75680,
+            "u_mean": [
+              -0.08337100699626707,
+              0.07569777432400385,
+              -0.006607072215422678
+            ],
+            "u_std": [
+              0.02761744413642527,
+              0.018775120772892864,
+              0.04977478962511288
+            ],
+            "v_mean": [
+              -0.08337100699626683,
+              0.07569777432400412,
+              -0.006607072215422667
+            ],
+            "v_std": [
+              0.012398182868740918,
+              0.008804711553927414,
+              0.02151510229774653
+            ],
+            "phi_mean": [
+              0.036949413283473696,
+              -0.025910455714195577,
+              0.004884841638069409,
+              -0.0004193434755377298,
+              0.00014125516637266246,
+              0.0010361037642555874,
+              0.16089190054875915,
+              -0.16283874902503842,
+              0.019905094825057847,
+              -0.16674306802644134,
+              0.1694854818654881,
+              -0.019934210249437017,
+              0.022296753582822407,
+              -0.02094274783887655,
+              0.1474910418539664
+            ]
+          },
+          "beta": [
+            0.016842407461736524,
+            -7.959049922451928e-18,
+            0.030919290757859666,
+            -1.7654142390573234e-17,
+            -8.58944995093156e-18,
+            -9.877643697760354e-18,
+            0.0,
+            2.5197634765677733e-17,
+            0.005121066959468547,
+            0.0018497215061637365,
+            0.0,
+            -1.0943248369653834e-17,
+            -0.00958696399771899,
+            2.663136784721231e-17,
+            -0.010680549317052384
+          ],
+          "reversion": 0.04919399890872807
+        }
+      }
+    },
+    "H5_POINT/seed2027": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H5/NE_seed2027.pth",
+          "sha256": "d30d2e8787ab01d1d49344774a93000d9a41e97d099be0febc2cb3cb26822a7b"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H5/DLE_seed2027.pth",
+          "sha256": "f6a17ec5e70f51a93897508a7fa9deb6cf4f149127dad109d7636e2610b541ad"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2027.json",
+          "sha256": "3cc8f598d5adfa1dfff15c88935a0f4bf473595ef55266cf91dabc4c1422941a"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H5/BO.json",
+          "sha256": "db97b2ec215eb4d80bdc862fcd559d47acd444d0348332a216c0b7f44ad17c06"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          0.9999995917677059,
+          4.0823229411987613e-07
+        ],
+        "readout": {
+          "beta": [
+            0.09441240804211778,
+            0.022328879444794354,
+            3.691909710520878e-17,
+            4.095457926722708e-18,
+            0.033258712513087735,
+            -3.360218874408202e-17,
+            -7.218654354710168e-18
+          ],
+          "names": [
+            "CHINEXT",
+            "CSI100",
+            "CSI1000",
+            "CSI300",
+            "CSI500",
+            "CSI800",
+            "SME100",
+            "SSE180",
+            "SSE380",
+            "SSE50",
+            "SSE_ALL_SHARE",
+            "SSE_COMPOSITE",
+            "SSE_MEGA_CAP",
+            "SSE_MIDCAP_COMPOSITE",
+            "SSE_MID_CAP",
+            "SSE_MID_SMALL",
+            "SSE_SMALL_CAP",
+            "SZSE1000",
+            "SZSE300",
+            "SZSE_COMPONENT"
+          ],
+          "observed_readout": {
+            "schema": "msde_china_h5_us_level_v1",
+            "horizon": "H5_POINT",
+            "seed": 2027,
+            "arm": "MAIN4",
+            "fit_role": "TRAIN",
+            "level_coordinates": {
+              "old_coordinates": {
+                "names": [
+                  "CHINEXT",
+                  "CSI100",
+                  "CSI1000",
+                  "CSI300",
+                  "CSI500",
+                  "CSI800",
+                  "SME100",
+                  "SSE180",
+                  "SSE380",
+                  "SSE50",
+                  "SSE_ALL_SHARE",
+                  "SSE_COMPOSITE",
+                  "SSE_MEGA_CAP",
+                  "SSE_MIDCAP_COMPOSITE",
+                  "SSE_MID_CAP",
+                  "SSE_MID_SMALL",
+                  "SSE_SMALL_CAP",
+                  "SZSE1000",
+                  "SZSE300",
+                  "SZSE_COMPONENT"
+                ],
+                "local_mean": [
+                  [
+                    -8.850804757461106,
+                    -8.848853424391498,
+                    -8.843235262745203
+                  ],
+                  [
+                    -9.532838083692319,
+                    -9.530863355844431,
+                    -9.526365389272781
+                  ],
+                  [
+                    -9.40605492460588,
+                    -9.404526971970258,
+                    -9.399420959039837
+                  ],
+                  [
+                    -9.560041275325574,
+                    -9.557896958855329,
+                    -9.552307070067808
+                  ],
+                  [
+                    -9.485328151760424,
+                    -9.483092279254802,
+                    -9.476365951800028
+                  ],
+                  [
+                    -9.597602135606355,
+                    -9.595401043547504,
+                    -9.58952996758971
+                  ],
+                  [
+                    -9.163852406035703,
+                    -9.162085889084295,
+                    -9.157147901273259
+                  ],
+                  [
+                    -9.62772046924231,
+                    -9.62553946541317,
+                    -9.619761835046228
+                  ],
+                  [
+                    -9.662532098006697,
+                    -9.660107988972728,
+                    -9.65199927647374
+                  ],
+                  [
+                    -9.519976458047218,
+                    -9.517880977103676,
+                    -9.512482246706472
+                  ],
+                  [
+                    -9.68294570990163,
+                    -9.680704117143822,
+                    -9.67453930204731
+                  ],
+                  [
+                    -9.85362072247439,
+                    -9.851559607238437,
+                    -9.845446484963578
+                  ],
+                  [
+                    -9.515701741827822,
+                    -9.513986864886654,
+                    -9.510258362075229
+                  ],
+                  [
+                    -9.516753960761426,
+                    -9.515631350370413,
+                    -9.512304574495442
+                  ],
+                  [
+                    -9.596573409918138,
+                    -9.59433303757985,
+                    -9.587773542482063
+                  ],
+                  [
+                    -9.64914908479414,
+                    -9.646851341283686,
+                    -9.639868565598517
+                  ],
+                  [
+                    -9.601181276347958,
+                    -9.598895626953025,
+                    -9.5915793829594
+                  ],
+                  [
+                    -9.359386266536541,
+                    -9.357561327727332,
+                    -9.35250369715045
+                  ],
+                  [
+                    -9.284968430472901,
+                    -9.282988932475938,
+                    -9.27789020734128
+                  ],
+                  [
+                    -9.321816618746071,
+                    -9.31986403494137,
+                    -9.314667994316844
+                  ]
+                ],
+                "local_scale": [
+                  [
+                    0.6838292468069488,
+                    0.5823882844601593,
+                    0.5075951174694635
+                  ],
+                  [
+                    0.6804816840111818,
+                    0.5551553266391642,
+                    0.45842845141754435
+                  ],
+                  [
+                    0.8074675391107246,
+                    0.6719128182548026,
+                    0.5645387520674635
+                  ],
+                  [
+                    0.7030638414215541,
+                    0.5828895853942776,
+                    0.489476439794099
+                  ],
+                  [
+                    0.7731897065751856,
+                    0.6549118828139132,
+                    0.5554077159225965
+                  ],
+                  [
+                    0.7217084710121742,
+                    0.605635589409132,
+                    0.5130485510388528
+                  ],
+                  [
+                    0.7040706223094297,
+                    0.593625170182028,
+                    0.5044274838509782
+                  ],
+                  [
+                    0.6901223537947355,
+                    0.5691844664023724,
+                    0.470446249511093
+                  ],
+                  [
+                    0.7830027176086306,
+                    0.6694642189989394,
+                    0.5701795908909099
+                  ],
+                  [
+                    0.6706285849855549,
+                    0.5415468685079057,
+                    0.44082426964410804
+                  ],
+                  [
+                    0.7108839785067189,
+                    0.5947796639075981,
+                    0.4974714768440028
+                  ],
+                  [
+                    0.725601998129964,
+                    0.6077816587355084,
+                    0.5058974510729546
+                  ],
+                  [
+                    0.6599871444209462,
+                    0.5329900917716675,
+                    0.4362341348973836
+                  ],
+                  [
+                    0.7615826739703415,
+                    0.6295199771223818,
+                    0.5260989561152422
+                  ],
+                  [
+                    0.7277584257037938,
+                    0.6128598505779923,
+                    0.5152691911904754
+                  ],
+                  [
+                    0.7564360829745744,
+                    0.6420390861467415,
+                    0.5429478656161449
+                  ],
+                  [
+                    0.7727553333560058,
+                    0.658094838728085,
+                    0.5569129028117321
+                  ],
+                  [
+                    0.7428966003838127,
+                    0.627730608844577,
+                    0.5337256995480953
+                  ],
+                  [
+                    0.7187131545021125,
+                    0.6087908454889552,
+                    0.5204580241842924
+                  ],
+                  [
+                    0.7299779695471648,
+                    0.6184342490505599,
+                    0.5282355359683213
+                  ]
+                ],
+                "extra_mean": {
+                  "us": [
+                    -0.010296478327041201,
+                    -0.006896951033699106,
+                    0.07208351252463886
+                  ],
+                  "china": [
+                    -0.007670000405968887,
+                    -0.004811000786376616,
+                    0.2856863930360898
+                  ],
+                  "old5": [
+                    -0.001769399218661164,
+                    -0.006968254212298796,
+                    0.02212568300715789
+                  ]
+                },
+                "extra_scale": {
+                  "us": [
+                    0.44801653455155366,
+                    0.00892962274867276,
+                    0.31850404985143715
+                  ],
+                  "china": [
+                    0.5344413570541305,
+                    0.007891466172303716,
+                    0.533099263857845
+                  ],
+                  "old5": [
+                    0.4393898732901541,
+                    0.008925352695660365,
+                    0.2797699070478964
+                  ]
+                }
+              },
+              "level_mean": -8.728086837314725,
+              "level_std": 0.5529208047431866,
+              "fitted_role": "TRAIN",
+              "source_rule": "exact old current-US eligible set"
+            },
+            "readout": {
+              "schema": "msde_china_us_level_v1",
+              "arm": "LEVEL_INNOVATION",
+              "coordinates": {
+                "old_coordinates": {
+                  "names": [
+                    "CHINEXT",
+                    "CSI100",
+                    "CSI1000",
+                    "CSI300",
+                    "CSI500",
+                    "CSI800",
+                    "SME100",
+                    "SSE180",
+                    "SSE380",
+                    "SSE50",
+                    "SSE_ALL_SHARE",
+                    "SSE_COMPOSITE",
+                    "SSE_MEGA_CAP",
+                    "SSE_MIDCAP_COMPOSITE",
+                    "SSE_MID_CAP",
+                    "SSE_MID_SMALL",
+                    "SSE_SMALL_CAP",
+                    "SZSE1000",
+                    "SZSE300",
+                    "SZSE_COMPONENT"
+                  ],
+                  "local_mean": [
+                    [
+                      -8.850804757461106,
+                      -8.848853424391498,
+                      -8.843235262745203
+                    ],
+                    [
+                      -9.532838083692319,
+                      -9.530863355844431,
+                      -9.526365389272781
+                    ],
+                    [
+                      -9.40605492460588,
+                      -9.404526971970258,
+                      -9.399420959039837
+                    ],
+                    [
+                      -9.560041275325574,
+                      -9.557896958855329,
+                      -9.552307070067808
+                    ],
+                    [
+                      -9.485328151760424,
+                      -9.483092279254802,
+                      -9.476365951800028
+                    ],
+                    [
+                      -9.597602135606355,
+                      -9.595401043547504,
+                      -9.58952996758971
+                    ],
+                    [
+                      -9.163852406035703,
+                      -9.162085889084295,
+                      -9.157147901273259
+                    ],
+                    [
+                      -9.62772046924231,
+                      -9.62553946541317,
+                      -9.619761835046228
+                    ],
+                    [
+                      -9.662532098006697,
+                      -9.660107988972728,
+                      -9.65199927647374
+                    ],
+                    [
+                      -9.519976458047218,
+                      -9.517880977103676,
+                      -9.512482246706472
+                    ],
+                    [
+                      -9.68294570990163,
+                      -9.680704117143822,
+                      -9.67453930204731
+                    ],
+                    [
+                      -9.85362072247439,
+                      -9.851559607238437,
+                      -9.845446484963578
+                    ],
+                    [
+                      -9.515701741827822,
+                      -9.513986864886654,
+                      -9.510258362075229
+                    ],
+                    [
+                      -9.516753960761426,
+                      -9.515631350370413,
+                      -9.512304574495442
+                    ],
+                    [
+                      -9.596573409918138,
+                      -9.59433303757985,
+                      -9.587773542482063
+                    ],
+                    [
+                      -9.64914908479414,
+                      -9.646851341283686,
+                      -9.639868565598517
+                    ],
+                    [
+                      -9.601181276347958,
+                      -9.598895626953025,
+                      -9.5915793829594
+                    ],
+                    [
+                      -9.359386266536541,
+                      -9.357561327727332,
+                      -9.35250369715045
+                    ],
+                    [
+                      -9.284968430472901,
+                      -9.282988932475938,
+                      -9.27789020734128
+                    ],
+                    [
+                      -9.321816618746071,
+                      -9.31986403494137,
+                      -9.314667994316844
+                    ]
+                  ],
+                  "local_scale": [
+                    [
+                      0.6838292468069488,
+                      0.5823882844601593,
+                      0.5075951174694635
+                    ],
+                    [
+                      0.6804816840111818,
+                      0.5551553266391642,
+                      0.45842845141754435
+                    ],
+                    [
+                      0.8074675391107246,
+                      0.6719128182548026,
+                      0.5645387520674635
+                    ],
+                    [
+                      0.7030638414215541,
+                      0.5828895853942776,
+                      0.489476439794099
+                    ],
+                    [
+                      0.7731897065751856,
+                      0.6549118828139132,
+                      0.5554077159225965
+                    ],
+                    [
+                      0.7217084710121742,
+                      0.605635589409132,
+                      0.5130485510388528
+                    ],
+                    [
+                      0.7040706223094297,
+                      0.593625170182028,
+                      0.5044274838509782
+                    ],
+                    [
+                      0.6901223537947355,
+                      0.5691844664023724,
+                      0.470446249511093
+                    ],
+                    [
+                      0.7830027176086306,
+                      0.6694642189989394,
+                      0.5701795908909099
+                    ],
+                    [
+                      0.6706285849855549,
+                      0.5415468685079057,
+                      0.44082426964410804
+                    ],
+                    [
+                      0.7108839785067189,
+                      0.5947796639075981,
+                      0.4974714768440028
+                    ],
+                    [
+                      0.725601998129964,
+                      0.6077816587355084,
+                      0.5058974510729546
+                    ],
+                    [
+                      0.6599871444209462,
+                      0.5329900917716675,
+                      0.4362341348973836
+                    ],
+                    [
+                      0.7615826739703415,
+                      0.6295199771223818,
+                      0.5260989561152422
+                    ],
+                    [
+                      0.7277584257037938,
+                      0.6128598505779923,
+                      0.5152691911904754
+                    ],
+                    [
+                      0.7564360829745744,
+                      0.6420390861467415,
+                      0.5429478656161449
+                    ],
+                    [
+                      0.7727553333560058,
+                      0.658094838728085,
+                      0.5569129028117321
+                    ],
+                    [
+                      0.7428966003838127,
+                      0.627730608844577,
+                      0.5337256995480953
+                    ],
+                    [
+                      0.7187131545021125,
+                      0.6087908454889552,
+                      0.5204580241842924
+                    ],
+                    [
+                      0.7299779695471648,
+                      0.6184342490505599,
+                      0.5282355359683213
+                    ]
+                  ],
+                  "extra_mean": {
+                    "us": [
+                      -0.010296478327041201,
+                      -0.006896951033699106,
+                      0.07208351252463886
+                    ],
+                    "china": [
+                      -0.007670000405968887,
+                      -0.004811000786376616,
+                      0.2856863930360898
+                    ],
+                    "old5": [
+                      -0.001769399218661164,
+                      -0.006968254212298796,
+                      0.02212568300715789
+                    ]
+                  },
+                  "extra_scale": {
+                    "us": [
+                      0.44801653455155366,
+                      0.00892962274867276,
+                      0.31850404985143715
+                    ],
+                    "china": [
+                      0.5344413570541305,
+                      0.007891466172303716,
+                      0.533099263857845
+                    ],
+                    "old5": [
+                      0.4393898732901541,
+                      0.008925352695660365,
+                      0.2797699070478964
+                    ]
+                  }
+                },
+                "level_mean": -8.728086837314725,
+                "level_std": 0.5529208047431866,
+                "fitted_role": "TRAIN",
+                "source_rule": "exact old current-US eligible set"
+              },
+              "theta": [
+                0.014218600688439931,
+                -0.04067591231007749,
+                -0.02934908676357481,
+                -0.04690889379221368
+              ],
+              "diagnostics": {
+                "objective": 0.6837723530012118,
+                "initial_objective": 0.6911964148126043,
+                "initial_theta": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "gradient": [
+                  -2.0527274287508073e-12,
+                  3.660293326863157e-12,
+                  -5.224992390998448e-12,
+                  -9.996624505159802e-13
+                ],
+                "gap_bound": 2.2955653818194076e-18,
+                "numeric_lower_bound": 0.6837723530012118,
+                "scales": [
+                  0.517729338039707,
+                  0.33176830353345027
+                ],
+                "TRAIN_prediction_min": -10.725556527395641,
+                "TRAIN_prediction_max": -7.375603141759154,
+                "joint_evaluations": 5,
+                "Newton_iterations": 3,
+                "rejected_trials": 0,
+                "history": [
+                  {
+                    "iteration": 0,
+                    "objective": 0.6911964148126043,
+                    "gradient_norm": 0.22450333835386768,
+                    "gap_bound": 2520.08744660156,
+                    "evaluations": 1,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 1,
+                    "objective": 0.6837749680182396,
+                    "gradient_norm": 0.005202793657210095,
+                    "gap_bound": 1.3534530919752799,
+                    "evaluations": 2,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 2,
+                    "objective": 0.6837723530030778,
+                    "gradient_norm": 4.675003372810827e-06,
+                    "gap_bound": 1.0927828267896303e-06,
+                    "evaluations": 3,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 3,
+                    "objective": 0.6837723530012118,
+                    "gradient_norm": 6.775788340583563e-12,
+                    "gap_bound": 2.2955653818194076e-18,
+                    "evaluations": 4,
+                    "rejected_trials": 0
+                  }
+                ],
+                "parameter_count": 4,
+                "fixed_base_coefficient": 1.0,
+                "original_parameters_updated": false,
+                "schema": "msde_china_us_level_v1",
+                "arm": "LEVEL_INNOVATION"
+              }
+            }
+          },
+          "alpha": 0.7457879542571391
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H5/NE_seed2027.pth",
+          "sha256": "4ca6a9b10fb6580732bb8c15fe1917c35bd03aea3caead22475567506b4b1db6"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H5/DLE_seed2027.pth",
+          "sha256": "922164baa489e3e6dbbe72f534f8edc49df7c0e577749b8c5fea96969e162e7e"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2027.json",
+          "sha256": "0a90746c49597b04c990c3decd7cc15597d1d985e22d01157c2a7ca5117c2ed8"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H5/BO.json",
+          "sha256": "6a172452eb2d2024d3446e6ae2563d19193f99f99bc1a5168f35943a494f6038"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.5548056142171659,
+          0.4451943857828341
+        ],
+        "readout": {
+          "moments": {
+            "fit_role": "TRAIN",
+            "full_support_rows": 75680,
+            "eligible_rows": 75680,
+            "u_mean": [
+              -0.08337100699626707,
+              0.07569777432400385,
+              -0.006607072215422678
+            ],
+            "u_std": [
+              0.02761744413642527,
+              0.018775120772892864,
+              0.04977478962511288
+            ],
+            "v_mean": [
+              -0.08337100699626683,
+              0.07569777432400412,
+              -0.006607072215422667
+            ],
+            "v_std": [
+              0.012398182868740918,
+              0.008804711553927414,
+              0.02151510229774653
+            ],
+            "phi_mean": [
+              0.036949413283473696,
+              -0.025910455714195577,
+              0.004884841638069409,
+              -0.0004193434755377298,
+              0.00014125516637266246,
+              0.0010361037642555874,
+              0.16089190054875915,
+              -0.16283874902503842,
+              0.019905094825057847,
+              -0.16674306802644134,
+              0.1694854818654881,
+              -0.019934210249437017,
+              0.022296753582822407,
+              -0.02094274783887655,
+              0.1474910418539664
+            ]
+          },
+          "beta": [
+            0.03201567175042134,
+            5.345407955613575e-17,
+            0.03381251366170236,
+            -2.2930135147756597e-17,
+            2.3374796110939996e-16,
+            -1.0169816377913891e-16,
+            2.2613712915301866e-17,
+            4.736389197021567e-17,
+            0.004136928155478991,
+            0.005034886432396481,
+            6.938893903922546e-17,
+            -2.7755575615381325e-17,
+            -6.938893903905384e-18,
+            4.857225732733902e-17,
+            1.2143064331836407e-16
+          ],
+          "reversion": 0.06638796563731757
+        }
+      }
+    },
+    "H5_POINT/seed2028": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H5/NE_seed2028.pth",
+          "sha256": "89f60d814f775f1725b6b84170fc968275be9705263d8fadd342d81ceb07a949"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H5/DLE_seed2028.pth",
+          "sha256": "49a0cb7c48543960e33acb2fb79f77f424b5dd6b59e1c17efb65e058318a0d59"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2028.json",
+          "sha256": "e2e4138d8db1629c9485b1a007807a331f2d73fb7a6fd20b34e9da7e63ebce56"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H5/BO.json",
+          "sha256": "db97b2ec215eb4d80bdc862fcd559d47acd444d0348332a216c0b7f44ad17c06"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          0.9999997954889975,
+          2.0451100248329503e-07
+        ],
+        "readout": {
+          "beta": [
+            0.09441241165160222,
+            0.022328897656790792,
+            -1.6223889431038834e-17,
+            2.696139249324139e-18,
+            0.033258690691606876,
+            2.7338900128158292e-17,
+            6.882735274642366e-18
+          ],
+          "names": [
+            "CHINEXT",
+            "CSI100",
+            "CSI1000",
+            "CSI300",
+            "CSI500",
+            "CSI800",
+            "SME100",
+            "SSE180",
+            "SSE380",
+            "SSE50",
+            "SSE_ALL_SHARE",
+            "SSE_COMPOSITE",
+            "SSE_MEGA_CAP",
+            "SSE_MIDCAP_COMPOSITE",
+            "SSE_MID_CAP",
+            "SSE_MID_SMALL",
+            "SSE_SMALL_CAP",
+            "SZSE1000",
+            "SZSE300",
+            "SZSE_COMPONENT"
+          ],
+          "observed_readout": {
+            "schema": "msde_china_h5_us_level_v1",
+            "horizon": "H5_POINT",
+            "seed": 2028,
+            "arm": "MAIN4",
+            "fit_role": "TRAIN",
+            "level_coordinates": {
+              "old_coordinates": {
+                "names": [
+                  "CHINEXT",
+                  "CSI100",
+                  "CSI1000",
+                  "CSI300",
+                  "CSI500",
+                  "CSI800",
+                  "SME100",
+                  "SSE180",
+                  "SSE380",
+                  "SSE50",
+                  "SSE_ALL_SHARE",
+                  "SSE_COMPOSITE",
+                  "SSE_MEGA_CAP",
+                  "SSE_MIDCAP_COMPOSITE",
+                  "SSE_MID_CAP",
+                  "SSE_MID_SMALL",
+                  "SSE_SMALL_CAP",
+                  "SZSE1000",
+                  "SZSE300",
+                  "SZSE_COMPONENT"
+                ],
+                "local_mean": [
+                  [
+                    -8.850804757461106,
+                    -8.848853424391498,
+                    -8.843235262745203
+                  ],
+                  [
+                    -9.532838083692319,
+                    -9.530863355844431,
+                    -9.526365389272781
+                  ],
+                  [
+                    -9.40605492460588,
+                    -9.404526971970258,
+                    -9.399420959039837
+                  ],
+                  [
+                    -9.560041275325574,
+                    -9.557896958855329,
+                    -9.552307070067808
+                  ],
+                  [
+                    -9.485328151760424,
+                    -9.483092279254802,
+                    -9.476365951800028
+                  ],
+                  [
+                    -9.597602135606355,
+                    -9.595401043547504,
+                    -9.58952996758971
+                  ],
+                  [
+                    -9.163852406035703,
+                    -9.162085889084295,
+                    -9.157147901273259
+                  ],
+                  [
+                    -9.62772046924231,
+                    -9.62553946541317,
+                    -9.619761835046228
+                  ],
+                  [
+                    -9.662532098006697,
+                    -9.660107988972728,
+                    -9.65199927647374
+                  ],
+                  [
+                    -9.519976458047218,
+                    -9.517880977103676,
+                    -9.512482246706472
+                  ],
+                  [
+                    -9.68294570990163,
+                    -9.680704117143822,
+                    -9.67453930204731
+                  ],
+                  [
+                    -9.85362072247439,
+                    -9.851559607238437,
+                    -9.845446484963578
+                  ],
+                  [
+                    -9.515701741827822,
+                    -9.513986864886654,
+                    -9.510258362075229
+                  ],
+                  [
+                    -9.516753960761426,
+                    -9.515631350370413,
+                    -9.512304574495442
+                  ],
+                  [
+                    -9.596573409918138,
+                    -9.59433303757985,
+                    -9.587773542482063
+                  ],
+                  [
+                    -9.64914908479414,
+                    -9.646851341283686,
+                    -9.639868565598517
+                  ],
+                  [
+                    -9.601181276347958,
+                    -9.598895626953025,
+                    -9.5915793829594
+                  ],
+                  [
+                    -9.359386266536541,
+                    -9.357561327727332,
+                    -9.35250369715045
+                  ],
+                  [
+                    -9.284968430472901,
+                    -9.282988932475938,
+                    -9.27789020734128
+                  ],
+                  [
+                    -9.321816618746071,
+                    -9.31986403494137,
+                    -9.314667994316844
+                  ]
+                ],
+                "local_scale": [
+                  [
+                    0.6838292468069488,
+                    0.5823882844601593,
+                    0.5075951174694635
+                  ],
+                  [
+                    0.6804816840111818,
+                    0.5551553266391642,
+                    0.45842845141754435
+                  ],
+                  [
+                    0.8074675391107246,
+                    0.6719128182548026,
+                    0.5645387520674635
+                  ],
+                  [
+                    0.7030638414215541,
+                    0.5828895853942776,
+                    0.489476439794099
+                  ],
+                  [
+                    0.7731897065751856,
+                    0.6549118828139132,
+                    0.5554077159225965
+                  ],
+                  [
+                    0.7217084710121742,
+                    0.605635589409132,
+                    0.5130485510388528
+                  ],
+                  [
+                    0.7040706223094297,
+                    0.593625170182028,
+                    0.5044274838509782
+                  ],
+                  [
+                    0.6901223537947355,
+                    0.5691844664023724,
+                    0.470446249511093
+                  ],
+                  [
+                    0.7830027176086306,
+                    0.6694642189989394,
+                    0.5701795908909099
+                  ],
+                  [
+                    0.6706285849855549,
+                    0.5415468685079057,
+                    0.44082426964410804
+                  ],
+                  [
+                    0.7108839785067189,
+                    0.5947796639075981,
+                    0.4974714768440028
+                  ],
+                  [
+                    0.725601998129964,
+                    0.6077816587355084,
+                    0.5058974510729546
+                  ],
+                  [
+                    0.6599871444209462,
+                    0.5329900917716675,
+                    0.4362341348973836
+                  ],
+                  [
+                    0.7615826739703415,
+                    0.6295199771223818,
+                    0.5260989561152422
+                  ],
+                  [
+                    0.7277584257037938,
+                    0.6128598505779923,
+                    0.5152691911904754
+                  ],
+                  [
+                    0.7564360829745744,
+                    0.6420390861467415,
+                    0.5429478656161449
+                  ],
+                  [
+                    0.7727553333560058,
+                    0.658094838728085,
+                    0.5569129028117321
+                  ],
+                  [
+                    0.7428966003838127,
+                    0.627730608844577,
+                    0.5337256995480953
+                  ],
+                  [
+                    0.7187131545021125,
+                    0.6087908454889552,
+                    0.5204580241842924
+                  ],
+                  [
+                    0.7299779695471648,
+                    0.6184342490505599,
+                    0.5282355359683213
+                  ]
+                ],
+                "extra_mean": {
+                  "us": [
+                    -0.010296478327041201,
+                    -0.006896951033699106,
+                    0.07208351252463886
+                  ],
+                  "china": [
+                    -0.007670000405968887,
+                    -0.004811000786376616,
+                    0.2856863930360898
+                  ],
+                  "old5": [
+                    -0.001769399218661164,
+                    -0.006968254212298796,
+                    0.02212568300715789
+                  ]
+                },
+                "extra_scale": {
+                  "us": [
+                    0.44801653455155366,
+                    0.00892962274867276,
+                    0.31850404985143715
+                  ],
+                  "china": [
+                    0.5344413570541305,
+                    0.007891466172303716,
+                    0.533099263857845
+                  ],
+                  "old5": [
+                    0.4393898732901541,
+                    0.008925352695660365,
+                    0.2797699070478964
+                  ]
+                }
+              },
+              "level_mean": -8.728086837314725,
+              "level_std": 0.5529208047431866,
+              "fitted_role": "TRAIN",
+              "source_rule": "exact old current-US eligible set"
+            },
+            "readout": {
+              "schema": "msde_china_us_level_v1",
+              "arm": "LEVEL_INNOVATION",
+              "coordinates": {
+                "old_coordinates": {
+                  "names": [
+                    "CHINEXT",
+                    "CSI100",
+                    "CSI1000",
+                    "CSI300",
+                    "CSI500",
+                    "CSI800",
+                    "SME100",
+                    "SSE180",
+                    "SSE380",
+                    "SSE50",
+                    "SSE_ALL_SHARE",
+                    "SSE_COMPOSITE",
+                    "SSE_MEGA_CAP",
+                    "SSE_MIDCAP_COMPOSITE",
+                    "SSE_MID_CAP",
+                    "SSE_MID_SMALL",
+                    "SSE_SMALL_CAP",
+                    "SZSE1000",
+                    "SZSE300",
+                    "SZSE_COMPONENT"
+                  ],
+                  "local_mean": [
+                    [
+                      -8.850804757461106,
+                      -8.848853424391498,
+                      -8.843235262745203
+                    ],
+                    [
+                      -9.532838083692319,
+                      -9.530863355844431,
+                      -9.526365389272781
+                    ],
+                    [
+                      -9.40605492460588,
+                      -9.404526971970258,
+                      -9.399420959039837
+                    ],
+                    [
+                      -9.560041275325574,
+                      -9.557896958855329,
+                      -9.552307070067808
+                    ],
+                    [
+                      -9.485328151760424,
+                      -9.483092279254802,
+                      -9.476365951800028
+                    ],
+                    [
+                      -9.597602135606355,
+                      -9.595401043547504,
+                      -9.58952996758971
+                    ],
+                    [
+                      -9.163852406035703,
+                      -9.162085889084295,
+                      -9.157147901273259
+                    ],
+                    [
+                      -9.62772046924231,
+                      -9.62553946541317,
+                      -9.619761835046228
+                    ],
+                    [
+                      -9.662532098006697,
+                      -9.660107988972728,
+                      -9.65199927647374
+                    ],
+                    [
+                      -9.519976458047218,
+                      -9.517880977103676,
+                      -9.512482246706472
+                    ],
+                    [
+                      -9.68294570990163,
+                      -9.680704117143822,
+                      -9.67453930204731
+                    ],
+                    [
+                      -9.85362072247439,
+                      -9.851559607238437,
+                      -9.845446484963578
+                    ],
+                    [
+                      -9.515701741827822,
+                      -9.513986864886654,
+                      -9.510258362075229
+                    ],
+                    [
+                      -9.516753960761426,
+                      -9.515631350370413,
+                      -9.512304574495442
+                    ],
+                    [
+                      -9.596573409918138,
+                      -9.59433303757985,
+                      -9.587773542482063
+                    ],
+                    [
+                      -9.64914908479414,
+                      -9.646851341283686,
+                      -9.639868565598517
+                    ],
+                    [
+                      -9.601181276347958,
+                      -9.598895626953025,
+                      -9.5915793829594
+                    ],
+                    [
+                      -9.359386266536541,
+                      -9.357561327727332,
+                      -9.35250369715045
+                    ],
+                    [
+                      -9.284968430472901,
+                      -9.282988932475938,
+                      -9.27789020734128
+                    ],
+                    [
+                      -9.321816618746071,
+                      -9.31986403494137,
+                      -9.314667994316844
+                    ]
+                  ],
+                  "local_scale": [
+                    [
+                      0.6838292468069488,
+                      0.5823882844601593,
+                      0.5075951174694635
+                    ],
+                    [
+                      0.6804816840111818,
+                      0.5551553266391642,
+                      0.45842845141754435
+                    ],
+                    [
+                      0.8074675391107246,
+                      0.6719128182548026,
+                      0.5645387520674635
+                    ],
+                    [
+                      0.7030638414215541,
+                      0.5828895853942776,
+                      0.489476439794099
+                    ],
+                    [
+                      0.7731897065751856,
+                      0.6549118828139132,
+                      0.5554077159225965
+                    ],
+                    [
+                      0.7217084710121742,
+                      0.605635589409132,
+                      0.5130485510388528
+                    ],
+                    [
+                      0.7040706223094297,
+                      0.593625170182028,
+                      0.5044274838509782
+                    ],
+                    [
+                      0.6901223537947355,
+                      0.5691844664023724,
+                      0.470446249511093
+                    ],
+                    [
+                      0.7830027176086306,
+                      0.6694642189989394,
+                      0.5701795908909099
+                    ],
+                    [
+                      0.6706285849855549,
+                      0.5415468685079057,
+                      0.44082426964410804
+                    ],
+                    [
+                      0.7108839785067189,
+                      0.5947796639075981,
+                      0.4974714768440028
+                    ],
+                    [
+                      0.725601998129964,
+                      0.6077816587355084,
+                      0.5058974510729546
+                    ],
+                    [
+                      0.6599871444209462,
+                      0.5329900917716675,
+                      0.4362341348973836
+                    ],
+                    [
+                      0.7615826739703415,
+                      0.6295199771223818,
+                      0.5260989561152422
+                    ],
+                    [
+                      0.7277584257037938,
+                      0.6128598505779923,
+                      0.5152691911904754
+                    ],
+                    [
+                      0.7564360829745744,
+                      0.6420390861467415,
+                      0.5429478656161449
+                    ],
+                    [
+                      0.7727553333560058,
+                      0.658094838728085,
+                      0.5569129028117321
+                    ],
+                    [
+                      0.7428966003838127,
+                      0.627730608844577,
+                      0.5337256995480953
+                    ],
+                    [
+                      0.7187131545021125,
+                      0.6087908454889552,
+                      0.5204580241842924
+                    ],
+                    [
+                      0.7299779695471648,
+                      0.6184342490505599,
+                      0.5282355359683213
+                    ]
+                  ],
+                  "extra_mean": {
+                    "us": [
+                      -0.010296478327041201,
+                      -0.006896951033699106,
+                      0.07208351252463886
+                    ],
+                    "china": [
+                      -0.007670000405968887,
+                      -0.004811000786376616,
+                      0.2856863930360898
+                    ],
+                    "old5": [
+                      -0.001769399218661164,
+                      -0.006968254212298796,
+                      0.02212568300715789
+                    ]
+                  },
+                  "extra_scale": {
+                    "us": [
+                      0.44801653455155366,
+                      0.00892962274867276,
+                      0.31850404985143715
+                    ],
+                    "china": [
+                      0.5344413570541305,
+                      0.007891466172303716,
+                      0.533099263857845
+                    ],
+                    "old5": [
+                      0.4393898732901541,
+                      0.008925352695660365,
+                      0.2797699070478964
+                    ]
+                  }
+                },
+                "level_mean": -8.728086837314725,
+                "level_std": 0.5529208047431866,
+                "fitted_role": "TRAIN",
+                "source_rule": "exact old current-US eligible set"
+              },
+              "theta": [
+                0.014218599429785159,
+                -0.04067591260220989,
+                -0.029349083512524056,
+                -0.04690889845388096
+              ],
+              "diagnostics": {
+                "objective": 0.6837723616486749,
+                "initial_objective": 0.6911964238616973,
+                "initial_theta": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "gradient": [
+                  -2.0527312681658687e-12,
+                  3.660311518960342e-12,
+                  -5.225009556279943e-12,
+                  -9.99692880439308e-13
+                ],
+                "gap_bound": 2.295584839677869e-18,
+                "numeric_lower_bound": 0.6837723616486749,
+                "scales": [
+                  0.517729338039707,
+                  0.33176830353345027
+                ],
+                "TRAIN_prediction_min": -10.725556572981892,
+                "TRAIN_prediction_max": -7.3756031605249035,
+                "joint_evaluations": 5,
+                "Newton_iterations": 3,
+                "rejected_trials": 0,
+                "history": [
+                  {
+                    "iteration": 0,
+                    "objective": 0.6911964238616973,
+                    "gradient_norm": 0.22450334555577878,
+                    "gap_bound": 2520.087608286871,
+                    "evaluations": 1,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 1,
+                    "objective": 0.6837749766658523,
+                    "gradient_norm": 0.005202793786156615,
+                    "gap_bound": 1.3534531590634942,
+                    "evaluations": 2,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 2,
+                    "objective": 0.6837723616505412,
+                    "gradient_norm": 4.675003500134825e-06,
+                    "gap_bound": 1.0927828863136433e-06,
+                    "evaluations": 3,
+                    "rejected_trials": 0
+                  },
+                  {
+                    "iteration": 3,
+                    "objective": 0.6837723616486749,
+                    "gradient_norm": 6.775817057267514e-12,
+                    "gap_bound": 2.295584839677869e-18,
+                    "evaluations": 4,
+                    "rejected_trials": 0
+                  }
+                ],
+                "parameter_count": 4,
+                "fixed_base_coefficient": 1.0,
+                "original_parameters_updated": false,
+                "schema": "msde_china_us_level_v1",
+                "arm": "LEVEL_INNOVATION"
+              }
+            }
+          },
+          "alpha": 0.7457879533021696
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H5/NE_seed2028.pth",
+          "sha256": "de51e5c25740bc9d03c9d4aa772447ffdec4458bba8e09774c1e3844e1a69f9a"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H5/DLE_seed2028.pth",
+          "sha256": "7608090d291887add6b6aa617a30ab135309e6609f576ec5d96898ada0d92b60"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2028.json",
+          "sha256": "2795df36ce8f57752cf2ac0ac4b2acbca9b9003a58a5604802ee1926e5241aa3"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H5/BO.json",
+          "sha256": "6a172452eb2d2024d3446e6ae2563d19193f99f99bc1a5168f35943a494f6038"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.4048671426737326,
+          0.5951328573262674
+        ],
+        "readout": {
+          "moments": {
+            "fit_role": "TRAIN",
+            "full_support_rows": 75680,
+            "eligible_rows": 75680,
+            "u_mean": [
+              -0.08337100699626707,
+              0.07569777432400385,
+              -0.006607072215422678
+            ],
+            "u_std": [
+              0.02761744413642527,
+              0.018775120772892864,
+              0.04977478962511288
+            ],
+            "v_mean": [
+              -0.08337100699626683,
+              0.07569777432400412,
+              -0.006607072215422667
+            ],
+            "v_std": [
+              0.012398182868740918,
+              0.008804711553927414,
+              0.02151510229774653
+            ],
+            "phi_mean": [
+              0.036949413283473696,
+              -0.025910455714195577,
+              0.004884841638069409,
+              -0.0004193434755377298,
+              0.00014125516637266246,
+              0.0010361037642555874,
+              0.16089190054875915,
+              -0.16283874902503842,
+              0.019905094825057847,
+              -0.16674306802644134,
+              0.1694854818654881,
+              -0.019934210249437017,
+              0.022296753582822407,
+              -0.02094274783887655,
+              0.1474910418539664
+            ]
+          },
+          "beta": [
+            0.02613124700406331,
+            2.5077530905059278e-17,
+            0.020887734262671806,
+            -5.7208886565191506e-18,
+            1.9433624432539715e-17,
+            -5.790847625039471e-18,
+            0.0,
+            0.0,
+            0.010892454387879879,
+            0.008164374124694083,
+            0.0,
+            -4.637743743502554e-18,
+            -0.008226374159838271,
+            2.461588021389767e-17,
+            -0.0006978160608524208
+          ],
+          "reversion": 0.06016586064366602
+        }
+      }
+    },
+    "H22_POINT/seed2026": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H22/NE_seed2026.pth",
+          "sha256": "004ee87d4c72af7a8d393c3512c3e93a2946607acfca8cf45b5bcb0a88b1b960"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H22/DLE_seed2026.pth",
+          "sha256": "c4190cc02919702b8a820bc15316ae13f4fed3eb8590d5449991ab33576cf6be"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2026.json",
+          "sha256": "29e01782bf37a8151b3569caf44aa9b2d0ec3e59fe3abcc4d186e696a4542222"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H22/BO.json",
+          "sha256": "39fdf2cc77f2baf1f061944b30bd7f2779cb286d7f3a0e5f6866cc93fd0d1966"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          0.9999994155756149,
+          5.844243850941683e-07
+        ],
+        "readout": {
+          "beta": [
+            0.11173684369771542,
+            0.03826315630228447,
+            -5.27953871610831e-18,
+            -7.556444692383615e-18,
+            7.220001445255007e-18,
+            -2.527076421843525e-17,
+            -4.119968255444926e-18
+          ],
+          "names": [
+            "CHINEXT",
+            "CSI100",
+            "CSI1000",
+            "CSI300",
+            "CSI500",
+            "CSI800",
+            "SME100",
+            "SSE180",
+            "SSE380",
+            "SSE50",
+            "SSE_ALL_SHARE",
+            "SSE_COMPOSITE",
+            "SSE_MEGA_CAP",
+            "SSE_MIDCAP_COMPOSITE",
+            "SSE_MID_CAP",
+            "SSE_MID_SMALL",
+            "SSE_SMALL_CAP",
+            "SZSE1000",
+            "SZSE300",
+            "SZSE_COMPONENT"
+          ],
+          "observed_readout": {
+            "schema": "msde_china_us_level_v1",
+            "arm": "LEVEL_INNOVATION",
+            "coordinates": {
+              "old_coordinates": {
+                "names": [
+                  "CHINEXT",
+                  "CSI100",
+                  "CSI1000",
+                  "CSI300",
+                  "CSI500",
+                  "CSI800",
+                  "SME100",
+                  "SSE180",
+                  "SSE380",
+                  "SSE50",
+                  "SSE_ALL_SHARE",
+                  "SSE_COMPOSITE",
+                  "SSE_MEGA_CAP",
+                  "SSE_MIDCAP_COMPOSITE",
+                  "SSE_MID_CAP",
+                  "SSE_MID_SMALL",
+                  "SSE_SMALL_CAP",
+                  "SZSE1000",
+                  "SZSE300",
+                  "SZSE_COMPONENT"
+                ],
+                "local_mean": [
+                  [
+                    -8.840297928322478,
+                    -8.840235074152615,
+                    -8.83781761503713
+                  ],
+                  [
+                    -9.525221492472944,
+                    -9.524686835711794,
+                    -9.524583827277839
+                  ],
+                  [
+                    -9.398777560802289,
+                    -9.399142297561694,
+                    -9.398138950717902
+                  ],
+                  [
+                    -9.551273432102413,
+                    -9.550779102671964,
+                    -9.550164939345052
+                  ],
+                  [
+                    -9.475776179764202,
+                    -9.475621562144884,
+                    -9.473746049587469
+                  ],
+                  [
+                    -9.588768346786615,
+                    -9.58833197750324,
+                    -9.587513757664535
+                  ],
+                  [
+                    -9.155008664192794,
+                    -9.154844299327692,
+                    -9.15328959690118
+                  ],
+                  [
+                    -9.61874239809796,
+                    -9.618267385788394,
+                    -9.618071442286867
+                  ],
+                  [
+                    -9.652272870790112,
+                    -9.651811846791487,
+                    -9.648835722367078
+                  ],
+                  [
+                    -9.510621295036211,
+                    -9.510075934604115,
+                    -9.510101543492935
+                  ],
+                  [
+                    -9.674029939563747,
+                    -9.673564964011693,
+                    -9.673006745397199
+                  ],
+                  [
+                    -9.845372001646382,
+                    -9.844921523259414,
+                    -9.844364272445127
+                  ],
+                  [
+                    -9.50790900149306,
+                    -9.507714120726455,
+                    -9.509367811400342
+                  ],
+                  [
+                    -9.51313805226786,
+                    -9.513962280366247,
+                    -9.513065003054184
+                  ],
+                  [
+                    -9.587382565912781,
+                    -9.587059633514754,
+                    -9.58604921321545
+                  ],
+                  [
+                    -9.639847472027737,
+                    -9.639514065470744,
+                    -9.638071245497333
+                  ],
+                  [
+                    -9.591604666597492,
+                    -9.591312503339312,
+                    -9.589305656944973
+                  ],
+                  [
+                    -9.35099219747938,
+                    -9.351000457472912,
+                    -9.350039831351113
+                  ],
+                  [
+                    -9.27600859620351,
+                    -9.275772769500659,
+                    -9.274565046106309
+                  ],
+                  [
+                    -9.31303596137011,
+                    -9.312877786121337,
+                    -9.311718127635135
+                  ]
+                ],
+                "local_scale": [
+                  [
+                    0.6808219624141947,
+                    0.5806213577989665,
+                    0.5088172090262925
+                  ],
+                  [
+                    0.6803317670856687,
+                    0.5554741826868734,
+                    0.4611262131620183
+                  ],
+                  [
+                    0.809381241257074,
+                    0.6739737931566421,
+                    0.568171880220085
+                  ],
+                  [
+                    0.7024010565330677,
+                    0.5825238437965857,
+                    0.4922256335098118
+                  ],
+                  [
+                    0.7731445719838856,
+                    0.6551151847984279,
+                    0.5585920026476265
+                  ],
+                  [
+                    0.7214230545089007,
+                    0.6055831107538718,
+                    0.5160404619676067
+                  ],
+                  [
+                    0.7033856650019067,
+                    0.5936524195272912,
+                    0.5066771235642707
+                  ],
+                  [
+                    0.6888376435252126,
+                    0.5682196667217406,
+                    0.47306610102720176
+                  ],
+                  [
+                    0.7823455325657033,
+                    0.6690465656652348,
+                    0.5732494877272607
+                  ],
+                  [
+                    0.668112387186767,
+                    0.5395742966987411,
+                    0.4429501724535741
+                  ],
+                  [
+                    0.7102210108978994,
+                    0.5943202041520307,
+                    0.5003753235721847
+                  ],
+                  [
+                    0.7260153637276086,
+                    0.6080794840342364,
+                    0.5090067221128347
+                  ],
+                  [
+                    0.6594158742560425,
+                    0.5325737666731392,
+                    0.43873724533357344
+                  ],
+                  [
+                    0.7648627337320012,
+                    0.632860028999036,
+                    0.5294941477245606
+                  ],
+                  [
+                    0.7273263277545905,
+                    0.6125868052232545,
+                    0.5182782300974516
+                  ],
+                  [
+                    0.7563664771621499,
+                    0.6420938074099761,
+                    0.5461858542584448
+                  ],
+                  [
+                    0.7726268395950855,
+                    0.6581243646338079,
+                    0.5601729879155162
+                  ],
+                  [
+                    0.7432476828447875,
+                    0.628461498727303,
+                    0.5368381092774076
+                  ],
+                  [
+                    0.7181889817458541,
+                    0.6088347424335844,
+                    0.5231114919563515
+                  ],
+                  [
+                    0.7298288023047946,
+                    0.6187562336016221,
+                    0.5311171048542608
+                  ]
+                ],
+                "extra_mean": {
+                  "us": [
+                    -0.009382417278081456,
+                    -0.006909272976506761,
+                    0.07239290696456564
+                  ],
+                  "china": [
+                    -0.00121321126024447,
+                    -0.004823098451346638,
+                    0.28490840065418227
+                  ],
+                  "old5": [
+                    -0.0011788759790299069,
+                    -0.007004413894955581,
+                    0.022072190527383368
+                  ]
+                },
+                "extra_scale": {
+                  "us": [
+                    0.45056229958431687,
+                    0.008975986519818045,
+                    0.3204677802416758
+                  ],
+                  "china": [
+                    0.5337667362927563,
+                    0.007930202675471001,
+                    0.5341419647211316
+                  ],
+                  "old5": [
+                    0.44156217800319925,
+                    0.008967308044649666,
+                    0.28122547003840104
+                  ]
+                }
+              },
+              "level_mean": -8.722342599252602,
+              "level_std": 0.5543973689365316,
+              "fitted_role": "TRAIN",
+              "source_rule": "exact old current-US eligible set"
+            },
+            "theta": [
+              -0.08479870803619108,
+              -0.033446258584419804,
+              -0.02126773310049873,
+              -0.04227985416766552
+            ],
+            "diagnostics": {
+              "objective": 0.5831210458180762,
+              "initial_objective": 0.5850468610478495,
+              "initial_theta": [
+                -0.07500128977125949,
+                -0.02185965135597024,
+                -0.02661507661528895,
+                0.0
+              ],
+              "gradient": [
+                2.9448738359512616e-09,
+                -3.3991927400455635e-10,
+                -1.232696491749614e-09,
+                -2.254465219548364e-08
+              ],
+              "gap_bound": 2.5928435513930354e-11,
+              "numeric_lower_bound": 0.5831210457921477,
+              "scales": [
+                0.7754236365720235,
+                0.5219854652944507
+              ],
+              "TRAIN_prediction_min": -10.26148255163917,
+              "TRAIN_prediction_max": -8.010992291834173,
+              "joint_evaluations": 4,
+              "Newton_iterations": 2,
+              "rejected_trials": 0,
+              "history": [
+                {
+                  "iteration": 0,
+                  "objective": 0.5850468610478495,
+                  "gradient_norm": 0.09091475055468892,
+                  "gap_bound": 413.2745934210655,
+                  "evaluations": 1,
+                  "rejected_trials": 0
+                },
+                {
+                  "iteration": 1,
+                  "objective": 0.5831211116842816,
+                  "gradient_norm": 0.0005585461257391931,
+                  "gap_bound": 0.01559868872891312,
+                  "evaluations": 2,
+                  "rejected_trials": 0
+                },
+                {
+                  "iteration": 2,
+                  "objective": 0.5831210458180762,
+                  "gradient_norm": 2.2772103773665865e-08,
+                  "gap_bound": 2.5928435513930354e-11,
+                  "evaluations": 3,
+                  "rejected_trials": 0
+                }
+              ],
+              "parameter_count": 4,
+              "fixed_base_coefficient": 1.0,
+              "original_parameters_updated": false,
+              "schema": "msde_china_us_level_v1",
+              "arm": "LEVEL_INNOVATION"
+            }
+          },
+          "alpha": 0.7518912631494459
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H22/NE_seed2026.pth",
+          "sha256": "375606a63d11fc15ed24798df788d21d25f30a59f6874fc72c89aadd2ef9e20d"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H22/DLE_seed2026.pth",
+          "sha256": "ce45b73a4e26c8b9998fd2f260decedd0823baf22506fe447af77de49b378bce"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2026.json",
+          "sha256": "0901a3d7bde39cb389e7145572f38e155199b5ddd44dee2e3ed3d0c4cd2d3892"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H22/BO.json",
+          "sha256": "d0bbee47107b69012abefd62e0371cd1b563b93b2ea47c657fb8fdcb119dfb94"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.660594382564291,
+          0.33940561743570896
+        ],
+        "readout": {
+          "moments": {
+            "eligible_rows": 75000,
+            "fit_role": "TRAIN",
+            "full_support_rows": 75000,
+            "phi_mean": [
+              0.03666127685536762,
+              -0.025577533530836912,
+              0.004733472240396783,
+              -0.0017563799112233713,
+              0.0013782891100225098,
+              0.000802937228228303,
+              0.15982306296272755,
+              -0.1620611168183854,
+              0.02199570913140946,
+              -0.1655798999364725,
+              0.16862911682161952,
+              -0.02212554440902302,
+              0.019711226528845015,
+              -0.018375508924347354,
+              0.13879348897582436
+            ],
+            "u_mean": [
+              -0.08340322784872968,
+              0.07571643281097735,
+              -0.006661823222326391
+            ],
+            "u_std": [
+              0.02765110675792525,
+              0.0187894486271724,
+              0.049835297564242084
+            ],
+            "v_mean": [
+              -0.08342208415233276,
+              0.07573074548911246,
+              -0.006670378749962266
+            ],
+            "v_std": [
+              0.012440672083928309,
+              0.00883601253083255,
+              0.021561174843877776
+            ]
+          },
+          "beta": [
+            6.170943365933603e-17,
+            -4.4977318493999255e-17,
+            3.507193976920901e-17,
+            -0.14999999999999952,
+            1.3530843112619058e-16,
+            -2.229644911987739e-17,
+            2.070378051389487e-18,
+            2.867246062922162e-17,
+            -1.2681995608420142e-17,
+            5.1783498994235224e-17,
+            5.890044723875603e-18,
+            -2.349291790707397e-17,
+            8.645341485969037e-18,
+            -7.097610141184884e-18,
+            -1.708541277512475e-17
+          ],
+          "reversion": 0.07422537154777946
+        }
+      }
+    },
+    "H22_POINT/seed2027": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H22/NE_seed2027.pth",
+          "sha256": "8c6b4a45d6ae0046408e6457d7e1f96ba88d48025c3a523cf9f4bdfedb509b45"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H22/DLE_seed2027.pth",
+          "sha256": "96ec0e4cb5d0994cd00802d277a155be24c6028c0e5605cda7a794fdcff64d4c"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2027.json",
+          "sha256": "3cc8f598d5adfa1dfff15c88935a0f4bf473595ef55266cf91dabc4c1422941a"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H22/BO.json",
+          "sha256": "39fdf2cc77f2baf1f061944b30bd7f2779cb286d7f3a0e5f6866cc93fd0d1966"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          0.9999999166483746,
+          8.335162533417076e-08
+        ],
+        "readout": {
+          "beta": [
+            0.11173684269506333,
+            0.03826315730493659,
+            -2.7223642513530378e-18,
+            -2.1837526223048e-18,
+            2.3763538796583907e-18,
+            1.2726414404744984e-17,
+            -1.848892746611746e-32
+          ],
+          "names": [
+            "CHINEXT",
+            "CSI100",
+            "CSI1000",
+            "CSI300",
+            "CSI500",
+            "CSI800",
+            "SME100",
+            "SSE180",
+            "SSE380",
+            "SSE50",
+            "SSE_ALL_SHARE",
+            "SSE_COMPOSITE",
+            "SSE_MEGA_CAP",
+            "SSE_MIDCAP_COMPOSITE",
+            "SSE_MID_CAP",
+            "SSE_MID_SMALL",
+            "SSE_SMALL_CAP",
+            "SZSE1000",
+            "SZSE300",
+            "SZSE_COMPONENT"
+          ],
+          "observed_readout": {
+            "schema": "msde_china_us_level_v1",
+            "arm": "LEVEL_INNOVATION",
+            "coordinates": {
+              "old_coordinates": {
+                "names": [
+                  "CHINEXT",
+                  "CSI100",
+                  "CSI1000",
+                  "CSI300",
+                  "CSI500",
+                  "CSI800",
+                  "SME100",
+                  "SSE180",
+                  "SSE380",
+                  "SSE50",
+                  "SSE_ALL_SHARE",
+                  "SSE_COMPOSITE",
+                  "SSE_MEGA_CAP",
+                  "SSE_MIDCAP_COMPOSITE",
+                  "SSE_MID_CAP",
+                  "SSE_MID_SMALL",
+                  "SSE_SMALL_CAP",
+                  "SZSE1000",
+                  "SZSE300",
+                  "SZSE_COMPONENT"
+                ],
+                "local_mean": [
+                  [
+                    -8.840297928322478,
+                    -8.840235074152615,
+                    -8.83781761503713
+                  ],
+                  [
+                    -9.525221492472944,
+                    -9.524686835711794,
+                    -9.524583827277839
+                  ],
+                  [
+                    -9.398777560802289,
+                    -9.399142297561694,
+                    -9.398138950717902
+                  ],
+                  [
+                    -9.551273432102413,
+                    -9.550779102671964,
+                    -9.550164939345052
+                  ],
+                  [
+                    -9.475776179764202,
+                    -9.475621562144884,
+                    -9.473746049587469
+                  ],
+                  [
+                    -9.588768346786615,
+                    -9.58833197750324,
+                    -9.587513757664535
+                  ],
+                  [
+                    -9.155008664192794,
+                    -9.154844299327692,
+                    -9.15328959690118
+                  ],
+                  [
+                    -9.61874239809796,
+                    -9.618267385788394,
+                    -9.618071442286867
+                  ],
+                  [
+                    -9.652272870790112,
+                    -9.651811846791487,
+                    -9.648835722367078
+                  ],
+                  [
+                    -9.510621295036211,
+                    -9.510075934604115,
+                    -9.510101543492935
+                  ],
+                  [
+                    -9.674029939563747,
+                    -9.673564964011693,
+                    -9.673006745397199
+                  ],
+                  [
+                    -9.845372001646382,
+                    -9.844921523259414,
+                    -9.844364272445127
+                  ],
+                  [
+                    -9.50790900149306,
+                    -9.507714120726455,
+                    -9.509367811400342
+                  ],
+                  [
+                    -9.51313805226786,
+                    -9.513962280366247,
+                    -9.513065003054184
+                  ],
+                  [
+                    -9.587382565912781,
+                    -9.587059633514754,
+                    -9.58604921321545
+                  ],
+                  [
+                    -9.639847472027737,
+                    -9.639514065470744,
+                    -9.638071245497333
+                  ],
+                  [
+                    -9.591604666597492,
+                    -9.591312503339312,
+                    -9.589305656944973
+                  ],
+                  [
+                    -9.35099219747938,
+                    -9.351000457472912,
+                    -9.350039831351113
+                  ],
+                  [
+                    -9.27600859620351,
+                    -9.275772769500659,
+                    -9.274565046106309
+                  ],
+                  [
+                    -9.31303596137011,
+                    -9.312877786121337,
+                    -9.311718127635135
+                  ]
+                ],
+                "local_scale": [
+                  [
+                    0.6808219624141947,
+                    0.5806213577989665,
+                    0.5088172090262925
+                  ],
+                  [
+                    0.6803317670856687,
+                    0.5554741826868734,
+                    0.4611262131620183
+                  ],
+                  [
+                    0.809381241257074,
+                    0.6739737931566421,
+                    0.568171880220085
+                  ],
+                  [
+                    0.7024010565330677,
+                    0.5825238437965857,
+                    0.4922256335098118
+                  ],
+                  [
+                    0.7731445719838856,
+                    0.6551151847984279,
+                    0.5585920026476265
+                  ],
+                  [
+                    0.7214230545089007,
+                    0.6055831107538718,
+                    0.5160404619676067
+                  ],
+                  [
+                    0.7033856650019067,
+                    0.5936524195272912,
+                    0.5066771235642707
+                  ],
+                  [
+                    0.6888376435252126,
+                    0.5682196667217406,
+                    0.47306610102720176
+                  ],
+                  [
+                    0.7823455325657033,
+                    0.6690465656652348,
+                    0.5732494877272607
+                  ],
+                  [
+                    0.668112387186767,
+                    0.5395742966987411,
+                    0.4429501724535741
+                  ],
+                  [
+                    0.7102210108978994,
+                    0.5943202041520307,
+                    0.5003753235721847
+                  ],
+                  [
+                    0.7260153637276086,
+                    0.6080794840342364,
+                    0.5090067221128347
+                  ],
+                  [
+                    0.6594158742560425,
+                    0.5325737666731392,
+                    0.43873724533357344
+                  ],
+                  [
+                    0.7648627337320012,
+                    0.632860028999036,
+                    0.5294941477245606
+                  ],
+                  [
+                    0.7273263277545905,
+                    0.6125868052232545,
+                    0.5182782300974516
+                  ],
+                  [
+                    0.7563664771621499,
+                    0.6420938074099761,
+                    0.5461858542584448
+                  ],
+                  [
+                    0.7726268395950855,
+                    0.6581243646338079,
+                    0.5601729879155162
+                  ],
+                  [
+                    0.7432476828447875,
+                    0.628461498727303,
+                    0.5368381092774076
+                  ],
+                  [
+                    0.7181889817458541,
+                    0.6088347424335844,
+                    0.5231114919563515
+                  ],
+                  [
+                    0.7298288023047946,
+                    0.6187562336016221,
+                    0.5311171048542608
+                  ]
+                ],
+                "extra_mean": {
+                  "us": [
+                    -0.009382417278081456,
+                    -0.006909272976506761,
+                    0.07239290696456564
+                  ],
+                  "china": [
+                    -0.00121321126024447,
+                    -0.004823098451346638,
+                    0.28490840065418227
+                  ],
+                  "old5": [
+                    -0.0011788759790299069,
+                    -0.007004413894955581,
+                    0.022072190527383368
+                  ]
+                },
+                "extra_scale": {
+                  "us": [
+                    0.45056229958431687,
+                    0.008975986519818045,
+                    0.3204677802416758
+                  ],
+                  "china": [
+                    0.5337667362927563,
+                    0.007930202675471001,
+                    0.5341419647211316
+                  ],
+                  "old5": [
+                    0.44156217800319925,
+                    0.008967308044649666,
+                    0.28122547003840104
+                  ]
+                }
+              },
+              "level_mean": -8.722342599252602,
+              "level_std": 0.5543973689365316,
+              "fitted_role": "TRAIN",
+              "source_rule": "exact old current-US eligible set"
+            },
+            "theta": [
+              -0.08479872165590198,
+              -0.03344626411964344,
+              -0.02126773584196047,
+              -0.04227985147977187
+            ],
+            "diagnostics": {
+              "objective": 0.5831210524062003,
+              "initial_objective": 0.5850468673722146,
+              "initial_theta": [
+                -0.07500130394666699,
+                -0.021859657748900745,
+                -0.0266150790569981,
+                0.0
+              ],
+              "gradient": [
+                2.944873528642838e-09,
+                -3.3991935787299423e-10,
+                -1.2326971582455882e-09,
+                -2.254464195598758e-08
+              ],
+              "gap_bound": 2.5928412423859016e-11,
+              "numeric_lower_bound": 0.5831210523802719,
+              "scales": [
+                0.7754236365720235,
+                0.5219854652944507
+              ],
+              "TRAIN_prediction_min": -10.261482666995413,
+              "TRAIN_prediction_max": -8.010992229402513,
+              "joint_evaluations": 4,
+              "Newton_iterations": 2,
+              "rejected_trials": 0,
+              "history": [
+                {
+                  "iteration": 0,
+                  "objective": 0.5850468673722146,
+                  "gradient_norm": 0.0909147439072635,
+                  "gap_bound": 413.27453298616535,
+                  "evaluations": 1,
+                  "rejected_trials": 0
+                },
+                {
+                  "iteration": 1,
+                  "objective": 0.5831211182723796,
+                  "gradient_norm": 0.0005585460155837831,
+                  "gap_bound": 0.015598682576225984,
+                  "evaluations": 2,
+                  "rejected_trials": 0
+                },
+                {
+                  "iteration": 2,
+                  "objective": 0.5831210524062003,
+                  "gradient_norm": 2.2772093634033308e-08,
+                  "gap_bound": 2.5928412423859016e-11,
+                  "evaluations": 3,
+                  "rejected_trials": 0
+                }
+              ],
+              "parameter_count": 4,
+              "fixed_base_coefficient": 1.0,
+              "original_parameters_updated": false,
+              "schema": "msde_china_us_level_v1",
+              "arm": "LEVEL_INNOVATION"
+            }
+          },
+          "alpha": 0.7518912580862889
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H22/NE_seed2027.pth",
+          "sha256": "e2d0ea8618870971150987fb6636818fd684e2f6b9c61844df5b5a1a98372f9d"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H22/DLE_seed2027.pth",
+          "sha256": "ed95eb76e47b446e89e9c152512e90fd40ac60acd7a358e1455708fd1687fafe"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2027.json",
+          "sha256": "0a90746c49597b04c990c3decd7cc15597d1d985e22d01157c2a7ca5117c2ed8"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H22/BO.json",
+          "sha256": "d0bbee47107b69012abefd62e0371cd1b563b93b2ea47c657fb8fdcb119dfb94"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.6604368269692371,
+          0.3395631730307629
+        ],
+        "readout": {
+          "moments": {
+            "eligible_rows": 75000,
+            "fit_role": "TRAIN",
+            "full_support_rows": 75000,
+            "phi_mean": [
+              0.03666127685536762,
+              -0.025577533530836912,
+              0.004733472240396783,
+              -0.0017563799112233713,
+              0.0013782891100225098,
+              0.000802937228228303,
+              0.15982306296272755,
+              -0.1620611168183854,
+              0.02199570913140946,
+              -0.1655798999364725,
+              0.16862911682161952,
+              -0.02212554440902302,
+              0.019711226528845015,
+              -0.018375508924347354,
+              0.13879348897582436
+            ],
+            "u_mean": [
+              -0.08340322784872968,
+              0.07571643281097735,
+              -0.006661823222326391
+            ],
+            "u_std": [
+              0.02765110675792525,
+              0.0187894486271724,
+              0.049835297564242084
+            ],
+            "v_mean": [
+              -0.08342208415233276,
+              0.07573074548911246,
+              -0.006670378749962266
+            ],
+            "v_std": [
+              0.012440672083928309,
+              0.00883601253083255,
+              0.021561174843877776
+            ]
+          },
+          "beta": [
+            -4.022376863989397e-17,
+            -2.3998922705040075e-17,
+            3.903865109018478e-17,
+            -0.14999999999999938,
+            2.584737979205436e-16,
+            4.9329442748065657e-17,
+            1.1126132941600756e-17,
+            -2.036850840303758e-17,
+            1.80637657755296e-17,
+            1.4308449756456366e-18,
+            1.419825640886229e-17,
+            -3.432565423970115e-17,
+            1.6304827989143449e-18,
+            -1.2696961218649756e-17,
+            1.9673300581190583e-17
+          ],
+          "reversion": 0.0711387092805972
+        }
+      }
+    },
+    "H22_POINT/seed2028": {
+      "china_index": {
+        "NE": {
+          "path": "artifacts/model/china_index/H22/NE_seed2028.pth",
+          "sha256": "753cf1a76b49a35f21f1defc74c57e37b606fb4bf3cf79a84979e3eb37c99602"
+        },
+        "DLE": {
+          "path": "artifacts/model/china_index/H22/DLE_seed2028.pth",
+          "sha256": "0bccf062df3d8fa81e49177f4911a55627c7f2162dabac9c1ec80bb1bc27fcc0"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/china_index/shared/HC_seed2028.json",
+          "sha256": "e2e4138d8db1629c9485b1a007807a331f2d73fb7a6fd20b34e9da7e63ebce56"
+        },
+        "BO": {
+          "path": "artifacts/model/china_index/H22/BO.json",
+          "sha256": "39fdf2cc77f2baf1f061944b30bd7f2779cb286d7f3a0e5f6866cc93fd0d1966"
+        },
+        "cohort": "6ae69466d308",
+        "weights": [
+          0.9999995515056195,
+          4.4849438053137243e-07
+        ],
+        "readout": {
+          "beta": [
+            0.11173683860991838,
+            0.038263161390081527,
+            5.08726518638533e-18,
+            1.7265851724828065e-17,
+            2.2116465006334856e-18,
+            1.504860036608554e-17,
+            -1.5407439555097877e-33
+          ],
+          "names": [
+            "CHINEXT",
+            "CSI100",
+            "CSI1000",
+            "CSI300",
+            "CSI500",
+            "CSI800",
+            "SME100",
+            "SSE180",
+            "SSE380",
+            "SSE50",
+            "SSE_ALL_SHARE",
+            "SSE_COMPOSITE",
+            "SSE_MEGA_CAP",
+            "SSE_MIDCAP_COMPOSITE",
+            "SSE_MID_CAP",
+            "SSE_MID_SMALL",
+            "SSE_SMALL_CAP",
+            "SZSE1000",
+            "SZSE300",
+            "SZSE_COMPONENT"
+          ],
+          "observed_readout": {
+            "schema": "msde_china_us_level_v1",
+            "arm": "LEVEL_INNOVATION",
+            "coordinates": {
+              "old_coordinates": {
+                "names": [
+                  "CHINEXT",
+                  "CSI100",
+                  "CSI1000",
+                  "CSI300",
+                  "CSI500",
+                  "CSI800",
+                  "SME100",
+                  "SSE180",
+                  "SSE380",
+                  "SSE50",
+                  "SSE_ALL_SHARE",
+                  "SSE_COMPOSITE",
+                  "SSE_MEGA_CAP",
+                  "SSE_MIDCAP_COMPOSITE",
+                  "SSE_MID_CAP",
+                  "SSE_MID_SMALL",
+                  "SSE_SMALL_CAP",
+                  "SZSE1000",
+                  "SZSE300",
+                  "SZSE_COMPONENT"
+                ],
+                "local_mean": [
+                  [
+                    -8.840297928322478,
+                    -8.840235074152615,
+                    -8.83781761503713
+                  ],
+                  [
+                    -9.525221492472944,
+                    -9.524686835711794,
+                    -9.524583827277839
+                  ],
+                  [
+                    -9.398777560802289,
+                    -9.399142297561694,
+                    -9.398138950717902
+                  ],
+                  [
+                    -9.551273432102413,
+                    -9.550779102671964,
+                    -9.550164939345052
+                  ],
+                  [
+                    -9.475776179764202,
+                    -9.475621562144884,
+                    -9.473746049587469
+                  ],
+                  [
+                    -9.588768346786615,
+                    -9.58833197750324,
+                    -9.587513757664535
+                  ],
+                  [
+                    -9.155008664192794,
+                    -9.154844299327692,
+                    -9.15328959690118
+                  ],
+                  [
+                    -9.61874239809796,
+                    -9.618267385788394,
+                    -9.618071442286867
+                  ],
+                  [
+                    -9.652272870790112,
+                    -9.651811846791487,
+                    -9.648835722367078
+                  ],
+                  [
+                    -9.510621295036211,
+                    -9.510075934604115,
+                    -9.510101543492935
+                  ],
+                  [
+                    -9.674029939563747,
+                    -9.673564964011693,
+                    -9.673006745397199
+                  ],
+                  [
+                    -9.845372001646382,
+                    -9.844921523259414,
+                    -9.844364272445127
+                  ],
+                  [
+                    -9.50790900149306,
+                    -9.507714120726455,
+                    -9.509367811400342
+                  ],
+                  [
+                    -9.51313805226786,
+                    -9.513962280366247,
+                    -9.513065003054184
+                  ],
+                  [
+                    -9.587382565912781,
+                    -9.587059633514754,
+                    -9.58604921321545
+                  ],
+                  [
+                    -9.639847472027737,
+                    -9.639514065470744,
+                    -9.638071245497333
+                  ],
+                  [
+                    -9.591604666597492,
+                    -9.591312503339312,
+                    -9.589305656944973
+                  ],
+                  [
+                    -9.35099219747938,
+                    -9.351000457472912,
+                    -9.350039831351113
+                  ],
+                  [
+                    -9.27600859620351,
+                    -9.275772769500659,
+                    -9.274565046106309
+                  ],
+                  [
+                    -9.31303596137011,
+                    -9.312877786121337,
+                    -9.311718127635135
+                  ]
+                ],
+                "local_scale": [
+                  [
+                    0.6808219624141947,
+                    0.5806213577989665,
+                    0.5088172090262925
+                  ],
+                  [
+                    0.6803317670856687,
+                    0.5554741826868734,
+                    0.4611262131620183
+                  ],
+                  [
+                    0.809381241257074,
+                    0.6739737931566421,
+                    0.568171880220085
+                  ],
+                  [
+                    0.7024010565330677,
+                    0.5825238437965857,
+                    0.4922256335098118
+                  ],
+                  [
+                    0.7731445719838856,
+                    0.6551151847984279,
+                    0.5585920026476265
+                  ],
+                  [
+                    0.7214230545089007,
+                    0.6055831107538718,
+                    0.5160404619676067
+                  ],
+                  [
+                    0.7033856650019067,
+                    0.5936524195272912,
+                    0.5066771235642707
+                  ],
+                  [
+                    0.6888376435252126,
+                    0.5682196667217406,
+                    0.47306610102720176
+                  ],
+                  [
+                    0.7823455325657033,
+                    0.6690465656652348,
+                    0.5732494877272607
+                  ],
+                  [
+                    0.668112387186767,
+                    0.5395742966987411,
+                    0.4429501724535741
+                  ],
+                  [
+                    0.7102210108978994,
+                    0.5943202041520307,
+                    0.5003753235721847
+                  ],
+                  [
+                    0.7260153637276086,
+                    0.6080794840342364,
+                    0.5090067221128347
+                  ],
+                  [
+                    0.6594158742560425,
+                    0.5325737666731392,
+                    0.43873724533357344
+                  ],
+                  [
+                    0.7648627337320012,
+                    0.632860028999036,
+                    0.5294941477245606
+                  ],
+                  [
+                    0.7273263277545905,
+                    0.6125868052232545,
+                    0.5182782300974516
+                  ],
+                  [
+                    0.7563664771621499,
+                    0.6420938074099761,
+                    0.5461858542584448
+                  ],
+                  [
+                    0.7726268395950855,
+                    0.6581243646338079,
+                    0.5601729879155162
+                  ],
+                  [
+                    0.7432476828447875,
+                    0.628461498727303,
+                    0.5368381092774076
+                  ],
+                  [
+                    0.7181889817458541,
+                    0.6088347424335844,
+                    0.5231114919563515
+                  ],
+                  [
+                    0.7298288023047946,
+                    0.6187562336016221,
+                    0.5311171048542608
+                  ]
+                ],
+                "extra_mean": {
+                  "us": [
+                    -0.009382417278081456,
+                    -0.006909272976506761,
+                    0.07239290696456564
+                  ],
+                  "china": [
+                    -0.00121321126024447,
+                    -0.004823098451346638,
+                    0.28490840065418227
+                  ],
+                  "old5": [
+                    -0.0011788759790299069,
+                    -0.007004413894955581,
+                    0.022072190527383368
+                  ]
+                },
+                "extra_scale": {
+                  "us": [
+                    0.45056229958431687,
+                    0.008975986519818045,
+                    0.3204677802416758
+                  ],
+                  "china": [
+                    0.5337667362927563,
+                    0.007930202675471001,
+                    0.5341419647211316
+                  ],
+                  "old5": [
+                    0.44156217800319925,
+                    0.008967308044649666,
+                    0.28122547003840104
+                  ]
+                }
+              },
+              "level_mean": -8.722342599252602,
+              "level_std": 0.5543973689365316,
+              "fitted_role": "TRAIN",
+              "source_rule": "exact old current-US eligible set"
+            },
+            "theta": [
+              -0.08479871215989894,
+              -0.03344626080909857,
+              -0.021267733407383034,
+              -0.042279853251400344
+            ],
+            "diagnostics": {
+              "objective": 0.5831210473702739,
+              "initial_objective": 0.5850468625090722,
+              "initial_theta": [
+                -0.07500129408429504,
+                -0.02185965385847776,
+                -0.02661507680713701,
+                0.0
+              ],
+              "gradient": [
+                2.9448736670753383e-09,
+                -3.3991933959804663e-10,
+                -1.2326966280561675e-09,
+                -2.2544648894489624e-08
+              ],
+              "gap_bound": 2.592842804125499e-11,
+              "numeric_lower_bound": 0.5831210473443454,
+              "scales": [
+                0.7754236365720235,
+                0.5219854652944507
+              ],
+              "TRAIN_prediction_min": -10.26148258871303,
+              "TRAIN_prediction_max": -8.010992285552879,
+              "joint_evaluations": 4,
+              "Newton_iterations": 2,
+              "rejected_trials": 0,
+              "history": [
+                {
+                  "iteration": 0,
+                  "objective": 0.5850468625090722,
+                  "gradient_norm": 0.09091474823778205,
+                  "gap_bound": 413.27457235696465,
+                  "evaluations": 1,
+                  "rejected_trials": 0
+                },
+                {
+                  "iteration": 1,
+                  "objective": 0.5831211132364709,
+                  "gradient_norm": 0.0005585460892155055,
+                  "gap_bound": 0.015598686688896768,
+                  "evaluations": 2,
+                  "rejected_trials": 0
+                },
+                {
+                  "iteration": 2,
+                  "objective": 0.5831210473702739,
+                  "gradient_norm": 2.2772100492161452e-08,
+                  "gap_bound": 2.592842804125499e-11,
+                  "evaluations": 3,
+                  "rejected_trials": 0
+                }
+              ],
+              "parameter_count": 4,
+              "fixed_base_coefficient": 1.0,
+              "original_parameters_updated": false,
+              "schema": "msde_china_us_level_v1",
+              "arm": "LEVEL_INNOVATION"
+            }
+          },
+          "alpha": 0.7518912641380666
+        }
+      },
+      "us_equity_volare": {
+        "NE": {
+          "path": "artifacts/model/us_equity/H22/NE_seed2028.pth",
+          "sha256": "2a96160e013875980167fcf94e1d4850e9714e44adaf8dd29fc74ac562102571"
+        },
+        "DLE": {
+          "path": "artifacts/model/us_equity/H22/DLE_seed2028.pth",
+          "sha256": "b9e72d6a86b739fbf9967fd4c7dfd41165427f163d46598f6fab4e4737306e79"
+        },
+        "HC_calibration_and_SHIFT": {
+          "path": "artifacts/model/us_equity/shared/HC_seed2028.json",
+          "sha256": "2795df36ce8f57752cf2ac0ac4b2acbca9b9003a58a5604802ee1926e5241aa3"
+        },
+        "BO": {
+          "path": "artifacts/model/us_equity/H22/BO.json",
+          "sha256": "d0bbee47107b69012abefd62e0371cd1b563b93b2ea47c657fb8fdcb119dfb94"
+        },
+        "cohort": "0e6a57ec5b14",
+        "weights": [
+          0.6954566427879839,
+          0.3045433572120161
+        ],
+        "readout": {
+          "moments": {
+            "eligible_rows": 75000,
+            "fit_role": "TRAIN",
+            "full_support_rows": 75000,
+            "phi_mean": [
+              0.03666127685536762,
+              -0.025577533530836912,
+              0.004733472240396783,
+              -0.0017563799112233713,
+              0.0013782891100225098,
+              0.000802937228228303,
+              0.15982306296272755,
+              -0.1620611168183854,
+              0.02199570913140946,
+              -0.1655798999364725,
+              0.16862911682161952,
+              -0.02212554440902302,
+              0.019711226528845015,
+              -0.018375508924347354,
+              0.13879348897582436
+            ],
+            "u_mean": [
+              -0.08340322784872968,
+              0.07571643281097735,
+              -0.006661823222326391
+            ],
+            "u_std": [
+              0.02765110675792525,
+              0.0187894486271724,
+              0.049835297564242084
+            ],
+            "v_mean": [
+              -0.08342208415233276,
+              0.07573074548911246,
+              -0.006670378749962266
+            ],
+            "v_std": [
+              0.012440672083928309,
+              0.00883601253083255,
+              0.021561174843877776
+            ]
+          },
+          "beta": [
+            -3.6470301444536623e-17,
+            9.691206079859962e-18,
+            -2.811300733752826e-17,
+            -0.14999999999999972,
+            -4.1633363423443296e-17,
+            4.682600419598891e-18,
+            -3.34539493710253e-17,
+            -1.0093439632856136e-17,
+            1.3306336693567375e-17,
+            1.039245344815826e-17,
+            -1.0378310616655877e-17,
+            2.8154780294036837e-18,
+            1.4728414042715908e-17,
+            -1.057303414872891e-17,
+            7.646755593756482e-18
+          ],
+          "reversion": 0.07756201041039028
+        }
+      }
+    }
+  },
+  "china_features": {
+    "H1": {
+      "CHINEXT": {
+        "path": "artifacts/clock_features/7f720252157ff9840c1b_CHINEXT.npz",
+        "sha256": "7f720252157ff9840c1bfef4514ac17a54611c14773809a11922c2ccc2e98a4a"
+      },
+      "CSI100": {
+        "path": "artifacts/clock_features/7383f7160f2fb9d540ce_CSI100.npz",
+        "sha256": "7383f7160f2fb9d540ce4688efdc96dddda4e5fba7fe6fcf2269a84aa31de057"
+      },
+      "CSI1000": {
+        "path": "artifacts/clock_features/9b16ec3bca402d9d5474_CSI1000.npz",
+        "sha256": "9b16ec3bca402d9d5474a51bde15ce0d2eab7f1f34bf6df40ed5018d6111be74"
+      },
+      "CSI300": {
+        "path": "artifacts/clock_features/ed50a981e77797fa9c96_CSI300.npz",
+        "sha256": "ed50a981e77797fa9c967b3aac238f0b873b832e68def4cb0ec172e88eed1df6"
+      },
+      "CSI500": {
+        "path": "artifacts/clock_features/931d1696c81d50ecef04_CSI500.npz",
+        "sha256": "931d1696c81d50ecef04f70e1c080979cbd7c528c64111df2ee268c05196a023"
+      },
+      "CSI800": {
+        "path": "artifacts/clock_features/bb82a693cab1483f1ce6_CSI800.npz",
+        "sha256": "bb82a693cab1483f1ce68a6227137bc0cadf149aec72bdf63cdb9df7e3102598"
+      },
+      "SME100": {
+        "path": "artifacts/clock_features/a8479d158362444216e5_SME100.npz",
+        "sha256": "a8479d158362444216e55fdf0a561180a5ed413f715cc0ebe4e8f4b5c2ce5d77"
+      },
+      "SSE180": {
+        "path": "artifacts/clock_features/dcded39bf6060feead3a_SSE180.npz",
+        "sha256": "dcded39bf6060feead3a342df5b7952a740cefd5e87ba297e08c35d1a84bbb50"
+      },
+      "SSE380": {
+        "path": "artifacts/clock_features/d4ab18e0de218683f91c_SSE380.npz",
+        "sha256": "d4ab18e0de218683f91c35910a1d0fd11ac2f2064119b17fc7d979f53a5d633a"
+      },
+      "SSE50": {
+        "path": "artifacts/clock_features/e8709dc2a3b3093f28d6_SSE50.npz",
+        "sha256": "e8709dc2a3b3093f28d69ad5a424cd57c370967b1eb2bcaa0f548b94b16d1620"
+      },
+      "SSE_ALL_SHARE": {
+        "path": "artifacts/clock_features/1b3dab6206d7f5455e96_SSE_ALL_SHARE.npz",
+        "sha256": "1b3dab6206d7f5455e968a4b053eeb8b9405f1b34d775a36d215a5cbcfe6d2f0"
+      },
+      "SSE_COMPOSITE": {
+        "path": "artifacts/clock_features/551a975bad20c537cb44_SSE_COMPOSITE.npz",
+        "sha256": "551a975bad20c537cb44566d77645ccf695adc1813c4b2eccdbf2f23b3c173da"
+      },
+      "SSE_MEGA_CAP": {
+        "path": "artifacts/clock_features/fb14017a0f09be5372e7_SSE_MEGA_CAP.npz",
+        "sha256": "fb14017a0f09be5372e747c8901ca3f437d5f0c5a97698fb10506555f5d13417"
+      },
+      "SSE_MIDCAP_COMPOSITE": {
+        "path": "artifacts/clock_features/1a2b1912a7eb8f69b879_SSE_MIDCAP_COMPOSITE.npz",
+        "sha256": "1a2b1912a7eb8f69b8798f36a1fb62ccb055a33716df47ae6164baaa9a653963"
+      },
+      "SSE_MID_CAP": {
+        "path": "artifacts/clock_features/975ad766be59203a0b49_SSE_MID_CAP.npz",
+        "sha256": "975ad766be59203a0b49dd89281a166376b69913e0a2a574a23ac893dbb3eec0"
+      },
+      "SSE_MID_SMALL": {
+        "path": "artifacts/clock_features/649960fe83c21c672eb6_SSE_MID_SMALL.npz",
+        "sha256": "649960fe83c21c672eb653374d7dffaa80b8ad3355f8c055f0a839f0b3c0a6c9"
+      },
+      "SSE_SMALL_CAP": {
+        "path": "artifacts/clock_features/de33d4dde3d4c63a96b0_SSE_SMALL_CAP.npz",
+        "sha256": "de33d4dde3d4c63a96b0dbb4eb2d377501af547b2fa51308c428782b8ec44291"
+      },
+      "SZSE1000": {
+        "path": "artifacts/clock_features/15228c493cc5fcbbc36c_SZSE1000.npz",
+        "sha256": "15228c493cc5fcbbc36cebc23916fbefae35b7a9cd0503fbcac3a2ae519da20c"
+      },
+      "SZSE300": {
+        "path": "artifacts/clock_features/abd8209e73c63531c3bb_SZSE300.npz",
+        "sha256": "abd8209e73c63531c3bbf09e5a6eaf95898e7cdfeb0ef9478e275017dce8228f"
+      },
+      "SZSE_COMPONENT": {
+        "path": "artifacts/clock_features/47827f714700431a0a92_SZSE_COMPONENT.npz",
+        "sha256": "47827f714700431a0a92194519014ce84de612f3b1ead0142cf683fd2b5ec77c"
+      }
+    },
+    "H5_POINT": {
+      "CHINEXT": {
+        "path": "artifacts/clock_features/3b7fe22cd005825d18b8_CHINEXT.npz",
+        "sha256": "3b7fe22cd005825d18b830cb5d1b2869c49a975a4ddfa9a601909a8dad4f9346"
+      },
+      "CSI100": {
+        "path": "artifacts/clock_features/31574d9ada7d53c63a5b_CSI100.npz",
+        "sha256": "31574d9ada7d53c63a5be5d451ef495ee4929d7d3015e2faa0f16ae8206202cd"
+      },
+      "CSI1000": {
+        "path": "artifacts/clock_features/4bfb51f7901a47a64467_CSI1000.npz",
+        "sha256": "4bfb51f7901a47a64467aa1bea35912251911a238eeeac80fa1d75fe18b62efa"
+      },
+      "CSI300": {
+        "path": "artifacts/clock_features/5051d38fda9d51e3395d_CSI300.npz",
+        "sha256": "5051d38fda9d51e3395df2ff0a525996d5e2966104a60dd464df9bff5ad78bc3"
+      },
+      "CSI500": {
+        "path": "artifacts/clock_features/55bbc402d77e4041ca19_CSI500.npz",
+        "sha256": "55bbc402d77e4041ca19ddf064dad9d8dbf9306ad52e962610ca2cef99034989"
+      },
+      "CSI800": {
+        "path": "artifacts/clock_features/1c04f5e825e01acf408c_CSI800.npz",
+        "sha256": "1c04f5e825e01acf408c95bbb5708a88008e428fe1b788d0675e73dc8d45a74c"
+      },
+      "SME100": {
+        "path": "artifacts/clock_features/2f459faef81e927b2c55_SME100.npz",
+        "sha256": "2f459faef81e927b2c55ed5191601d790e4d72a1c526ee16893da3ee183ebd66"
+      },
+      "SSE180": {
+        "path": "artifacts/clock_features/5ed0c056cb0b4f840d07_SSE180.npz",
+        "sha256": "5ed0c056cb0b4f840d0791c323cdb3e18d05fa73a75dc031e1a8e7c39a598b57"
+      },
+      "SSE380": {
+        "path": "artifacts/clock_features/3451f0ca4647638ecb26_SSE380.npz",
+        "sha256": "3451f0ca4647638ecb26da3583d83c2af31935d3f6e8cc5755274fde62283802"
+      },
+      "SSE50": {
+        "path": "artifacts/clock_features/8bcfa56a47ae42a331df_SSE50.npz",
+        "sha256": "8bcfa56a47ae42a331df591c0609054eab5fb374f6c0b15f9045bf9d83bcb126"
+      },
+      "SSE_ALL_SHARE": {
+        "path": "artifacts/clock_features/4a047b6c27dffd035f42_SSE_ALL_SHARE.npz",
+        "sha256": "4a047b6c27dffd035f4246b98cf4c4045d01f9b1aeb978dfb8fc5448f294ccf5"
+      },
+      "SSE_COMPOSITE": {
+        "path": "artifacts/clock_features/4ae47b88d8bfee3a4052_SSE_COMPOSITE.npz",
+        "sha256": "4ae47b88d8bfee3a40522ea4f4f2c6982433e94cd0da1e0891fa2c3ce338ce00"
+      },
+      "SSE_MEGA_CAP": {
+        "path": "artifacts/clock_features/0858278a384a4037e90a_SSE_MEGA_CAP.npz",
+        "sha256": "0858278a384a4037e90a3f04085b424deb13c4dfffcb9a4c6e6ff0a746f71a1d"
+      },
+      "SSE_MIDCAP_COMPOSITE": {
+        "path": "artifacts/clock_features/c8eed012ea8d8d7318dc_SSE_MIDCAP_COMPOSITE.npz",
+        "sha256": "c8eed012ea8d8d7318dc04bd8d606bdc93730a99e842736465ae734eca1fa555"
+      },
+      "SSE_MID_CAP": {
+        "path": "artifacts/clock_features/442e1e56aad547f4c16c_SSE_MID_CAP.npz",
+        "sha256": "442e1e56aad547f4c16c10268fb5d279f018e70b245f5b159fefdceeef04b9da"
+      },
+      "SSE_MID_SMALL": {
+        "path": "artifacts/clock_features/0836924dc85322e6d0b4_SSE_MID_SMALL.npz",
+        "sha256": "0836924dc85322e6d0b42c8db15d47e1f187e7effe99305f64e7e7f02039cab0"
+      },
+      "SSE_SMALL_CAP": {
+        "path": "artifacts/clock_features/797ec2210cbce25fc2fa_SSE_SMALL_CAP.npz",
+        "sha256": "797ec2210cbce25fc2fa9cfc6818e4fa6d440bf5719683a0d63eae58fde13db6"
+      },
+      "SZSE1000": {
+        "path": "artifacts/clock_features/69db678cd66f127254a6_SZSE1000.npz",
+        "sha256": "69db678cd66f127254a6d30510fdb489ea67765afc0e0ad0052786d10b679eaa"
+      },
+      "SZSE300": {
+        "path": "artifacts/clock_features/17dba671c66eeccce19e_SZSE300.npz",
+        "sha256": "17dba671c66eeccce19e613f088005d5ffa1e87c1ef1a887c0189bd6dfe3eb14"
+      },
+      "SZSE_COMPONENT": {
+        "path": "artifacts/clock_features/dc318b79378189a9e762_SZSE_COMPONENT.npz",
+        "sha256": "dc318b79378189a9e7629876b215abb1be871c52e6e97e552ec431c1c030b0c8"
+      }
+    },
+    "H22_POINT": {
+      "CHINEXT": {
+        "path": "artifacts/clock_features/a9f26f0814606d6bb1f2_CHINEXT.npz",
+        "sha256": "a9f26f0814606d6bb1f2a35b788081ec8d713e114b71fea81b5c55b76ec5f365"
+      },
+      "CSI100": {
+        "path": "artifacts/clock_features/f052b252ac76ccd5e950_CSI100.npz",
+        "sha256": "f052b252ac76ccd5e95003bd3614cdb0a9de47714a4142b66fbae44febda70c8"
+      },
+      "CSI1000": {
+        "path": "artifacts/clock_features/a1c8e511d88a545c0b8e_CSI1000.npz",
+        "sha256": "a1c8e511d88a545c0b8eeff529fc9ecb0471cc80bfbbe2a556ccfd115a0175a3"
+      },
+      "CSI300": {
+        "path": "artifacts/clock_features/820336e013d11e517787_CSI300.npz",
+        "sha256": "820336e013d11e517787967be332d0876b511bb5fceb0d63a5a82f8fae209233"
+      },
+      "CSI500": {
+        "path": "artifacts/clock_features/f63af07aab611e68dc8c_CSI500.npz",
+        "sha256": "f63af07aab611e68dc8cbdb439558391c701d3f142d0888bd7409258774aef65"
+      },
+      "CSI800": {
+        "path": "artifacts/clock_features/1b6bebceb9cac8f03734_CSI800.npz",
+        "sha256": "1b6bebceb9cac8f0373498573a17024bc8dd2663d3a9cc3320f0dde94cb83502"
+      },
+      "SME100": {
+        "path": "artifacts/clock_features/c2713d0e57d6fe091b78_SME100.npz",
+        "sha256": "c2713d0e57d6fe091b78a7f4d459aa52a2b910cca4e3a26fa3af4258887ecc41"
+      },
+      "SSE180": {
+        "path": "artifacts/clock_features/8e3c72870e83c46be08b_SSE180.npz",
+        "sha256": "8e3c72870e83c46be08be37a3e4020ab36062d5e8f1e2f42056a55f8c128e6ec"
+      },
+      "SSE380": {
+        "path": "artifacts/clock_features/202b92a44beb7ebbb8b5_SSE380.npz",
+        "sha256": "202b92a44beb7ebbb8b597f4e5187ac70cdfb607e2264bc1efbdc7287e0cafa2"
+      },
+      "SSE50": {
+        "path": "artifacts/clock_features/044b70bb2fe3a09b3afa_SSE50.npz",
+        "sha256": "044b70bb2fe3a09b3afa65469f3e75cd0c44b7b37fc018dfeffe671ea92b6ce8"
+      },
+      "SSE_ALL_SHARE": {
+        "path": "artifacts/clock_features/f188b9990732188f09b5_SSE_ALL_SHARE.npz",
+        "sha256": "f188b9990732188f09b540ffbde2b4812e28f11175cade796ca0aa1ab326c2a2"
+      },
+      "SSE_COMPOSITE": {
+        "path": "artifacts/clock_features/0e8d8726ea613e8ba62d_SSE_COMPOSITE.npz",
+        "sha256": "0e8d8726ea613e8ba62d69864c7cfd3152010ccbb3c53b88fbc25dbc4722ad74"
+      },
+      "SSE_MEGA_CAP": {
+        "path": "artifacts/clock_features/fab3fb452b5fc28a73e1_SSE_MEGA_CAP.npz",
+        "sha256": "fab3fb452b5fc28a73e1efc499ef9fd2e6c812b88423cbde7647d41f2994eb65"
+      },
+      "SSE_MIDCAP_COMPOSITE": {
+        "path": "artifacts/clock_features/fe9bdd13e10dac8f497a_SSE_MIDCAP_COMPOSITE.npz",
+        "sha256": "fe9bdd13e10dac8f497abc888e35aa08f898fc8dfdc429336e82034b8f1cf67e"
+      },
+      "SSE_MID_CAP": {
+        "path": "artifacts/clock_features/2e053e80e804ecc3af3a_SSE_MID_CAP.npz",
+        "sha256": "2e053e80e804ecc3af3a601db50feb6e6cee8a13935e61373facd4ca5c48ae00"
+      },
+      "SSE_MID_SMALL": {
+        "path": "artifacts/clock_features/57585f7c1907332ecd39_SSE_MID_SMALL.npz",
+        "sha256": "57585f7c1907332ecd39850f83b213ec6e5b708a0c21d153133a5a066e301300"
+      },
+      "SSE_SMALL_CAP": {
+        "path": "artifacts/clock_features/7e4b3bbe41840fe8866c_SSE_SMALL_CAP.npz",
+        "sha256": "7e4b3bbe41840fe8866c2711a93706ae92a14237015f5c888bc2d06057dcad50"
+      },
+      "SZSE1000": {
+        "path": "artifacts/clock_features/e4d186164a9ed6ef90e9_SZSE1000.npz",
+        "sha256": "e4d186164a9ed6ef90e9e2ccf51f67a2e998d44ae52b235bfb57068f0eb5f8e8"
+      },
+      "SZSE300": {
+        "path": "artifacts/clock_features/adb023433d062bac23ed_SZSE300.npz",
+        "sha256": "adb023433d062bac23edf0ac023939dbb2d0d4a69f9936a40c0a9064cbc0bdeb"
+      },
+      "SZSE_COMPONENT": {
+        "path": "artifacts/clock_features/9f319589a7f774be060d_SZSE_COMPONENT.npz",
+        "sha256": "9f319589a7f774be060d9264f53c15f7b3cb3dab6949b64ddb42531134036c0e"
+      }
+    }
+  },
+  "training": {
+    "H1/0e6a57ec5b14": {
+      "market": "us_equity_volare",
+      "eligible_indices_sha256": "e495820024297bc902296e6ee60c463d8e9df2bba6ed86263e4a246228b58e32",
+      "eligible_count": 100810,
+      "fit_cutoff_utc": "2022-12-29T23:05:00+00:00",
+      "pending": [
+        [
+          "BNBUSDT",
+          705
+        ],
+        [
+          "BTCUSDT",
+          705
+        ],
+        [
+          "ETCUSDT",
+          705
+        ],
+        [
+          "SOLUSDT",
+          705
+        ],
+        [
+          "XRPUSDT",
+          705
+        ]
+      ]
+    },
+    "H1/6ae69466d308": {
+      "market": "china_index",
+      "eligible_indices_sha256": "8cc7a3b86586d8a795748b63184d8dede31b91a364813bc107811a460cc863a1",
+      "eligible_count": 105910,
+      "fit_cutoff_utc": "2023-10-09T08:00:00+00:00",
+      "pending": [
+        [
+          "BNBUSDT",
+          989
+        ],
+        [
+          "BTCUSDT",
+          989
+        ],
+        [
+          "ETCUSDT",
+          989
+        ],
+        [
+          "SOLUSDT",
+          989
+        ],
+        [
+          "XRPUSDT",
+          989
+        ]
+      ]
+    },
+    "H1/a9057de6a94a": {
+      "market": "binance_spot",
+      "eligible_indices_sha256": "2a4383ccb0f3d916c34a13acdcd65ba104f0f950957b846b21f1651da9d73617",
+      "eligible_count": 107910,
+      "fit_cutoff_utc": "2024-11-12T01:00:00+00:00",
+      "pending": []
+    },
+    "H5_POINT/0e6a57ec5b14": {
+      "market": "us_equity_volare",
+      "eligible_indices_sha256": "8f07d2a58baca8c12a5ca1cc41654ffda7bb36d4562c3e6536090dbb2ac2e5ee",
+      "eligible_count": 100550,
+      "fit_cutoff_utc": "2022-12-29T23:05:00+00:00",
+      "pending": [
+        [
+          "BNBUSDT",
+          701
+        ],
+        [
+          "BTCUSDT",
+          701
+        ],
+        [
+          "ETCUSDT",
+          701
+        ],
+        [
+          "SOLUSDT",
+          701
+        ],
+        [
+          "XRPUSDT",
+          701
+        ]
+      ]
+    },
+    "H5_POINT/6ae69466d308": {
+      "market": "china_index",
+      "eligible_indices_sha256": "a156ef9cf50e44bfd6f700c528daec8b3e1a1168c2e603f5e26ee6ed277d4913",
+      "eligible_count": 105650,
+      "fit_cutoff_utc": "2023-10-09T08:00:00+00:00",
+      "pending": [
+        [
+          "BNBUSDT",
+          985
+        ],
+        [
+          "BTCUSDT",
+          985
+        ],
+        [
+          "ETCUSDT",
+          985
+        ],
+        [
+          "SOLUSDT",
+          985
+        ],
+        [
+          "XRPUSDT",
+          985
+        ]
+      ]
+    },
+    "H5_POINT/a9057de6a94a": {
+      "market": "binance_spot",
+      "eligible_indices_sha256": "265cdf6076a1a69bcec42a4208ae02e8de53eeb8ec77f0e2df15b3223bf3a965",
+      "eligible_count": 107650,
+      "fit_cutoff_utc": "2024-11-12T01:00:00+00:00",
+      "pending": []
+    },
+    "H22_POINT/0e6a57ec5b14": {
+      "market": "us_equity_volare",
+      "eligible_indices_sha256": "bb57475b29236c5a40ef4c60f8ff786d50e84aaea112c3b9c1d24553c08db70f",
+      "eligible_count": 99445,
+      "fit_cutoff_utc": "2022-12-29T23:05:00+00:00",
+      "pending": [
+        [
+          "BNBUSDT",
+          684
+        ],
+        [
+          "BTCUSDT",
+          684
+        ],
+        [
+          "ETCUSDT",
+          684
+        ],
+        [
+          "SOLUSDT",
+          684
+        ],
+        [
+          "XRPUSDT",
+          684
+        ]
+      ]
+    },
+    "H22_POINT/6ae69466d308": {
+      "market": "china_index",
+      "eligible_indices_sha256": "28af0bfd85701ace9f56289fbdc9b5602eafe5630da9a3d7f3831371307aa340",
+      "eligible_count": 104545,
+      "fit_cutoff_utc": "2023-10-09T08:00:00+00:00",
+      "pending": [
+        [
+          "BNBUSDT",
+          968
+        ],
+        [
+          "BTCUSDT",
+          968
+        ],
+        [
+          "ETCUSDT",
+          968
+        ],
+        [
+          "SOLUSDT",
+          968
+        ],
+        [
+          "XRPUSDT",
+          968
+        ]
+      ]
+    },
+    "H22_POINT/a9057de6a94a": {
+      "market": "binance_spot",
+      "eligible_indices_sha256": "b4c3bef4031bf80a4dc26580dd6e802731a993956f154e1af16ca52ba089b412",
+      "eligible_count": 106545,
+      "fit_cutoff_utc": "2024-11-12T01:00:00+00:00",
+      "pending": []
+    }
+  },
+  "crypto_h1_control_weights": {
+    "2026": [
+      0.11283585428917497,
+      0.0
+    ],
+    "2027": [
+      0.03885738055743282,
+      0.0
+    ],
+    "2028": [
+      0.4623570792691094,
+      0.12224035015411694
+    ]
+  }
+}

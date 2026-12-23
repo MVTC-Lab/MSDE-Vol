@@ -1,0 +1,45 @@
+{
+  "model": "MSDE-Vol",
+  "version": "msde_vol_v10",
+  "main": "MSDE_Vol_Main_English_v15",
+  "supplement": "MSDE_Vol_Supplement_English_v15",
+  "architecture_sha256": "fb6d26bc49e1974ca4772b953880fd8ea1253620f7622a27fec30609fb4b3d21",
+  "entry": "paper_release.load_model",
+  "paper_scores_sha256": "9bd5abe95381c3ddf0003c97ed419975f3d1b253efad2d9b9c0a2154ed326d2d",
+  "external_weights_directory": "submit_weights_v10",
+  "input_length": 96,
+  "assets": 65,
+  "horizons": [
+    "H1",
+    "H5_POINT",
+    "H22_POINT"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "metrics": [
+    "log_mse",
+    "log_rmse",
+    "log_mae",
+    "qlike"
+  ],
+  "aggregation": "Mean per-asset losses within seed, then mean across seeds. Deterministic baselines run once.",
+  "original_query_support_sha256": "d061cb7b3e7484898a3f32be50ee91f739cb4d16ebadeb8cf89510a5d281a31e",
+  "repaired_source_support_sha256": "60a207e941225c8dbe11cc98e9a8cca49fb3dd1bf0b7224f5146f2d14a9833ea",
+  "US_H22_BO_epoch": 19,
+  "execution": "Frozen-state replay. Configuration comparisons on historical TEST make the evaluation retrospective.",
+  "release": {
+    "path": "configs/release.json",
+    "sha256": "cf22dc618488d4400616f0847123b6583f2ddb23e4f313d5f4df989ac4552486"
+  },
+  "baseline_manifest_sha256": "f3b9aa14f88f7a0649d4d981aa98ae95cad03ccea5d730d41168d08112b3a7dd",
+  "manuscript_version": "v15",
+  "manuscript_files_sha256": {
+    "MSDE_Vol_Main_English_v15.zip": "553fe210edd51f9cdabcbd08f8e918a7d1be5fd2d3c2cfcd179408eae2e691d7",
+    "MSDE_Vol_Main_English_v15.pdf": "f5310a56de2d33a2c278e0ad9e8c3656b39b12aabc0398a85a700cb35dcd0caf",
+    "MSDE_Vol_Supplement_English_v15.zip": "cb33ce97ae1c89a13d1dafdefdd1ff0675c73721645b613d75b7d210981ab4dc",
+    "MSDE_Vol_Supplement_English_v15.pdf": "b101bf3aefedf9fa617a782bae51cc60f79240e76287d2bb7914fb416ab94ad3"
+  }
+}
