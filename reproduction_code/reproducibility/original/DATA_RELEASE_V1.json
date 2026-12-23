@@ -1,0 +1,20 @@
+{
+  "data_version": "09_repaired_v1_20261031",
+  "assets": 65,
+  "status": "KNOWN_CORRECTIONS_QUALIFIED_WITH_DISCLOSED_META_LIMITATION",
+  "data_root": "data/09_repaired_v1_20261031",
+  "original_support_sha256": "d061cb7b3e7484898a3f32be50ee91f739cb4d16ebadeb8cf89510a5d281a31e",
+  "qualified_support": {
+    "path": "research_context/data_repair_v1_20261031/support_plan_RECOMPUTE_V1.json",
+    "sha256": "60a207e941225c8dbe11cc98e9a8cca49fb3dd1bf0b7224f5146f2d14a9833ea"
+  },
+  "prior_repair_manifest_sha256": "af66669f9bae06af507ff92608db919f7c854da2911cf84b41192807991f098c",
+  "META_disposition_sha256": "bc1fe578bd2df06680791ed318408a6b6a8c43bcebc4de75df18459a3139172c",
+  "original_split_indices_and_targets_unchanged": true,
+  "verified_formal_sources": 195,
+  "META_source_is_unrepaired": true,
+  "META_followup_is_not_a_workflow_blocker": true,
+  "new_fit_approval": false,
+  "final_TEST_approval": false,
+  "automatic_current_adoption": false
+}
