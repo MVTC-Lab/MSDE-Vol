@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "model": "hc_no_center_fullsplit",
+  "seed": 2027,
+  "gates": {
+    "H1": 0.09422085952075253,
+    "H5_POINT": 0.3127921191329475,
+    "H22_POINT": 0.6391596534329311
+  },
+  "router": {
+    "a": 0.4068553092614678,
+    "b": -2.263153906302151,
+    "J_final": 0.9899827762325603,
+    "gates": {
+      "H1": 0.09422085952075253,
+      "H5_POINT": 0.3127921191329475,
+      "H22_POINT": 0.6391596534329311
+    },
+    "J_initial": 1.0023479653259983,
+    "numerical_boundary_recovered": false,
+    "coefficients": {
+      "H1": [
+        0.24689549268243474,
+        -0.0032137300728638904,
+        0.03155639112474609
+      ],
+      "H5_POINT": [
+        0.4218963293464333,
+        -0.008341374447284342,
+        0.027755588277691735
+      ],
+      "H22_POINT": [
+        0.5849480480348671,
+        -0.020638595554647705,
+        0.03193192325051079
+      ]
+    }
+  },
+  "shifts": {
+    "H1/china_index": {
+      "selected": {
+        "epoch": 20,
+        "parameter": 0.4685816081757866,
+        "standardized_shift": 0.004117946867860038,
+        "metrics": {
+          "log_mse": 0.21955936653985247,
+          "qlike": 0.1263200730888358,
+          "log_mae": 0.3634049205295148,
+          "log_rmse": 0.46857162370319916
+        }
+      },
+      "baseline": {
+        "log_mse": 0.2194869664708349,
+        "qlike": 0.126663993869584,
+        "log_mae": 0.3632331697758667,
+        "log_rmse": 0.4684943611942783
+      },
+      "train_rows": 25600,
+      "select_rows": 3940
+    },
+    "H5_POINT/china_index": {
+      "selected": {
+        "epoch": 20,
+        "parameter": 0.4665585964969782,
+        "standardized_shift": 0.013619423555395076,
+        "metrics": {
+          "log_mse": 0.3768557164195027,
+          "qlike": 0.2442465312720564,
+          "log_mae": 0.4750226439821188,
+          "log_rmse": 0.6138857519274272
+        }
+      },
+      "baseline": {
+        "log_mse": 0.37620738523987096,
+        "qlike": 0.24638525433509306,
+        "log_mae": 0.4735833214136207,
+        "log_rmse": 0.6133574693764403
+      },
+      "train_rows": 25520,
+      "select_rows": 3860
+    },
+    "H22_POINT/china_index": {
+      "selected": {
+        "epoch": 20,
+        "parameter": 0.46516508803850826,
+        "standardized_shift": 0.027757715129625153,
+        "metrics": {
+          "log_mse": 0.5314571844965237,
+          "qlike": 0.4213414545435262,
+          "log_mae": 0.5509208519993316,
+          "log_rmse": 0.7290111003932133
+        }
+      },
+      "baseline": {
+        "log_mse": 0.5308735872809897,
+        "qlike": 0.42984334667696167,
+        "log_mae": 0.5473827984731612,
+        "log_rmse": 0.7286107241051216
+      },
+      "train_rows": 25180,
+      "select_rows": 3520
+    }
+  },
+  "router_fit_role": "TRAIN",
+  "shift_fit_role": "TRAIN",
+  "shift_selection_role": "VAL",
+  "center": false,
+  "refit_after_selection": false
+}
