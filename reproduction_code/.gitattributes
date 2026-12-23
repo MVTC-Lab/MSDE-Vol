@@ -1,0 +1,2 @@
+# Keep the exact bytes used by configs/SHA256SUMS across platforms.
+* -text
